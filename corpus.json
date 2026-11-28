@@ -1,8 +1,8 @@
 {
  "meta": {
   "schemaVersion": 1,
-  "corpusVersion": "1.1.0",
-  "updatedAt": "2026-11-27T22:16:59-06:00",
+  "corpusVersion": "1.2.0",
+  "updatedAt": "2026-11-27T22:20:39-06:00",
   "entryCount": 47,
   "videoCount": 11,
   "changelog": [
@@ -66,6 +66,12 @@
      "e47"
     ],
     "note": "Pilot batch with Codex pipeline: NYT DealBook Summit interview (N7ItdxGLzao), advanced-expression lens — native-level connectors, stance frames, repair moves and imagery highlighted in chunks; basic fillers deliberately not featured."
+   },
+   {
+    "version": "1.2.0",
+    "date": "2026-11-27",
+    "added": [],
+    "note": "Intonation merge: 116 intonation markers from Codex's intonation-seed.json merged into entries e1-e31 (segment-grouped markers, each with text/cue/basis; all basis 'inferred' — teaching inference, not recording-verified). The intonation field is maintained by Muse from this version on. Entries e32-e47 keep intonation [] for now."
    }
   ]
  },
@@ -188,7 +194,42 @@
     "工作 Work — I feel like for work projects, I like to keep my process super simple — fewer tools, fewer steps.",
     "日常 Daily life — In the morning I don't do much — I rinse my face, make coffee, and that's kind of like my ritual."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "super,",
+      "cue": "level",
+      "basis": "inferred"
+     },
+     {
+      "text": "super",
+      "cue": "rise",
+      "basis": "inferred"
+     },
+     {
+      "text": "simple in the daytime.",
+      "cue": "fall",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "slathered and",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "lathered and",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "glazed and baking",
+      "cue": "stress",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -219,7 +260,37 @@
     "设计 Design — This warm neutral palette is just such a staple for me — I really could not design a calm space without it.",
     "旅行 Travel — I use this little pouch in the morning, at night, on the plane — it's just such a staple for me."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "I couldn't",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "say enough things about it.",
+      "cue": "stress",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "second skin",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "kind of a",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "look.",
+      "cue": "fall",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -250,7 +321,52 @@
     "穿搭 Fashion — I'm not somebody who really likes loud patterns. I keep things very, very simple.",
     "社交 Social — I'm not somebody who loves big parties. I gravitate towards smaller dinners."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "I'm not",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "somebody",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "who",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "I keep things",
+      "cue": "level",
+      "basis": "inferred"
+     },
+     {
+      "text": "very,",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "very,",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "very",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "simple.",
+      "cue": "fall",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -282,7 +398,32 @@
     "设计 Design — Lately I'm gravitating towards warmer, quieter interfaces — things that make the workflow a lot easier.",
     "食物 Food — I typically gravitate towards lighter breakfasts, like yogurt and fruit."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "I'm gravitating",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "towards",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "that's gonna",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "also make your skin glowy.",
+      "cue": "stress",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": [
     "这是本语料里与 PRD 的“I tend to gravitate towards…”最接近的真实出处——她说的是 I'm gravitating towards / Typically gravitate towards，在这 10 个视频里从未说过“I tend to”（见语言 DNA）。"
    ]
@@ -313,7 +454,35 @@
     "工作 Work — I just moved this section a little bit to the left, and it already feels calmer.",
     "日常 Daily life — I just put a little bit of honey in my tea, here and there."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "I just put",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "a little bit",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "in the corner",
+      "cue": "level",
+      "basis": "inferred"
+     },
+     {
+      "text": "here",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "and here.",
+      "cue": "stress",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -343,7 +512,25 @@
     "护肤 Skincare — After cleansing, I'm going to go in with a serum. I prefer something that's hydrating but not sticky.",
     "设计 Design — For the first draft, I like to go in with the layout. I prefer something that's clean and easy to scan."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "now that i've done the oil cleanser",
+      "cue": "pause",
+      "basis": "inferred"
+     },
+     {
+      "text": "i'm going to go in with a second step cleanse",
+      "cue": "pause",
+      "basis": "inferred"
+     },
+     {
+      "text": "so i like cleansers that don't get super super foamy",
+      "cue": "pause",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -375,7 +562,27 @@
     "日常 Daily life — My standard for a slow morning is: if I'm not still in my robe with coffee at nine, I'm not doing it right.",
     "护肤 Skincare — My standard at night is simple: if my skin doesn't feel soft and a little glowy, I didn't layer enough."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "glazed",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "donut",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "then i'm not doing the right thing",
+      "cue": "rise",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": [
     "字幕错误：自动字幕把“slightly damp”（微微湿润）误听成“slightly down”——她全程都是在微湿的皮肤上涂面霜。原文按字幕原样引用，请不要学“down”这个说法。"
    ]
@@ -406,7 +613,20 @@
     "工作 Work — I look like a mess in this draft — please bear with me, the structure is still coming together.",
     "社交 Social — My apartment is a disaster right now, please bear with me while I find us chairs."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "please bear",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "with me",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -438,7 +658,25 @@
     "穿搭 Fashion — My style tends to be on the more minimal side, so I kind of just add one piece I love.",
     "关系 Relationships — He tends to be on the quieter side, so I kind of just give him space after work."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "i kind of just like",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "pat",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "it into the skin like this",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -468,7 +706,25 @@
     "工作 Work — First thing I always like to do on a Monday is go in with my calendar and clear the small tasks.",
     "旅行 Travel — First thing I always like to do at a new hotel is open the curtains and check the light."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "I have repurchased this",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "many,",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "many times.",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -499,7 +755,27 @@
     "日常 Daily life — I started making coffee at home last year, and I have never looked back.",
     "工作 Work — See how much cleaner this page feels? I removed two sections, and it changed everything."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "See how all that mascara comes off?",
+      "cue": "rise",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "and I have never looked",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "back.",
+      "cue": "stress",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -528,7 +804,32 @@
     "护肤 Skincare — I still like to leave my skin a teeny bit damp before the moisturizer — it just absorbs better.",
     "食物 Food — I add a teeny bit of chili oil. Not much, just enough."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "a",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "teeny",
+      "cue": "lengthen",
+      "basis": "inferred"
+     },
+     {
+      "text": "bit damp",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "damp skin.",
+      "cue": "fall",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -560,7 +861,32 @@
     "日常 Daily life — If I'm having a self-care night, I love to take a bath, I love to light a candle, I love to read something slow. Whenever I have the time, I try to.",
     "旅行 Travel — On the road I love to find a local bakery, I love a morning walk — whenever I have the time, I try to fit it in."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "guilty of picking",
+      "cue": "lengthen",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "I love to take a bath,",
+      "cue": "pause",
+      "basis": "inferred"
+     },
+     {
+      "text": "I love to get in with a mask,",
+      "cue": "pause",
+      "basis": "inferred"
+     },
+     {
+      "text": "a little exfoliant.",
+      "cue": "pause",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": [
     "人工字幕本身有小笔误（“a aesthetician”“an a facial”），按字幕原样引用。"
    ]
@@ -592,7 +918,22 @@
     "日常 Daily life — This is my lip balm that I have with me at all times, just for when my lips are feeling a little bit dry.",
     "工作 Work — I keep a small notebook with me at all times, just for when an idea shows up in a meeting."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "at all times,",
+      "cue": "stress",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "So that's my hand cream.",
+      "cue": "level",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -622,7 +963,32 @@
     "穿搭 Fashion — I'm obsessed with this blazer. It goes with everything. It really does all the work for you. Very effortless.",
     "设计 Design — I'm obsessed with this typeface. It's really clean. It makes the whole page feel calm without trying."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "I'm obsessed with it.",
+      "cue": "pause",
+      "basis": "inferred"
+     },
+     {
+      "text": "It smells really vanilla.",
+      "cue": "pause",
+      "basis": "inferred"
+     },
+     {
+      "text": "It's really gorgeous.",
+      "cue": "pause",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "Very effortless.",
+      "cue": "stress",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -653,7 +1019,32 @@
     "食物 Food — I'm usually not a gatekeeper, but I have been gatekeeping this little bakery because it's really, really special to me.",
     "工作 Work — I talk about all the tools I use, and I'm usually not a gatekeeper, but this little shortcut is my secret."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "really,",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "really",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "special to me.",
+      "cue": "level",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "Basically, this is a really rare and special face mask",
+      "cue": "level",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": [
     "这一整期 In the Bag 是对该格式的刻意戏仿——面膜故事是她编的玩笑，不是真实产品信息。"
    ]
@@ -687,7 +1078,15 @@
     "关系 Relationships — I feel like we've both been busy in different seasons, you know what I mean? And we've been there for each other through it all, which I think is really special.",
     "工作 Work — I feel like our team has seen each other grow at different times, and that's made us closer, which I think is really important."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "do you know what i mean",
+      "cue": "dip-rise",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": [
     "双人节目，本条是 Hailey 作为主持人的发言（不是嘉宾 Kendall 的话）。"
    ]
@@ -718,7 +1117,35 @@
     "日常 Daily life — Get yourself a friend that you can sit in comfortable silence with.",
     "社交 Social — Get yourself a friend that you can call at midnight about nothing."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "get yourself a",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "friend",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "that you can eat mac and cheese in the",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "bathroom",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "with",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": [
     "双人节目，本条是 Hailey 的发言（她是主持人）。"
    ]
@@ -750,7 +1177,27 @@
     "穿搭 Fashion — I just wanted to feel comfortable today, so I feel like jeans and a soft sweater is very me.",
     "旅行 Travel — For the flight I just wanted to be cozy — leggings, a big hoodie, and that's pretty much it."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "I just wanted",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "to feel comfortable,",
+      "cue": "level",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "and Be cozy.",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": [
     "双人访谈，本条是 Hailey 的回答（主持人 Alex Cooper 的提问不在语料内）。",
     "这是她回答“今天怎么选的这身衣服”时的原话；自动字幕有大小写错误（“Be cozy”），按字幕原样引用。"
@@ -784,7 +1231,15 @@
     "工作 Work — My tools have changed completely, but at the core I feel like I'm the same designer — I still care about the same things.",
     "日常 Daily life — I live in a big city now, but I grew up in a small town, and I feel very rooted and grounded in that."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "at the at the core.",
+      "cue": "pause",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": [
     "双人访谈，本条是 Hailey 的回答。"
    ]
@@ -817,7 +1272,27 @@
     "关系 Relationships — I'm somebody who hates asking for help, and I've had to really try to be more gentle with myself about that.",
     "工作 Work — It feels so awkward to me to present unfinished work, but I'm learning to be more gentle with myself."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "get over it.",
+      "cue": "level",
+      "basis": "inferred"
+     },
+     {
+      "text": "Like you're fine.",
+      "cue": "level",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "I've had to really try to be more gentle with myself",
+      "cue": "lengthen",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": [
     "双人访谈，本条是 Hailey 的回答。",
     "开头两句是她在引用自己内心的自我对话（“get over it. Like you're fine.”），然后才开始反思它。"
@@ -851,7 +1326,30 @@
     "工作 Work — I guess a bunch of people started asking for the same template, and that is how my little design system was born.",
     "日常 Daily life — It actually happened in a funny way — I posted one photo, and that is how the whole series was born."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "and that is",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "how",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "the Strawberry Glaze Skin Smoothie was",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "born.",
+      "cue": "stress",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -883,7 +1381,32 @@
     "关系 Relationships — I would say it makes it a little bit easier when your friends go through the exact same thing — it makes you feel less alone in it.",
     "工作 Work — Starting a new field is hard, but having one person who gets it just makes it a little bit easier."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "a little bit easier",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "makes you feel less",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "alone",
+      "cue": "rise",
+      "basis": "inferred"
+     },
+     {
+      "text": "in it.",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -913,7 +1436,32 @@
     "工作 Work — I don't personally feel passionate about motion design, but if a fun project came along, I would be open. I would never be completely closed off to anything.",
     "社交 Social — I don't personally love big group trips, but I'm not completely closed off to it either."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "I don't",
+      "cue": "level",
+      "basis": "inferred"
+     },
+     {
+      "text": "personally",
+      "cue": "fall",
+      "basis": "inferred"
+     },
+     {
+      "text": "feel passionate about acting.",
+      "cue": "level",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "closed off to anything.",
+      "cue": "fall",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -944,7 +1492,27 @@
     "工作 Work — A portfolio refresh has always been in the pipeline for me — it just takes a long time, because I'm also very specific about case studies.",
     "设计 Design — It's always been in the pipeline. I'm very specific about typography, so I won't rush it."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "in the pipeline",
+      "cue": "stress",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "But it will come at",
+      "cue": "level",
+      "basis": "inferred"
+     },
+     {
+      "text": "some point.",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -975,7 +1543,27 @@
     "护肤 Skincare — I'm gonna leave my face a little bit damp and go in with the moisturizer. I seriously cannot live without this stuff.",
     "日常 Daily life — I don't know what I was doing before this planner. I cannot live without this stuff."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "this stuff,",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "slather",
+      "cue": "lengthen",
+      "basis": "inferred"
+     },
+     {
+      "text": "my skin in glazing milk.",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -1005,7 +1593,37 @@
     "设计 Design — I really do feel we achieved a dashboard that gives you everything without it feeling heavy — it still feels really calm while still being powerful.",
     "穿搭 Fashion — I love a winter coat that keeps you warm without it feeling bulky, while still being easy to move in."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "without it feeling",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "heavy",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "on the skin.",
+      "cue": "fall",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "while still being",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "lightweight,",
+      "cue": "stress",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -1036,7 +1654,37 @@
     "工作 Work — I do feel like people are tired of complicated tools — I get that, I understand. Trust me, I know. But this is my approach, and it's different.",
     "关系 Relationships — I felt like the comment landed wrong, and I'm like, I get that. I understand why it bothered you."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "I",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "do",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "feel like",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "I get that",
+      "cue": "pause",
+      "basis": "inferred"
+     },
+     {
+      "text": "I understand",
+      "cue": "pause",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": [
     "双人访谈（含旁白与其他嘉宾段落），本条是 Hailey 的回答。",
     "开头的“I don't feel like…”里第一个 I 落在采访者重叠的字幕行内；这句完整的话是 Hailey 的回答，语料按她的分句起止截取。"
@@ -1071,7 +1719,27 @@
     "社交 Social — With group chats there is never any winning — half the people want plans, half want to stay home. I'm just gonna pick a date and embrace it.",
     "工作 Work — My little comment on the whole debate was just to acknowledge it in my own way, overly literal and all."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "I'm like so you're gonna sit there",
+      "cue": "stress",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "never",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "any like winning",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": [
     "字幕错误：自动字幕有一次把“nepo baby”误识别成“nipple baby”，原文按字幕原样引用。她全程说的都是 nepo baby，请不要学这个误识别的词。",
     "双人访谈，本条是 Hailey 的回答。"
@@ -1104,7 +1772,37 @@
     "工作 Work — I'm super excited. So I'm going to walk you guys through how I organize a project file. Starting off, I always go in with the research folder.",
     "日常 Daily life — Let me walk you guys through how I pack for a short trip — starting off, I always lay everything out first."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "walk you",
+      "cue": "stress",
+      "basis": "inferred"
+     },
+     {
+      "text": "guys",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "through",
+      "cue": "stress",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "So starting off,",
+      "cue": "pause",
+      "basis": "inferred"
+     },
+     {
+      "text": "I always go in with Rhode Glazing Milk.",
+      "cue": "level",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
@@ -1134,7 +1832,32 @@
     "设计 Design — So one trick that I like to do sometimes is go over the whole page one more time at 50% zoom. So what I do is, I check the spacing, maybe one more pass, and then leave it.",
     "护肤 Skincare — So what I do is, I take a couple drops of facial oil, maybe one more drop, and mix it into my moisturizer."
    ],
-   "intonation": [],
+   "intonation": [
+    [
+     {
+      "text": "a couple drops",
+      "cue": "light",
+      "basis": "inferred"
+     }
+    ],
+    [
+     {
+      "text": "maybe",
+      "cue": "rise",
+      "basis": "inferred"
+     },
+     {
+      "text": "one more drop,",
+      "cue": "light",
+      "basis": "inferred"
+     },
+     {
+      "text": "and then mix that up.",
+      "cue": "fall",
+      "basis": "inferred"
+     }
+    ]
+   ],
    "flags": []
   },
   {
