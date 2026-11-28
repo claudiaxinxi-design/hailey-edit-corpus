@@ -8,8 +8,8 @@ External corpus data for **The Hailey Edit** (https://the-hailey-edit.vercel.app
 
 ## Read URLs (public, CORS-enabled)
 
-- CDN (recommended): https://cdn.jsdelivr.net/gh/claudiaxinxi-design/hailey-edit-corpus@main/corpus.json
-- Raw: https://raw.githubusercontent.com/claudiaxinxi-design/hailey-edit-corpus/main/corpus.json
+- Raw (recommended — reflects pushes immediately): https://raw.githubusercontent.com/claudiaxinxi-design/hailey-edit-corpus/main/corpus.json
+- CDN: https://cdn.jsdelivr.net/gh/claudiaxinxi-design/hailey-edit-corpus@main/corpus.json — note: jsDelivr caches branch files and can lag behind pushes (observed 2026-11-27: still served the previous version minutes after a push + purge). Prefer the raw URL for freshness checks; use the CDN for cached production reads where a lag is acceptable.
 
 ## Data rules
 
