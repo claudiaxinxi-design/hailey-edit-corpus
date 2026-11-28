@@ -1,0 +1,754 @@
+{
+  "schemaVersion": 1,
+  "description": "Merge intonationByEntry[entry.id] into entries[].intonation. All seed annotations are teaching inferences, not measured acoustic pitch.",
+  "intonationByEntry": {
+    "e1": [
+      [
+        {
+          "text": "super,",
+          "cue": "level",
+          "basis": "inferred"
+        },
+        {
+          "text": "super",
+          "cue": "rise",
+          "basis": "inferred"
+        },
+        {
+          "text": "simple in the daytime.",
+          "cue": "fall",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "slathered and",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "lathered and",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "glazed and baking",
+          "cue": "stress",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e2": [
+      [
+        {
+          "text": "I couldn't",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "say enough things about it.",
+          "cue": "stress",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "second skin",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "kind of a",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "look.",
+          "cue": "fall",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e3": [
+      [
+        {
+          "text": "I'm not",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "somebody",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "who",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "I keep things",
+          "cue": "level",
+          "basis": "inferred"
+        },
+        {
+          "text": "very,",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "very,",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "very",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "simple.",
+          "cue": "fall",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e4": [
+      [
+        {
+          "text": "I'm gravitating",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "towards",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "that's gonna",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "also make your skin glowy.",
+          "cue": "stress",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e5": [
+      [
+        {
+          "text": "I just put",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "a little bit",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "in the corner",
+          "cue": "level",
+          "basis": "inferred"
+        },
+        {
+          "text": "here",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "and here.",
+          "cue": "stress",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e6": [
+      [
+        {
+          "text": "now that i've done the oil cleanser",
+          "cue": "pause",
+          "basis": "inferred"
+        },
+        {
+          "text": "i'm going to go in with a second step cleanse",
+          "cue": "pause",
+          "basis": "inferred"
+        },
+        {
+          "text": "so i like cleansers that don't get super super foamy",
+          "cue": "pause",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e7": [
+      [
+        {
+          "text": "glazed",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "donut",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "then i'm not doing the right thing",
+          "cue": "rise",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e8": [
+      [
+        {
+          "text": "please bear",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "with me",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e9": [
+      [
+        {
+          "text": "i kind of just like",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "pat",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "it into the skin like this",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e10": [
+      [
+        {
+          "text": "I have repurchased this",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "many,",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "many times.",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e11": [
+      [
+        {
+          "text": "See how all that mascara comes off?",
+          "cue": "rise",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "and I have never looked",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "back.",
+          "cue": "stress",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e12": [
+      [
+        {
+          "text": "a",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "teeny",
+          "cue": "lengthen",
+          "basis": "inferred"
+        },
+        {
+          "text": "bit damp",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "damp skin.",
+          "cue": "fall",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e13": [
+      [
+        {
+          "text": "guilty of picking",
+          "cue": "lengthen",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "I love to take a bath,",
+          "cue": "pause",
+          "basis": "inferred"
+        },
+        {
+          "text": "I love to get in with a mask,",
+          "cue": "pause",
+          "basis": "inferred"
+        },
+        {
+          "text": "a little exfoliant.",
+          "cue": "pause",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e14": [
+      [
+        {
+          "text": "at all times,",
+          "cue": "stress",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "So that's my hand cream.",
+          "cue": "level",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e15": [
+      [
+        {
+          "text": "I'm obsessed with it.",
+          "cue": "pause",
+          "basis": "inferred"
+        },
+        {
+          "text": "It smells really vanilla.",
+          "cue": "pause",
+          "basis": "inferred"
+        },
+        {
+          "text": "It's really gorgeous.",
+          "cue": "pause",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "Very effortless.",
+          "cue": "stress",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e16": [
+      [
+        {
+          "text": "really,",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "really",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "special to me.",
+          "cue": "level",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "Basically, this is a really rare and special face mask",
+          "cue": "level",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e17": [
+      [
+        {
+          "text": "do you know what i mean",
+          "cue": "dip-rise",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e18": [
+      [
+        {
+          "text": "get yourself a",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "friend",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "that you can eat mac and cheese in the",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "bathroom",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "with",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e19": [
+      [
+        {
+          "text": "I just wanted",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "to feel comfortable,",
+          "cue": "level",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "and Be cozy.",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e20": [
+      [
+        {
+          "text": "at the at the core.",
+          "cue": "pause",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e21": [
+      [
+        {
+          "text": "get over it.",
+          "cue": "level",
+          "basis": "inferred"
+        },
+        {
+          "text": "Like you're fine.",
+          "cue": "level",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "I've had to really try to be more gentle with myself",
+          "cue": "lengthen",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e22": [
+      [
+        {
+          "text": "and that is",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "how",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "the Strawberry Glaze Skin Smoothie was",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "born.",
+          "cue": "stress",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e23": [
+      [
+        {
+          "text": "a little bit easier",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "makes you feel less",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "alone",
+          "cue": "rise",
+          "basis": "inferred"
+        },
+        {
+          "text": "in it.",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e24": [
+      [
+        {
+          "text": "I don't",
+          "cue": "level",
+          "basis": "inferred"
+        },
+        {
+          "text": "personally",
+          "cue": "fall",
+          "basis": "inferred"
+        },
+        {
+          "text": "feel passionate about acting.",
+          "cue": "level",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "closed off to anything.",
+          "cue": "fall",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e25": [
+      [
+        {
+          "text": "in the pipeline",
+          "cue": "stress",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "But it will come at",
+          "cue": "level",
+          "basis": "inferred"
+        },
+        {
+          "text": "some point.",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e26": [
+      [
+        {
+          "text": "this stuff,",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "slather",
+          "cue": "lengthen",
+          "basis": "inferred"
+        },
+        {
+          "text": "my skin in glazing milk.",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e27": [
+      [
+        {
+          "text": "without it feeling",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "heavy",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "on the skin.",
+          "cue": "fall",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "while still being",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "lightweight,",
+          "cue": "stress",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e28": [
+      [
+        {
+          "text": "I",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "do",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "feel like",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "I get that",
+          "cue": "pause",
+          "basis": "inferred"
+        },
+        {
+          "text": "I understand",
+          "cue": "pause",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e29": [
+      [
+        {
+          "text": "I'm like so you're gonna sit there",
+          "cue": "stress",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "never",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "any like winning",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e30": [
+      [
+        {
+          "text": "walk you",
+          "cue": "stress",
+          "basis": "inferred"
+        },
+        {
+          "text": "guys",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "through",
+          "cue": "stress",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "So starting off,",
+          "cue": "pause",
+          "basis": "inferred"
+        },
+        {
+          "text": "I always go in with Rhode Glazing Milk.",
+          "cue": "level",
+          "basis": "inferred"
+        }
+      ]
+    ],
+    "e31": [
+      [
+        {
+          "text": "a couple drops",
+          "cue": "light",
+          "basis": "inferred"
+        }
+      ],
+      [
+        {
+          "text": "maybe",
+          "cue": "rise",
+          "basis": "inferred"
+        },
+        {
+          "text": "one more drop,",
+          "cue": "light",
+          "basis": "inferred"
+        },
+        {
+          "text": "and then mix that up.",
+          "cue": "fall",
+          "basis": "inferred"
+        }
+      ]
+    ]
+  }
+}
