@@ -1,0 +1,1110 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "corpusVersion": "1.0.0",
+    "updatedAt": "2026-11-27T21:54:24-06:00",
+    "entryCount": 31,
+    "videoCount": 10,
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2026-11-27",
+        "added": [
+          "e1",
+          "e2",
+          "e3",
+          "e4",
+          "e5",
+          "e6",
+          "e7",
+          "e8",
+          "e9",
+          "e10",
+          "e11",
+          "e12",
+          "e13",
+          "e14",
+          "e15",
+          "e16",
+          "e17",
+          "e18",
+          "e19",
+          "e20",
+          "e21",
+          "e22",
+          "e23",
+          "e24",
+          "e25",
+          "e26",
+          "e27",
+          "e28",
+          "e29",
+          "e30",
+          "e31"
+        ],
+        "note": "Initial externalized corpus: the verified seed corpus (10 videos, 31 entries) previously baked into src/corpus.ts."
+      }
+    ]
+  },
+  "videos": [
+    {
+      "videoId": "9wdisivSWYU",
+      "title": "Hailey Bieber's Quick Everyday Morning Routine | Beauty Secrets",
+      "channel": "Vogue",
+      "url": "https://www.youtube.com/watch?v=9wdisivSWYU",
+      "captionType": "manual",
+      "type": "Beauty Secrets / morning routine（独白）"
+    },
+    {
+      "videoId": "SWN55iIrK54",
+      "title": "Getting Ready for Bed | MY SKINCARE ROUTINE with Hailey Rhode Bieber",
+      "channel": "Hailey Rhode Bieber（本人频道）",
+      "url": "https://www.youtube.com/watch?v=SWN55iIrK54",
+      "captionType": "auto",
+      "type": "Nighttime skincare routine（独白）"
+    },
+    {
+      "videoId": "d1Cew7ccIbY",
+      "title": "Hailey Bieber Has Never Looked Back After This Skincare Step | Go To Bed With Me",
+      "channel": "Harper's BAZAAR",
+      "url": "https://www.youtube.com/watch?v=d1Cew7ccIbY",
+      "captionType": "manual",
+      "type": "Nighttime routine（独白）"
+    },
+    {
+      "videoId": "PsB8pTx3Y14",
+      "title": "Inside Hailey Bieber's Saint Laurent Bag | In the Bag",
+      "channel": "Vogue",
+      "url": "https://www.youtube.com/watch?v=PsB8pTx3Y14",
+      "captionType": "manual",
+      "type": "What's in My Bag（独白，喜剧风格）"
+    },
+    {
+      "videoId": "xgKFeXmy06M",
+      "title": "Kendall Jenner & Hailey Bieber cook mac and cheese & play Never Have I Ever | WHO'S IN MY BATHROOM?",
+      "channel": "Hailey Rhode Bieber（本人频道）",
+      "url": "https://www.youtube.com/watch?v=xgKFeXmy06M",
+      "captionType": "auto",
+      "type": "Talk show with guest（Hailey 主持）"
+    },
+    {
+      "videoId": "Kas30hjJYOQ",
+      "title": "Hailey Bieber (Full Episode)",
+      "channel": "Call Her Daddy",
+      "url": "https://www.youtube.com/watch?v=Kas30hjJYOQ",
+      "captionType": "auto",
+      "type": "Long-form podcast interview"
+    },
+    {
+      "videoId": "QhDIko9k05Y",
+      "title": "Hailey Bieber Replies To Fans Online | Actually Me",
+      "channel": "GQ",
+      "url": "https://www.youtube.com/watch?v=QhDIko9k05Y",
+      "captionType": "manual",
+      "type": "Q&A / replies to fans（独白）"
+    },
+    {
+      "videoId": "S0XnQjvBQjs",
+      "title": "my updated rhode skincare routine featuring our new pineapple refresh cleanser!",
+      "channel": "rhode skin",
+      "url": "https://www.youtube.com/watch?v=S0XnQjvBQjs",
+      "captionType": "manual",
+      "type": "Rhode routine tutorial（独白）"
+    },
+    {
+      "videoId": "i24o3agYEdA",
+      "title": "How Hailey Bieber Built a $1 Billion Beauty Brand | The Circuit with Emily Chang",
+      "channel": "Bloomberg Originals",
+      "url": "https://www.youtube.com/watch?v=i24o3agYEdA",
+      "captionType": "auto",
+      "type": "Business interview"
+    },
+    {
+      "videoId": "U0svrc0TDQM",
+      "title": "Hailey Bieber's skincare routine for a super glowy complexion",
+      "channel": "Vogue France",
+      "url": "https://www.youtube.com/watch?v=U0svrc0TDQM",
+      "captionType": "manual",
+      "type": "Event skin-prep routine, Paris（独白）"
+    }
+  ],
+  "entries": [
+    {
+      "id": "e1",
+      "videoId": "9wdisivSWYU",
+      "videoTitle": "Hailey Bieber's Quick Everyday Morning Routine | Beauty Secrets",
+      "channel": "Vogue",
+      "sourceUrl": "https://www.youtube.com/watch?v=9wdisivSWYU",
+      "captionType": "manual",
+      "start": 5,
+      "end": 29.9,
+      "timeLabel": "0:05–0:30",
+      "tier": "conversation",
+      "functions": [
+        "process description"
+      ],
+      "quote": "So in terms of my skincare, I like to keep it super, super simple in the daytime. I feel like nighttime is more so where I'm slathered and lathered and glazed and baking so that I can wake up in the morning and not have to do much. I don't usually wash my face in the morning. I will get up, I'll rinse it with water, I will use a tongue scraper, brush my teeth, oil pulling. That's kind of like my morning ritual that I do.",
+      "chunks": [
+        "I feel like…",
+        "kind of like…",
+        "super, super simple"
+      ],
+      "translationZh": "说到护肤，我白天喜欢保持超级、超级简单。我觉得晚上才是我厚厚涂抹、层层叠加、油润发光的时候，这样早上醒来就不用做太多。我早上通常不洗脸，起来用水冲一下，用舌苔刮，刷牙，油拔法。这差不多就是我的晨间仪式。",
+      "nuanceZh": "先给结论再展开：“keep it super, super simple”用重复的 super 把语气放软、放慢；“I feel like”把后面的判断变成感受陈述，不显得说教。",
+      "everyday": "My daytime skincare is very simple. At night I use a lot of products. In the morning I just rinse with water, scrape my tongue, brush my teeth, and do oil pulling.",
+      "pronZh": "super, super——第二个 super 语调略升，是口语的强调方式；slathered and lathered and glazed 节奏像打拍子，适合慢速跟读。",
+      "practice": [
+        "工作 Work — I feel like for work projects, I like to keep my process super simple — fewer tools, fewer steps.",
+        "日常 Daily life — In the morning I don't do much — I rinse my face, make coffee, and that's kind of like my ritual."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e2",
+      "videoId": "9wdisivSWYU",
+      "videoTitle": "Hailey Bieber's Quick Everyday Morning Routine | Beauty Secrets",
+      "channel": "Vogue",
+      "sourceUrl": "https://www.youtube.com/watch?v=9wdisivSWYU",
+      "captionType": "manual",
+      "start": 51.7,
+      "end": 80.9,
+      "timeLabel": "0:52–1:21",
+      "tier": "conversation",
+      "functions": [
+        "product description"
+      ],
+      "quote": "And the next step is our Rhode Glazing Milk. I love the Glazing Milk. I've talked about it a million times. I couldn't say enough things about it. I use it in the morning, at night as makeup prep. I use it mixed with my foundation to kind of sheer out the foundation, give your skin this really beautiful, luminous, second skin kind of a look. It's just such a staple for me, and I really could not live without it.",
+      "chunks": [
+        "kind of",
+        "It's just such a staple for me",
+        "I really could not live without it"
+      ],
+      "translationZh": "下一步是我们的 Rhode Glazing Milk。我太爱它了，说过一百万遍了，好话说不尽。我早上用、晚上用、妆前也用；还会把它混进粉底里，让粉底更透薄，给皮肤一种特别美、透亮、像第二层皮肤一样的感觉。它真的是我的必备品，我真的离不开它。",
+      "nuanceZh": "安利式表达的模板：个人证言（I've talked about it a million times）→ 列举多种用法 → 一句情绪收尾（could not live without it）。夸张但真诚，不带销售腔。",
+      "everyday": "Next is the Rhode Glazing Milk. I love it and use it all the time — morning, night, before makeup, or mixed with foundation to make it lighter and glowy. It's essential for me.",
+      "pronZh": "couldn't say enough things——couldn't 在口语里弱读；“second skin kind of a look”里 kind of 连读成 kinda。",
+      "practice": [
+        "设计 Design — This warm neutral palette is just such a staple for me — I really could not design a calm space without it.",
+        "旅行 Travel — I use this little pouch in the morning, at night, on the plane — it's just such a staple for me."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e3",
+      "videoId": "9wdisivSWYU",
+      "videoTitle": "Hailey Bieber's Quick Everyday Morning Routine | Beauty Secrets",
+      "channel": "Vogue",
+      "sourceUrl": "https://www.youtube.com/watch?v=9wdisivSWYU",
+      "captionType": "manual",
+      "start": 134.1,
+      "end": 142.2,
+      "timeLabel": "2:14–2:22",
+      "tier": "sentence",
+      "functions": [
+        "personal preference",
+        "signature phrase"
+      ],
+      "quote": "I'm not somebody who really likes to wear makeup a lot in the daytime. I keep things very, very, very simple.",
+      "chunks": [
+        "I'm not somebody who…",
+        "very, very, very（重复柔化）"
+      ],
+      "translationZh": "我不是那种白天喜欢化很多妆的人。我把一切都保持得非常、非常、非常简单。",
+      "nuanceZh": "这正是 PRD Step 1 第一句的真实出处：不说“我不喜欢化妆”，而说“我不是那种……的人”——用身份和习惯定义自己，语气立刻柔和。",
+      "everyday": "I don't like wearing much makeup during the day. I keep it very simple.",
+      "pronZh": "I'm not somebody who——重音落在 somebody 上；very, very, very 一个比一个轻，是她的降调式强调。",
+      "practice": [
+        "穿搭 Fashion — I'm not somebody who really likes loud patterns. I keep things very, very simple.",
+        "社交 Social — I'm not somebody who loves big parties. I gravitate towards smaller dinners."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e4",
+      "videoId": "9wdisivSWYU",
+      "videoTitle": "Hailey Bieber's Quick Everyday Morning Routine | Beauty Secrets",
+      "channel": "Vogue",
+      "sourceUrl": "https://www.youtube.com/watch?v=9wdisivSWYU",
+      "captionType": "manual",
+      "start": 80.9,
+      "end": 121.1,
+      "timeLabel": "1:21–2:01",
+      "tier": "extended",
+      "functions": [
+        "personal preference"
+      ],
+      "quote": "I found that, since becoming a mom, I'm gravitating towards things and looking for more things that make my routine a lot easier and a lot simpler. And now sunscreen. I love sunscreen that's really hydrating, that's gonna also make your skin glowy. Typically gravitate towards like milkier sunscreens or like a really nice tinted sunscreen. I feel like finding the right sunscreen just takes trial and error because one of the things that breaks me out the most is sunscreen. Whenever I go to Paris or I go to Europe, I love to go to the pharmacy and like raid the sun care section. 'Cause I just think the sunscreens from Europe are so much better than in the U.S. They're my favorite.",
+      "chunks": [
+        "I'm gravitating towards…",
+        "Typically gravitate towards…",
+        "I feel like…",
+        "I just think…"
+      ],
+      "translationZh": "我发现，当了妈妈之后，我越来越偏向那些能让我的日常更轻松、更简单的东西。再说防晒。我喜欢特别保湿、还能让皮肤发光的防晒。我通常偏向乳质一点的防晒，或者一款很好的有色防晒。我觉得找到对的防晒就是要不断试错，因为最让我爆痘的东西之一就是防晒。每次去巴黎或欧洲，我都喜欢去药房把防晒区“扫荡”一遍。因为我就是觉得欧洲的防晒比美国的好太多了。它们是我的最爱。",
+      "nuanceZh": "注意她真正的说法是 I'm gravitating towards / Typically gravitate towards——进行时和 typically，而不是 PRD 里的 I tend to。聊偏好时她先讲生活变化（当妈妈），再讲偏好，因果很自然。",
+      "everyday": "Since becoming a mom, I choose things that make my routine easier. I like hydrating, glowy sunscreens, usually milky or tinted ones. Finding the right sunscreen takes trial and error because sunscreen breaks me out. In Europe I always buy sunscreen at pharmacies because I think it's better there.",
+      "pronZh": "gravitating towards——towards 常读成一个音节；gonna 是 going to 的连读，她全程都这么说。",
+      "practice": [
+        "设计 Design — Lately I'm gravitating towards warmer, quieter interfaces — things that make the workflow a lot easier.",
+        "食物 Food — I typically gravitate towards lighter breakfasts, like yogurt and fruit."
+      ],
+      "intonation": [],
+      "flags": [
+        "这是本语料里与 PRD 的“I tend to gravitate towards…”最接近的真实出处——她说的是 I'm gravitating towards / Typically gravitate towards，在这 10 个视频里从未说过“I tend to”（见语言 DNA）。"
+      ]
+    },
+    {
+      "id": "e5",
+      "videoId": "9wdisivSWYU",
+      "videoTitle": "Hailey Bieber's Quick Everyday Morning Routine | Beauty Secrets",
+      "channel": "Vogue",
+      "sourceUrl": "https://www.youtube.com/watch?v=9wdisivSWYU",
+      "captionType": "manual",
+      "start": 226,
+      "end": 230.2,
+      "timeLabel": "3:46–3:50",
+      "tier": "micro",
+      "functions": [
+        "process description"
+      ],
+      "quote": "I just put a little bit in the corner here and here.",
+      "chunks": [
+        "a little bit"
+      ],
+      "translationZh": "我就在这里和这里点一点点。（涂眼部提亮时说的）",
+      "nuanceZh": "四秒钟的微型片段，全是“小词”：just、a little bit、here and here。日常英语的松弛感往往就藏在这种信息量不大的句子里。",
+      "everyday": "I put a little in the corner here and here.",
+      "pronZh": "a little bit 快速连读近似“a lil bit”；两个 here 一轻一重。",
+      "practice": [
+        "工作 Work — I just moved this section a little bit to the left, and it already feels calmer.",
+        "日常 Daily life — I just put a little bit of honey in my tea, here and there."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e6",
+      "videoId": "SWN55iIrK54",
+      "videoTitle": "Getting Ready for Bed | MY SKINCARE ROUTINE with Hailey Rhode Bieber",
+      "channel": "Hailey Rhode Bieber（本人频道）",
+      "sourceUrl": "https://www.youtube.com/watch?v=SWN55iIrK54",
+      "captionType": "auto",
+      "start": 65.1,
+      "end": 81.8,
+      "timeLabel": "1:05–1:22",
+      "tier": "conversation",
+      "functions": [
+        "process description"
+      ],
+      "quote": "now that i've done the oil cleanser i'm going to go in with a second step cleanse so i like cleansers that don't get super super foamy i prefer something that's like a milkier hydrating nourishing wash",
+      "chunks": [
+        "go in with…",
+        "I prefer something that's…"
+      ],
+      "translationZh": "卸妆油用完之后，我会用第二步洁面。我喜欢那种不会起特别多泡的洁面，我更喜欢乳质、保湿、滋养型的。（自动字幕无标点，译文按语义断句。）",
+      "nuanceZh": "“I prefer something that's…”是表达偏好的万能句架：不评判好坏，只说自己的偏好。自动字幕没有标点，跟读时按语义断句。",
+      "everyday": "After the oil cleanser, I use a second cleanser. I like cleansers that don't foam much; I prefer a milky, hydrating wash.",
+      "pronZh": "按语义停顿：oil cleanser / second step cleanse / super super foamy 各停一拍。",
+      "practice": [
+        "护肤 Skincare — After cleansing, I'm going to go in with a serum. I prefer something that's hydrating but not sticky.",
+        "设计 Design — For the first draft, I like to go in with the layout. I prefer something that's clean and easy to scan."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e7",
+      "videoId": "SWN55iIrK54",
+      "videoTitle": "Getting Ready for Bed | MY SKINCARE ROUTINE with Hailey Rhode Bieber",
+      "channel": "Hailey Rhode Bieber（本人频道）",
+      "sourceUrl": "https://www.youtube.com/watch?v=SWN55iIrK54",
+      "captionType": "auto",
+      "start": 124.6,
+      "end": 148.2,
+      "timeLabel": "2:05–2:28",
+      "tier": "conversation",
+      "functions": [
+        "process description",
+        "signature phrase"
+      ],
+      "quote": "and at night time i typically go with a more intense moisturizer something thicker just to kind of soak into my skin overnight so i'm going to go in with this while the face is still slightly down my standard when i go to bed at night is that if i'm not getting into bed looking like a glazed donut then i'm not doing the right thing",
+      "chunks": [
+        "go in with…",
+        "just to kind of…",
+        "the original “glazed donut” line"
+      ],
+      "translationZh": "到了晚上我通常会用更强效的面霜，质地厚一点，就是让它慢慢渗进皮肤里过夜。我会在脸还微微湿润的时候涂上它。我睡前的标准是：如果上床时没有看起来像个糖霜甜甜圈，那我就是没做到位。（“微微湿润”处字幕误听，见下方标注。）",
+      "nuanceZh": "“glazed donut”（糖霜甜甜圈）是她最出圈的自创比喻：把护肤标准说成一个画面。用 my standard is that if… 把个人习惯说成一条带幽默感的“标准”。",
+      "everyday": "At night I use a thicker, stronger moisturizer so it can soak in overnight. I put it on while my face is still slightly damp. My rule is: if I don't look like a glazed donut going to bed, I did it wrong.",
+      "pronZh": "glazed donut——重音在 glazed；“then I'm not doing the right thing”是否定句但语调上扬，是自嘲不是自责。",
+      "practice": [
+        "日常 Daily life — My standard for a slow morning is: if I'm not still in my robe with coffee at nine, I'm not doing it right.",
+        "护肤 Skincare — My standard at night is simple: if my skin doesn't feel soft and a little glowy, I didn't layer enough."
+      ],
+      "intonation": [],
+      "flags": [
+        "字幕错误：自动字幕把“slightly damp”（微微湿润）误听成“slightly down”——她全程都是在微湿的皮肤上涂面霜。原文按字幕原样引用，请不要学“down”这个说法。"
+      ]
+    },
+    {
+      "id": "e8",
+      "videoId": "SWN55iIrK54",
+      "videoTitle": "Getting Ready for Bed | MY SKINCARE ROUTINE with Hailey Rhode Bieber",
+      "channel": "Hailey Rhode Bieber（本人频道）",
+      "sourceUrl": "https://www.youtube.com/watch?v=SWN55iIrK54",
+      "captionType": "auto",
+      "start": 52.9,
+      "end": 59.6,
+      "timeLabel": "0:53–1:00",
+      "tier": "micro",
+      "functions": [
+        "humor & spontaneous reaction"
+      ],
+      "quote": "i look like a psychopath please bear with me get everything off",
+      "chunks": [
+        "please bear with me"
+      ],
+      "translationZh": "我看起来像个疯子，请多包涵——把妆全卸掉。（她一边用卸妆油按摩满脸的妆一边开玩笑；自动字幕无标点。）",
+      "nuanceZh": "自嘲式幽默：先吐槽自己的样子（I look like a psychopath），再用 please bear with me 把观众拉到自己这边。",
+      "everyday": "I look crazy — please be patient while I take everything off.",
+      "pronZh": "bear with me——with 的 th 在快速语流里很轻；整句语速很快，是边说边做的即兴感。",
+      "practice": [
+        "工作 Work — I look like a mess in this draft — please bear with me, the structure is still coming together.",
+        "社交 Social — My apartment is a disaster right now, please bear with me while I find us chairs."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e9",
+      "videoId": "SWN55iIrK54",
+      "videoTitle": "Getting Ready for Bed | MY SKINCARE ROUTINE with Hailey Rhode Bieber",
+      "channel": "Hailey Rhode Bieber（本人频道）",
+      "sourceUrl": "https://www.youtube.com/watch?v=SWN55iIrK54",
+      "captionType": "auto",
+      "start": 164.6,
+      "end": 187,
+      "timeLabel": "2:45–3:07",
+      "tier": "conversation",
+      "functions": [
+        "process description",
+        "personal preference"
+      ],
+      "quote": "and i have really sensitive skin that tends to be on the more dry side so with that being said usually i add one layer of an oil again just for the sake of looking like a glazed donut i don't ever do too much i kind of just like pat it into the skin like this",
+      "chunks": [
+        "tends to be on the more dry side",
+        "kind of just…",
+        "for the sake of…"
+      ],
+      "translationZh": "我的皮肤很敏感，偏干。所以话说回来，我通常会再加一层油，还是为了看起来像个糖霜甜甜圈。我从来不会用太多，就是轻轻拍进皮肤里，像这样。（自动字幕无标点。）",
+      "nuanceZh": "描述肤质不用 dry skin 这种标签，而是“tends to be on the more dry side”——留有余地。kind of just like 一串软化词连用，是口语的呼吸感。",
+      "everyday": "My skin is sensitive and dry, so I usually add a layer of oil to look like a glazed donut. I don't use much; I just pat it in like this.",
+      "pronZh": "kind of just like pat it——一连串弱读词，只有 pat 是重读；学这种轻重分明比学单词更重要。",
+      "practice": [
+        "穿搭 Fashion — My style tends to be on the more minimal side, so I kind of just add one piece I love.",
+        "关系 Relationships — He tends to be on the quieter side, so I kind of just give him space after work."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e10",
+      "videoId": "d1Cew7ccIbY",
+      "videoTitle": "Hailey Bieber Has Never Looked Back After This Skincare Step | Go To Bed With Me",
+      "channel": "Harper's BAZAAR",
+      "sourceUrl": "https://www.youtube.com/watch?v=d1Cew7ccIbY",
+      "captionType": "manual",
+      "start": 32,
+      "end": 51.8,
+      "timeLabel": "0:32–0:52",
+      "tier": "conversation",
+      "functions": [
+        "process description"
+      ],
+      "quote": "First thing I always like to do when I have any makeup or SPF on, which I have SPF on every single day, is go in with an oil cleanser. This is the One Love Organics B Botanical Enzyme Cleansing Oil. This is definitely my favorite oil cleanser. I have repurchased this many, many times.",
+      "chunks": [
+        "First thing I always like to do…",
+        "go in with…"
+      ],
+      "translationZh": "只要脸上有妆或防晒——我每天都涂防晒——我第一件喜欢做的事就是用卸妆油。这是 One Love Organics 的 B 植物酵素卸妆油（产品名按字幕原样）。这绝对是我最喜欢的卸妆油，我回购过很多很多次。",
+      "nuanceZh": "“First thing I always like to do”是她讲流程的固定开场：first thing + always + like to do，三层叠加出习惯感。",
+      "everyday": "When I have makeup or SPF on, I first use an oil cleanser. This is my favorite one; I've bought it many times.",
+      "pronZh": "repurchased——重音在 pur；“many, many times”第二个 many 更轻更快。",
+      "practice": [
+        "工作 Work — First thing I always like to do on a Monday is go in with my calendar and clear the small tasks.",
+        "旅行 Travel — First thing I always like to do at a new hotel is open the curtains and check the light."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e11",
+      "videoId": "d1Cew7ccIbY",
+      "videoTitle": "Hailey Bieber Has Never Looked Back After This Skincare Step | Go To Bed With Me",
+      "channel": "Harper's BAZAAR",
+      "sourceUrl": "https://www.youtube.com/watch?v=d1Cew7ccIbY",
+      "captionType": "manual",
+      "start": 68.3,
+      "end": 84.1,
+      "timeLabel": "1:08–1:24",
+      "tier": "conversation",
+      "functions": [
+        "storytelling",
+        "opinion expression"
+      ],
+      "quote": "See how all that mascara comes off? I started oil cleansing at the beginning of the pandemic, and I have never looked back. It has changed my skin so much and has been so good for breaking down makeup and sunscreen.",
+      "chunks": [
+        "See how…?（反问镜头）",
+        "I have never looked back"
+      ],
+      "translationZh": "看到睫毛膏全都卸下来了吗？我从疫情刚开始的时候开始用油卸妆，从此再也没回头。它对我的皮肤改变特别大，卸妆和卸防晒都特别好。",
+      "nuanceZh": "对着镜头提问（See how…?）是她的教学式互动：先让你“看”，再讲自己的故事。“I have never looked back”是表达“从此爱上、再没换过”的强句式。",
+      "everyday": "Look how the mascara comes off. I started oil cleansing during the pandemic and never stopped. It changed my skin and removes makeup and sunscreen well.",
+      "pronZh": "See how…?——疑问语调上扬后停顿，等观众“看”；never looked back 的 back 落点重读。",
+      "practice": [
+        "日常 Daily life — I started making coffee at home last year, and I have never looked back.",
+        "工作 Work — See how much cleaner this page feels? I removed two sections, and it changed everything."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e12",
+      "videoId": "d1Cew7ccIbY",
+      "videoTitle": "Hailey Bieber Has Never Looked Back After This Skincare Step | Go To Bed With Me",
+      "channel": "Harper's BAZAAR",
+      "sourceUrl": "https://www.youtube.com/watch?v=d1Cew7ccIbY",
+      "captionType": "manual",
+      "start": 134.8,
+      "end": 141.6,
+      "timeLabel": "2:15–2:22",
+      "tier": "micro",
+      "functions": [
+        "process description"
+      ],
+      "quote": "I still like to leave it a teeny bit damp because I absolutely love applying products onto damp skin.",
+      "chunks": [
+        "a teeny bit（她自己的变体说法）"
+      ],
+      "translationZh": "我还是喜欢让它留一点点微湿，因为我特别喜欢在微湿的皮肤上涂产品。",
+      "nuanceZh": "“a teeny bit”是她自己的变体说法，比 a little bit 更小、更亲昵；在本语料里出现 2 次，都在这个视频。",
+      "everyday": "I leave my skin a little damp because I love putting products on damp skin.",
+      "pronZh": "teeny 的元音可以略拖长，带一点亲昵感；damp skin 结尾降调收干净。",
+      "practice": [
+        "护肤 Skincare — I still like to leave my skin a teeny bit damp before the moisturizer — it just absorbs better.",
+        "食物 Food — I add a teeny bit of chili oil. Not much, just enough."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e13",
+      "videoId": "d1Cew7ccIbY",
+      "videoTitle": "Hailey Bieber Has Never Looked Back After This Skincare Step | Go To Bed With Me",
+      "channel": "Harper's BAZAAR",
+      "sourceUrl": "https://www.youtube.com/watch?v=d1Cew7ccIbY",
+      "captionType": "manual",
+      "start": 254.5,
+      "end": 316.8,
+      "timeLabel": "4:15–5:17",
+      "tier": "extended",
+      "functions": [
+        "opinion expression",
+        "personal preference"
+      ],
+      "quote": "I like to see a facialist when I have the time. I am sometimes guilty of picking my skin, which I know is the number one cardinal sin in skincare, but I do my best to let a dermatologist or a aesthetician, a professional, do any of that for me. And I feel like an a facial is really good prep for a big event or red carpet, or just a really cleansing facial to just softly exfoliate the skin, get all the gunk out of the skin. Just a really nice reset. So I try my best to do that once every couple months. And on the road too, I like to do my own masking. If I'm having a self-care night, a self-care moment, I love to take a bath, I love to get in with a mask, a little exfoliant. Apply my products, potentially use one of those light masks or something. I love the light therapy for the face, I think it's really great, or I love a gua sha tool, a roller. I love all of the things, so whenever I have the time and I can incorporate it, I try to.",
+      "chunks": [
+        "I feel like…",
+        "I love to / I love…（排比列举）",
+        "whenever I have the time… I try to"
+      ],
+      "translationZh": "有时间的时候我喜欢去做面部护理。我有时候会忍不住挤皮肤，我知道这是护肤的头号大忌，但我尽量让皮肤科医生或美容师这样的专业人士来处理。我觉得面部护理特别适合在大活动或红毯前做准备，或者做一次深层清洁，温和去角质，把皮肤里的脏东西都清出来。就是一次很好的重置。我尽量每隔几个月做一次。在路上我也会自己敷面膜。如果是自我关爱之夜，我喜欢泡澡，敷上面膜，来一点去角质，涂好产品，可能再用个光疗面罩之类的。我特别喜欢面部光疗，觉得真的很好；我也喜欢刮痧板、滚轮。我什么都喜欢，所以只要有时间、能安排进来，我就会试试。",
+      "nuanceZh": "长片段看结构：坦白小缺点（guilty of picking）→ 交给专业人士 → 一连串 I love to… 的清单。她表达热爱不用形容词堆砌，而是排比列举具体活动。",
+      "everyday": "I see a facialist when I have time. Sometimes I pick my skin, which is bad, so I try to let a professional do extractions. A facial is good before an event. I try to do it every couple of months. When traveling, I do my own masking and self-care nights with baths, masks, light therapy, and gua sha.",
+      "pronZh": "长句跟读法：按 I love to… 的排比分段，每段一口气；guilty of picking 语速放慢，是坦白的语气。",
+      "practice": [
+        "日常 Daily life — If I'm having a self-care night, I love to take a bath, I love to light a candle, I love to read something slow. Whenever I have the time, I try to.",
+        "旅行 Travel — On the road I love to find a local bakery, I love a morning walk — whenever I have the time, I try to fit it in."
+      ],
+      "intonation": [],
+      "flags": [
+        "人工字幕本身有小笔误（“a aesthetician”“an a facial”），按字幕原样引用。"
+      ]
+    },
+    {
+      "id": "e14",
+      "videoId": "PsB8pTx3Y14",
+      "videoTitle": "Inside Hailey Bieber's Saint Laurent Bag | In the Bag",
+      "channel": "Vogue",
+      "sourceUrl": "https://www.youtube.com/watch?v=PsB8pTx3Y14",
+      "captionType": "manual",
+      "start": 15.8,
+      "end": 24.1,
+      "timeLabel": "0:16–0:24",
+      "tier": "sentence",
+      "functions": [
+        "product description"
+      ],
+      "quote": "This is my hand cream that I have with me at all times, just for when my hands are feeling a little bit dry. So that's my hand cream.",
+      "chunks": [
+        "a little bit",
+        "at all times"
+      ],
+      "translationZh": "这是我随身带着的护手霜，就是手有点干的时候用。所以这就是我的护手霜。",
+      "nuanceZh": "“at all times”把“我带着它”说成一种恒定状态；结尾“So that's my hand cream”平淡收束，是 In the Bag 这种格式的典型节奏。",
+      "everyday": "This is the hand cream I always carry, for when my hands feel dry.",
+      "pronZh": "at all times——times 的 s 要读出来；结尾 So that's my hand cream 平调收尾，不要上扬。",
+      "practice": [
+        "日常 Daily life — This is my lip balm that I have with me at all times, just for when my lips are feeling a little bit dry.",
+        "工作 Work — I keep a small notebook with me at all times, just for when an idea shows up in a meeting."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e15",
+      "videoId": "PsB8pTx3Y14",
+      "videoTitle": "Inside Hailey Bieber's Saint Laurent Bag | In the Bag",
+      "channel": "Vogue",
+      "sourceUrl": "https://www.youtube.com/watch?v=PsB8pTx3Y14",
+      "captionType": "manual",
+      "start": 47.5,
+      "end": 57.5,
+      "timeLabel": "0:48–0:58",
+      "tier": "sentence",
+      "functions": [
+        "product description"
+      ],
+      "quote": "I'm obsessed with it. It smells really vanilla. It's really gorgeous. It really does all the work for you without you having to do anything. Very effortless.",
+      "chunks": [
+        "I'm obsessed with it",
+        "短句连发的产品夸赞"
+      ],
+      "translationZh": "我超迷它。它闻起来特别香草。真的很美。它真的能替你把活儿都干了，你什么都不用做。非常毫不费力。",
+      "nuanceZh": "短句连发是她夸产品的节奏：每句都短、都落在具体感官上，最后一句“Very effortless”甚至省掉主语——兴奋但不拖长、不夸张。",
+      "everyday": "I love it. It smells like vanilla and looks beautiful. It does everything for you. Very effortless.",
+      "pronZh": "短句之间停顿均匀，像盖章；effortless 前面省了 It's，语调直接落在第一个音节上。",
+      "practice": [
+        "穿搭 Fashion — I'm obsessed with this blazer. It goes with everything. It really does all the work for you. Very effortless.",
+        "设计 Design — I'm obsessed with this typeface. It's really clean. It makes the whole page feel calm without trying."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e16",
+      "videoId": "PsB8pTx3Y14",
+      "videoTitle": "Inside Hailey Bieber's Saint Laurent Bag | In the Bag",
+      "channel": "Vogue",
+      "sourceUrl": "https://www.youtube.com/watch?v=PsB8pTx3Y14",
+      "captionType": "manual",
+      "start": 163.4,
+      "end": 205.9,
+      "timeLabel": "2:43–3:26",
+      "tier": "extended",
+      "functions": [
+        "humor & spontaneous reaction",
+        "storytelling"
+      ],
+      "quote": "People ask me about my skincare routine all the time, and I'm very open about it. I talk about all the things I use, all of the treatments I've tried, and I'm usually not a gatekeeper, but I have been gatekeeping this one because it's really, really special to me. But I'm gonna share it today. Basically, this is a really rare and special face mask that you can only get if you get on a sailboat and sail to the Bermuda Triangle. Once you get there, you have to track down the incredibly rare sunfish and you have to harvest their eggs, but you can only harvest one in a thousand because those specific eggs have the correct DNA to make this mask. So it's very special to me, but does wonders, wonders for the skin.",
+      "chunks": [
+        "I'm usually not a gatekeeper, but…",
+        "really, really special to me"
+      ],
+      "translationZh": "大家总是问我的护肤流程，我也很坦诚。我会聊我用的所有东西、试过的所有护理，我通常不是个“藏私”的人，但这一样我一直藏着，因为它对我来说真的、真的很特别。不过我今天要分享了。基本上，这是一款非常稀有、特别的面膜，你只有坐帆船航行到百慕大三角才能买到。到了那里，你要找到极其稀有的翻车鱼，采集它们的卵，但一千颗里只能采一颗，因为只有那些特定的卵才有做这款面膜的正确 DNA。所以它对我很特别，但对皮肤的效果特别、特别好。",
+      "nuanceZh": "整段是一本正经地胡说八道（deadpan）：越离谱越认真，整个视频都是对这个格式的戏仿。开头的真话部分——“I'm usually not a gatekeeper, but…”——是很好的转折句架；后面的故事是玩笑，不要当真信息学。",
+      "everyday": "People ask about my routine and I'm open about it, but I kept this mask secret because it's special. (Then she jokes that it comes from a rare fish in the Bermuda Triangle.)",
+      "pronZh": "deadpan 的关键是全程平调：越荒谬越不笑场。really, really special 里两个 really 等重。",
+      "practice": [
+        "食物 Food — I'm usually not a gatekeeper, but I have been gatekeeping this little bakery because it's really, really special to me.",
+        "工作 Work — I talk about all the tools I use, and I'm usually not a gatekeeper, but this little shortcut is my secret."
+      ],
+      "intonation": [],
+      "flags": [
+        "这一整期 In the Bag 是对该格式的刻意戏仿——面膜故事是她编的玩笑，不是真实产品信息。"
+      ]
+    },
+    {
+      "id": "e17",
+      "videoId": "xgKFeXmy06M",
+      "videoTitle": "Kendall Jenner & Hailey Bieber cook mac and cheese & play Never Have I Ever | WHO'S IN MY BATHROOM?",
+      "channel": "Hailey Rhode Bieber（本人频道）",
+      "sourceUrl": "https://www.youtube.com/watch?v=xgKFeXmy06M",
+      "captionType": "auto",
+      "start": 286.3,
+      "end": 309.9,
+      "timeLabel": "4:46–5:10",
+      "tier": "conversation",
+      "functions": [
+        "emotional expression",
+        "opinion expression"
+      ],
+      "quote": "i feel like both you and i have experienced whether it be like business like self love like whatever it is like i feel like we've both seen each other like thrive at different times than others do you know what i mean and we've been there for each other through it all and not like let it get in the way of our friendship which i think is really like special and important i think",
+      "chunks": [
+        "I feel like…（×2）",
+        "Do you know what I mean?",
+        "which I think is really special and important"
+      ],
+      "translationZh": "我觉得你和我都经历过——不管是事业、自我关爱还是别的什么——我觉得我们都见过彼此在不同时期发光，你懂我的意思吗？我们一直陪着对方走过这一切，没有让这些影响我们的友谊，我觉得这真的很特别、很重要。（自动字幕无标点。）",
+      "nuanceZh": "和朋友说话时的她：I feel like 连用两次开场，中间用 like 和 whatever it is 填充思考时间，最后用“which I think is really special and important”收住。Do you know what I mean? 是确认对方在听，不是真的提问。",
+      "everyday": "We've both seen each other succeed at different times, in business and in life, and we've supported each other without letting it hurt our friendship. That's special and important.",
+      "pronZh": "Do you know what I mean?——口语里连成“d'you know what I mean”，语调先降后升，是确认不是提问。",
+      "practice": [
+        "关系 Relationships — I feel like we've both been busy in different seasons, you know what I mean? And we've been there for each other through it all, which I think is really special.",
+        "工作 Work — I feel like our team has seen each other grow at different times, and that's made us closer, which I think is really important."
+      ],
+      "intonation": [],
+      "flags": [
+        "双人节目，本条是 Hailey 作为主持人的发言（不是嘉宾 Kendall 的话）。"
+      ]
+    },
+    {
+      "id": "e18",
+      "videoId": "xgKFeXmy06M",
+      "videoTitle": "Kendall Jenner & Hailey Bieber cook mac and cheese & play Never Have I Ever | WHO'S IN MY BATHROOM?",
+      "channel": "Hailey Rhode Bieber（本人频道）",
+      "sourceUrl": "https://www.youtube.com/watch?v=xgKFeXmy06M",
+      "captionType": "auto",
+      "start": 251.1,
+      "end": 260.5,
+      "timeLabel": "4:11–4:21",
+      "tier": "sentence",
+      "functions": [
+        "humor & spontaneous reaction"
+      ],
+      "quote": "get yourself a friend that you can eat mac and cheese in the bathroom with",
+      "chunks": [
+        "Get yourself a friend that…（俏皮祈使句）"
+      ],
+      "translationZh": "找一个能和你在浴室里一起吃通心粉奶酪的朋友吧。（本集的收尾金句；自动字幕无标点。）",
+      "nuanceZh": "“Get yourself a friend that…”把整集的主题变成一句给观众的俏皮建议——祈使句但不命令人，像朋友间的玩笑总结。",
+      "everyday": "Find a friend you can eat mac and cheese with in the bathroom.",
+      "pronZh": "祈使句但语气轻快：重音在 friend 和 bathroom，带笑意。",
+      "practice": [
+        "日常 Daily life — Get yourself a friend that you can sit in comfortable silence with.",
+        "社交 Social — Get yourself a friend that you can call at midnight about nothing."
+      ],
+      "intonation": [],
+      "flags": [
+        "双人节目，本条是 Hailey 的发言（她是主持人）。"
+      ]
+    },
+    {
+      "id": "e19",
+      "videoId": "Kas30hjJYOQ",
+      "videoTitle": "Hailey Bieber (Full Episode)",
+      "channel": "Call Her Daddy",
+      "sourceUrl": "https://www.youtube.com/watch?v=Kas30hjJYOQ",
+      "captionType": "auto",
+      "start": 22.6,
+      "end": 31.7,
+      "timeLabel": "0:23–0:32",
+      "tier": "sentence",
+      "functions": [
+        "personal preference"
+      ],
+      "quote": "I just wanted to feel comfortable, and I feel like I just wanted to wear like jeans and a T-shirt and Be cozy.",
+      "chunks": [
+        "I just wanted to feel comfortable",
+        "I feel like I just wanted to…"
+      ],
+      "translationZh": "我就是想舒服一点，我觉得我就是想穿牛仔裤和 T 恤，舒舒服服的。",
+      "nuanceZh": "被问穿搭时的回答：先说感受（feel comfortable），再说具体单品。用 just 把愿望说小、说轻，不显得讲究。",
+      "everyday": "I wanted to be comfortable — jeans and a T-shirt, cozy.",
+      "pronZh": "just wanted——wanted 的 t 在口语里浊化；整句松弛，cozy 落点放软。",
+      "practice": [
+        "穿搭 Fashion — I just wanted to feel comfortable today, so I feel like jeans and a soft sweater is very me.",
+        "旅行 Travel — For the flight I just wanted to be cozy — leggings, a big hoodie, and that's pretty much it."
+      ],
+      "intonation": [],
+      "flags": [
+        "双人访谈，本条是 Hailey 的回答（主持人 Alex Cooper 的提问不在语料内）。",
+        "这是她回答“今天怎么选的这身衣服”时的原话；自动字幕有大小写错误（“Be cozy”），按字幕原样引用。"
+      ]
+    },
+    {
+      "id": "e20",
+      "videoId": "Kas30hjJYOQ",
+      "videoTitle": "Hailey Bieber (Full Episode)",
+      "channel": "Call Her Daddy",
+      "sourceUrl": "https://www.youtube.com/watch?v=Kas30hjJYOQ",
+      "captionType": "auto",
+      "start": 1780,
+      "end": 1816.6,
+      "timeLabel": "29:40–30:17",
+      "tier": "extended",
+      "functions": [
+        "storytelling"
+      ],
+      "quote": "I grew up to me I felt like very normal and like I am from a small town called Nyack that is like a suburb of New York City and I woke up every day and like I was homeschooled and like did ballet and like to me I feel like I've remained that same person. Of course life has changed drastically, but like at the core I feel like I am proud of who I am at the at the core. Like I know I've always been that that same person and I feel very rooted and grounded and I grew up very grounded and rooted and of course I came from a famous family.",
+      "chunks": [
+        "I feel like…（×3）",
+        "at the core",
+        "rooted and grounded"
+      ],
+      "translationZh": "我成长的环境对我来说感觉非常普通。我来自一个叫 Nyack 的小镇，是纽约市郊。我每天醒来，在家上学，练芭蕾。对我来说，我觉得我一直还是同一个人。当然生活发生了巨大变化，但在核心上，我觉得我为核心的自己感到骄傲。我知道我一直都是同一个人，我觉得自己很扎根、很踏实，我从小就是这样长大的，当然，我来自一个有名的家庭。（自动字幕无标点。）",
+      "nuanceZh": "讲成长背景时 I feel like 出现 3 次——她几乎不用陈述句讲事实，而是把记忆说成感受。at the core 重复两次，是这段的锚点。",
+      "everyday": "I grew up feeling very normal in a small town near New York. I was homeschooled and did ballet. Life changed a lot, but at my core I'm the same person — rooted and grounded — even though I come from a famous family.",
+      "pronZh": "at the core 第二次出现时有真实的口语卡顿（at the at the core）——不要“修”掉它；跟读时保留这种真实感也没关系。",
+      "practice": [
+        "工作 Work — My tools have changed completely, but at the core I feel like I'm the same designer — I still care about the same things.",
+        "日常 Daily life — I live in a big city now, but I grew up in a small town, and I feel very rooted and grounded in that."
+      ],
+      "intonation": [],
+      "flags": [
+        "双人访谈，本条是 Hailey 的回答。"
+      ]
+    },
+    {
+      "id": "e21",
+      "videoId": "Kas30hjJYOQ",
+      "videoTitle": "Hailey Bieber (Full Episode)",
+      "channel": "Call Her Daddy",
+      "sourceUrl": "https://www.youtube.com/watch?v=Kas30hjJYOQ",
+      "captionType": "auto",
+      "start": 2479.2,
+      "end": 2530.6,
+      "timeLabel": "41:19–42:11",
+      "tier": "extended",
+      "functions": [
+        "emotional expression"
+      ],
+      "quote": "get over it. Like you're fine. That kind of a thing and I've had to really try to be more gentle with myself and like allow myself I'm somebody who like I hate crying in front of people. I don't do it. Like just don't like it and it's been since I was a little kid and I I've never understood I mean I've started to a little bit more in therapy and stuff but I'm like why do I find it so embarrassing to cry in front of people when it's like everybody cries and it's such a vulnerable thing but I'm like it feels so awkward and like cringe to me to cry in front of people and it's always been such an uncomfortable thing for me. So like I have when I say I'm like shy and stuff like like I have been guarded emotionally in ways since I was like a little girl.",
+      "chunks": [
+        "I'm somebody who…",
+        "I've had to really try to be more gentle with myself",
+        "it feels so awkward… to me"
+      ],
+      "translationZh": "（先引用自己内心的声音：）“过去就过去了，你没事的。”就是那种说法。我一直要很努力地对自己温柔一点，允许自己……我就是那种特别讨厌在别人面前哭的人。我不哭。就是不喜欢，从小就是这样。我一直不太理解——虽然通过心理咨询我开始多懂了一点——为什么在别人面前哭会让我觉得这么尴尬，明明每个人都会哭，哭是很脆弱的一件事，但对我来说在人前哭就感觉特别别扭、特别 cringe，从小到大这件事都让我特别不自在。所以我说的害羞之类的，就是我从小在情感上一直是有所防备的。（自动字幕无标点。）",
+      "nuanceZh": "她先模仿自己脑子里严厉的声音（get over it. Like you're fine.），再切换成反思语气。I'm somebody who 在这里用来定义一个从小就有的性格模式。",
+      "everyday": "I tell myself to get over it, but I've had to learn to be gentler with myself. I hate crying in front of people; it has always felt embarrassing and uncomfortable to me, so I've been emotionally guarded since I was a little girl.",
+      "pronZh": "前两句是模仿内心声音，语速快、语调平；切到 I've had to really try… 后明显放慢——这个速度差就是情绪转折。",
+      "practice": [
+        "关系 Relationships — I'm somebody who hates asking for help, and I've had to really try to be more gentle with myself about that.",
+        "工作 Work — It feels so awkward to me to present unfinished work, but I'm learning to be more gentle with myself."
+      ],
+      "intonation": [],
+      "flags": [
+        "双人访谈，本条是 Hailey 的回答。",
+        "开头两句是她在引用自己内心的自我对话（“get over it. Like you're fine.”），然后才开始反思它。"
+      ]
+    },
+    {
+      "id": "e22",
+      "videoId": "QhDIko9k05Y",
+      "videoTitle": "Hailey Bieber Replies To Fans Online | Actually Me",
+      "channel": "GQ",
+      "sourceUrl": "https://www.youtube.com/watch?v=QhDIko9k05Y",
+      "captionType": "manual",
+      "start": 42.5,
+      "end": 89.6,
+      "timeLabel": "0:43–1:30",
+      "tier": "extended",
+      "functions": [
+        "storytelling"
+      ],
+      "quote": "Yeah, so we did the Erewhon smoothie around the time that I was launching Rhode in 2022. It actually happened in a funny way and quite organically. I went into Erewhon and ordered a smoothie I order all the time. It was strawberry, and avocado, and like all these things. And I had posted it, and then I guess a bunch of people started coming in like, \"I wanna get this same thing.\" I ended up speaking with Erewhon about potentially doing this smoothie collab that was around the same time as the Rhode launch, so it kind of coincided and went together. I came with my kind of made-up recipe and worked with their team to boost it up and we added the sea moss gel for your skin, and there's hyaluronic, there's peptides, there's collagen, there's like all these things that are really good for your skin, and that is how the Strawberry Glaze Skin Smoothie was born.",
+      "chunks": [
+        "kind of（×2）",
+        "I guess…",
+        "…and that is how X was born"
+      ],
+      "translationZh": "对，我们做 Erewhon 那款奶昔大概是在 2022 年我推出 Rhode 的时候。它发生得挺有意思的，也很自然。我走进 Erewhon，点了一杯我总点的奶昔，是草莓、牛油果，还有一堆东西。我发了出来，然后好像一堆人开始进来点：“我也要一样的。”后来我和 Erewhon 聊了聊，可能做一个奶昔联名，正好和 Rhode 上线是同一时期，就凑到了一起。我带着我自己瞎拼的配方，和他们的团队一起把它升级，加了对皮肤好的海苔胶，还有透明质酸、肽、胶原蛋白，一堆对皮肤真的很好的东西——草莓釉面肌奶昔就是这样诞生的。",
+      "nuanceZh": "讲品牌故事的标准结构：时间锚点（around the time that…）→ 偶然事件 → 连锁反应 → “and that is how X was born”收尾。kind of 出现两次，都是在给说法留余地。",
+      "everyday": "We created the Erewhon smoothie around the Rhode launch in 2022. It started by accident: people saw my usual order and wanted the same thing, so we worked with Erewhon to make it official, adding skin-friendly ingredients. That's how the Strawberry Glaze Skin Smoothie was born.",
+      "pronZh": "and that is how … was born——讲故事收尾的固定重音：how 和 born 最重，中间一带而过。",
+      "practice": [
+        "工作 Work — I guess a bunch of people started asking for the same template, and that is how my little design system was born.",
+        "日常 Daily life — It actually happened in a funny way — I posted one photo, and that is how the whole series was born."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e23",
+      "videoId": "QhDIko9k05Y",
+      "videoTitle": "Hailey Bieber Replies To Fans Online | Actually Me",
+      "channel": "GQ",
+      "sourceUrl": "https://www.youtube.com/watch?v=QhDIko9k05Y",
+      "captionType": "manual",
+      "start": 354.5,
+      "end": 388.1,
+      "timeLabel": "5:55–6:28",
+      "tier": "extended",
+      "functions": [
+        "emotional expression",
+        "opinion expression"
+      ],
+      "quote": "I would say things still get to me. Things still bother me. I do think it makes it a little bit easier to cope with when you have other people around you and in your life who experience the exact same thing that you do, because having mutual, real understanding of what that feels like, makes you feel less alone in it. And I have friends who experience really the exact same thing that I do. I'm married to somebody who experiences it on a crazy level. So I think to be able to vent about things that are bothering you and being able to connect on that, just makes it a little bit easier.",
+      "chunks": [
+        "I would say…",
+        "a little bit easier（×2）",
+        "makes you feel less alone in it"
+      ],
+      "translationZh": "我得说，有些事还是会影响到我，还是会让我烦恼。我确实觉得，当你身边有人经历着和你一模一样的事情时，应对起来会容易一点点，因为彼此真正理解那种感受，会让你觉得没那么孤单。我有朋友经历着和我真的完全一样的事。我嫁的人在这件事上经历的程度还很夸张。所以能把烦恼说出来、能在这件事上彼此连接，真的会让一切容易一点点。",
+      "nuanceZh": "“I would say”开场比“I think”更郑重一点；“a little bit easier”出现两次——她谈情绪时从不说“好很多”，只说“容易一点点”，分寸感很强。",
+      "everyday": "Things still bother me. It's a little easier when people around you go through the same thing, because real understanding makes you feel less alone.",
+      "pronZh": "a little bit easier——easier 不要读重；她的分寸感全在这个“轻”上。less alone 的 alone 语调微微上扬。",
+      "practice": [
+        "关系 Relationships — I would say it makes it a little bit easier when your friends go through the exact same thing — it makes you feel less alone in it.",
+        "工作 Work — Starting a new field is hard, but having one person who gets it just makes it a little bit easier."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e24",
+      "videoId": "QhDIko9k05Y",
+      "videoTitle": "Hailey Bieber Replies To Fans Online | Actually Me",
+      "channel": "GQ",
+      "sourceUrl": "https://www.youtube.com/watch?v=QhDIko9k05Y",
+      "captionType": "manual",
+      "start": 308.1,
+      "end": 322.1,
+      "timeLabel": "5:08–5:22",
+      "tier": "sentence",
+      "functions": [
+        "opinion expression"
+      ],
+      "quote": "I don't personally feel passionate about acting. I think if a specific fun project came along and I felt really good about who I was working with, I would be open. I would never be completely closed off to anything.",
+      "chunks": [
+        "I don't personally feel…（柔和否定）",
+        "I would never be completely closed off to anything"
+      ],
+      "translationZh": "我个人对演戏并没有什么热情。我觉得如果有一个具体的、好玩的项目出现，而且我对合作的人感觉很好，我会愿意敞开。我永远不会对任何事情完全关上门。",
+      "nuanceZh": "委婉拒绝的范本：I don't personally feel passionate（加 personally 把否定收回个人感受）+ 条件句留口子（if a specific fun project came along）+ 双重否定收尾（never be completely closed off）。",
+      "everyday": "I'm not passionate about acting. If a fun project came along with people I liked, I'd be open to it. I'm never completely closed off.",
+      "pronZh": "personally 插在 don't 和 feel 之间，语调下压；closed off to anything 结尾留白式降调——不把话说满也体现在声音上。",
+      "practice": [
+        "工作 Work — I don't personally feel passionate about motion design, but if a fun project came along, I would be open. I would never be completely closed off to anything.",
+        "社交 Social — I don't personally love big group trips, but I'm not completely closed off to it either."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e25",
+      "videoId": "QhDIko9k05Y",
+      "videoTitle": "Hailey Bieber Replies To Fans Online | Actually Me",
+      "channel": "GQ",
+      "sourceUrl": "https://www.youtube.com/watch?v=QhDIko9k05Y",
+      "captionType": "manual",
+      "start": 224.8,
+      "end": 239,
+      "timeLabel": "3:45–3:59",
+      "tier": "sentence",
+      "functions": [
+        "opinion expression",
+        "product description"
+      ],
+      "quote": "Love you too. I would love to launch an SPF. It's always been in the pipeline for Rhode. It just takes a very long time to develop because SPF is very specific, and I'm also very specific about SPF. But it will come at some point.",
+      "chunks": [
+        "It's always been in the pipeline",
+        "I'm also very specific about…"
+      ],
+      "translationZh": "（先回应粉丝：）也爱你。我很想推出一款防晒。它一直在 Rhode 的计划里。只是开发需要很长的时间，因为防晒非常讲究，而我对防晒也非常讲究。但它总有一天会来的。",
+      "nuanceZh": "先回应粉丝（Love you too）再答问题，是 Actually Me 的固定节奏。“It's always been in the pipeline”是谈产品计划的职场说法；“I'm also very specific about…”把“挑剔”说成专业。",
+      "everyday": "I'd love to launch an SPF; it's always been planned for Rhode. It takes a long time to develop because SPF is specific, and I'm specific about it too. It will come eventually.",
+      "pronZh": "in the pipeline——重音在 pipe；“But it will come at some point”的 some point 放轻，是留余地的语气。",
+      "practice": [
+        "工作 Work — A portfolio refresh has always been in the pipeline for me — it just takes a long time, because I'm also very specific about case studies.",
+        "设计 Design — It's always been in the pipeline. I'm very specific about typography, so I won't rush it."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e26",
+      "videoId": "S0XnQjvBQjs",
+      "videoTitle": "my updated rhode skincare routine featuring our new pineapple refresh cleanser!",
+      "channel": "rhode skin",
+      "sourceUrl": "https://www.youtube.com/watch?v=S0XnQjvBQjs",
+      "captionType": "manual",
+      "start": 51.2,
+      "end": 66.6,
+      "timeLabel": "0:51–1:07",
+      "tier": "conversation",
+      "functions": [
+        "process description"
+      ],
+      "quote": "I'm gonna leave my face a little bit damp and go in with the glazing milk. I seriously don't know what I was doing in my life before glazing milk. I cannot live without this stuff, and I love to just slather my skin in glazing milk.",
+      "chunks": [
+        "a little bit",
+        "go in with…",
+        "I cannot live without this stuff"
+      ],
+      "translationZh": "我会让脸保持一点点微湿，然后用 Glazing Milk。我真不知道没有它之前我的日子是怎么过的。我离不开这东西，我喜欢把皮肤厚厚地涂满 Glazing Milk。",
+      "nuanceZh": "和 Entry 2 对照：同一支产品，“I cannot live without this stuff”是更口语、更随性的版本；this stuff 是她对心爱产品的昵称式说法。",
+      "everyday": "I leave my face a little damp and apply the glazing milk. I can't live without it; I love covering my skin in it.",
+      "pronZh": "slather 这个词本身带画面感，读的时候可以略拖长；this stuff 的 stuff 轻读，像随口一提。",
+      "practice": [
+        "护肤 Skincare — I'm gonna leave my face a little bit damp and go in with the moisturizer. I seriously cannot live without this stuff.",
+        "日常 Daily life — I don't know what I was doing before this planner. I cannot live without this stuff."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e27",
+      "videoId": "S0XnQjvBQjs",
+      "videoTitle": "my updated rhode skincare routine featuring our new pineapple refresh cleanser!",
+      "channel": "rhode skin",
+      "sourceUrl": "https://www.youtube.com/watch?v=S0XnQjvBQjs",
+      "captionType": "manual",
+      "start": 113.7,
+      "end": 131.8,
+      "timeLabel": "1:54–2:12",
+      "tier": "conversation",
+      "functions": [
+        "product description"
+      ],
+      "quote": "I really do feel with the BRC that we were able to achieve the perfect everyday hydrating moisturizer without it feeling heavy on the skin. It still feels really nourishing and hydrating while still being lightweight, but it packs a punch of hydration, which I love.",
+      "chunks": [
+        "I really do feel…",
+        "…without it feeling heavy… while still being lightweight（对比结构）"
+      ],
+      "translationZh": "我真的觉得，BRC（Barrier Restore Cream）我们做到了完美的日常保湿面霜——不会让皮肤觉得厚重。它依然非常滋养、保湿，同时又很轻薄，但保湿力很足，这一点我特别喜欢。",
+      "nuanceZh": "专业的产品描述：先给结论（the perfect everyday hydrating moisturizer），再用 without… / while still… 的对比结构讲质地——“不厚重，但滋养”。这是设计评审里也用得上的句式。",
+      "everyday": "I feel the BRC is the perfect everyday moisturizer: it doesn't feel heavy, it's nourishing and lightweight at the same time, and it gives a lot of hydration.",
+      "pronZh": "without it feeling heavy / while still being lightweight——对比结构靠重音对照：heavy 和 lightweight 一沉一轻。",
+      "practice": [
+        "设计 Design — I really do feel we achieved a dashboard that gives you everything without it feeling heavy — it still feels really calm while still being powerful.",
+        "穿搭 Fashion — I love a winter coat that keeps you warm without it feeling bulky, while still being easy to move in."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e28",
+      "videoId": "i24o3agYEdA",
+      "videoTitle": "How Hailey Bieber Built a $1 Billion Beauty Brand | The Circuit with Emily Chang",
+      "channel": "Bloomberg Originals",
+      "sourceUrl": "https://www.youtube.com/watch?v=i24o3agYEdA",
+      "captionType": "auto",
+      "start": 878.9,
+      "end": 914.7,
+      "timeLabel": "14:39–15:15",
+      "tier": "extended",
+      "functions": [
+        "opinion expression"
+      ],
+      "quote": "don't feel like that's the case I do feel like people had a fatigue of celebrity Beauty Brands that is a tongue twister um I do feel like there was a fatigue I felt like when I announced the brand of course there was people that were like oh here we go here's another one and I'm like I get that I understand I'm also coming from the point of view where I'm like trust me I know but this is my Approach and it is different to other people and my goal from the beginning was that this brand if you took me out of it would stand on its own regardless of me",
+      "chunks": [
+        "I do feel like…（×3）",
+        "I felt like…",
+        "I'm like, I get that, I understand"
+      ],
+      "translationZh": "（开头的“我不觉得是这样”中第一个 I 落在了采访者重叠的字幕行里，这句是她的回答。）我确实觉得大家对明星美妆品牌有一种疲劳感——这是个绕口令。我确实觉得当时有这种疲劳。我宣布品牌的时候，当然有人会说“哦，又来一个”，我是想说，我懂，我理解。我也是站在这样的角度：相信我，我都懂，但这是我的做法，它和其他人不一样。我从一开始的目标就是：这个品牌就算把我抽走，也能独立站住，不依赖我。（自动字幕无标点。）",
+      "nuanceZh": "谈争议时的她：先承认对方的感受（I get that, I understand）再讲自己的立场。I do feel like 连用三次，do 是在加强语气——不是随口，是认真表态。",
+      "everyday": "I don't think that's the case. People were tired of celebrity beauty brands, and I understand that reaction. But my approach is different, and my goal was a brand that could stand on its own without me.",
+      "pronZh": "I do feel like 的 do 要重读——这是她认真表态时的标记；I get that, I understand 两句短促，是先接住对方。",
+      "practice": [
+        "工作 Work — I do feel like people are tired of complicated tools — I get that, I understand. Trust me, I know. But this is my approach, and it's different.",
+        "关系 Relationships — I felt like the comment landed wrong, and I'm like, I get that. I understand why it bothered you."
+      ],
+      "intonation": [],
+      "flags": [
+        "双人访谈（含旁白与其他嘉宾段落），本条是 Hailey 的回答。",
+        "开头的“I don't feel like…”里第一个 I 落在采访者重叠的字幕行内；这句完整的话是 Hailey 的回答，语料按她的分句起止截取。"
+      ]
+    },
+    {
+      "id": "e29",
+      "videoId": "i24o3agYEdA",
+      "videoTitle": "How Hailey Bieber Built a $1 Billion Beauty Brand | The Circuit with Emily Chang",
+      "channel": "Bloomberg Originals",
+      "sourceUrl": "https://www.youtube.com/watch?v=i24o3agYEdA",
+      "captionType": "auto",
+      "start": 1055.9,
+      "end": 1116.8,
+      "timeLabel": "17:36–18:37",
+      "tier": "extended",
+      "functions": [
+        "humor & spontaneous reaction",
+        "opinion expression"
+      ],
+      "quote": "um the nepo baby t-shirt was just meant to be my little comment on the the whole discourse that had been going around and you know my point to having worn the T-shirt was not to poke fun at it or kind of be like yeah I'm a nepo baby and haha type of a thing was more so to be like this is what everyone is saying and I want you to know that this is my way of responding to it in my way of acknowledging it in a way that is so overly literal that it's like I'm just gonna call myself a nepo baby because I am one and I embrace that I am but I thought what was funny about that is like to me the way the internet is is like nothing's ever enough so it's like I do that and it's like half of people find it funny and they get the humor behind it and they got it and then half the people are like we are not even really a nepo baby like that much I'm like so you're gonna sit there and call me a nipple baby all day long but then I acknowledge it and then I'm not enough of a nepo baby so it's like there is never any like winning with the internet",
+      "chunks": [
+        "kind of be like…",
+        "I'm just gonna…",
+        "there is never any winning with…"
+      ],
+      "translationZh": "那件 nepo baby T 恤只是我想对当时那一整轮讨论做的一个小小的回应。我的意思不是拿它开玩笑，或者“对呀我是 nepo baby 哈哈”那种，而是想说：这就是大家都在说的话，我想让你们知道，这是我回应它的方式，是我用一种过度字面化的方式去承认它——我干脆自己管自己叫 nepo baby，因为我就是，而且我接受这一点。但我觉得好笑的是，在我看来互联网就是这样，永远没有够的时候。我这么做了，一半人觉得好笑，懂那个幽默；另一半人说“你其实也没那么 nepo baby”。我是想说，你们整天坐在那儿叫我 nepo baby（字幕有一次误听，见下方标注），可我承认了，你们又说我不够 nepo baby。所以跟互联网是永远赢不了的。（自动字幕无标点。）",
+      "nuanceZh": "她讲网络争议时长句套长句，用 I'm like… 反复模拟“我当时想”。结尾“there is never any winning with the internet”是无奈式收尾：不争辩，把结论说成一个事实。",
+      "everyday": "The nepo baby T-shirt was my way of answering the whole discussion — not making fun of it, just acknowledging it literally. But with the internet you can never win: half the people got the joke, half said I wasn't even that much of a nepo baby.",
+      "pronZh": "I'm like… 后面是她在“转述”当时的想法，语调会切换成略带夸张的模仿腔；never any winning 的 never 落重音。",
+      "practice": [
+        "社交 Social — With group chats there is never any winning — half the people want plans, half want to stay home. I'm just gonna pick a date and embrace it.",
+        "工作 Work — My little comment on the whole debate was just to acknowledge it in my own way, overly literal and all."
+      ],
+      "intonation": [],
+      "flags": [
+        "字幕错误：自动字幕有一次把“nepo baby”误识别成“nipple baby”，原文按字幕原样引用。她全程说的都是 nepo baby，请不要学这个误识别的词。",
+        "双人访谈，本条是 Hailey 的回答。"
+      ]
+    },
+    {
+      "id": "e30",
+      "videoId": "U0svrc0TDQM",
+      "videoTitle": "Hailey Bieber's skincare routine for a super glowy complexion",
+      "channel": "Vogue France",
+      "sourceUrl": "https://www.youtube.com/watch?v=U0svrc0TDQM",
+      "captionType": "manual",
+      "start": 13.7,
+      "end": 24.8,
+      "timeLabel": "0:14–0:25",
+      "tier": "sentence",
+      "functions": [
+        "process description"
+      ],
+      "quote": "I'm super excited. So I'm going to walk you guys through how I prep my skin before I get my makeup done. So starting off, I always go in with Rhode Glazing Milk.",
+      "chunks": [
+        "I'm going to walk you guys through…",
+        "go in with…"
+      ],
+      "translationZh": "我超级兴奋。所以我来带你们看看我在化妆前是怎么准备皮肤的。首先，我总是先用 Rhode Glazing Milk。",
+      "nuanceZh": "开场三件套：情绪（I'm super excited）+ 预告（I'm going to walk you guys through…）+ 第一步（starting off, I always go in with…）。注意：她自己说的是 walk you guys through（带观众看）；向别人提问用的 walk me through 在本语料里是采访者的句式（见语言 DNA）。",
+      "everyday": "I'm excited. Let me show you how I prep my skin before makeup. First, I always use Rhode Glazing Milk.",
+      "pronZh": "walk you guys through——guys 轻读带过；starting off 后停顿一拍再进入步骤。",
+      "practice": [
+        "工作 Work — I'm super excited. So I'm going to walk you guys through how I organize a project file. Starting off, I always go in with the research folder.",
+        "日常 Daily life — Let me walk you guys through how I pack for a short trip — starting off, I always lay everything out first."
+      ],
+      "intonation": [],
+      "flags": []
+    },
+    {
+      "id": "e31",
+      "videoId": "U0svrc0TDQM",
+      "videoTitle": "Hailey Bieber's skincare routine for a super glowy complexion",
+      "channel": "Vogue France",
+      "sourceUrl": "https://www.youtube.com/watch?v=U0svrc0TDQM",
+      "captionType": "manual",
+      "start": 144.5,
+      "end": 175.9,
+      "timeLabel": "2:25–2:56",
+      "tier": "extended",
+      "functions": [
+        "process description"
+      ],
+      "quote": "So one trick that I like to do sometimes is, I like to go over the top of all the skincare I just layered one more time with the Glazing Milk, but I like to take a really sheer, glowy highlighter or glow drops. These are the Chanel ones, the... Healthy Glow Highlighting Fluid. So what I do is, I take the Glazing Milk, put a couple drops in my hand, and then do, like, two pumps of the Healthy Glow, maybe one more drop, and then mix that up.",
+      "chunks": [
+        "one trick that I like to do sometimes is…",
+        "So what I do is…"
+      ],
+      "translationZh": "我有时候喜欢用一个小技巧：把刚叠涂的所有护肤再过一遍 Glazing Milk，但我会拿一款非常透薄、带光泽的高光或光泽滴剂——这是 Chanel 的，Healthy Glow Highlighting Fluid。我会这样做：把 Glazing Milk 挤几滴在手上，再按两泵 Healthy Glow，可能再多一滴，然后把它们混合起来。",
+      "nuanceZh": "“So what I do is…”是她给小技巧的标准引子；用量全是模糊量词（a couple drops、maybe one more drop）——真实操作感来自不精确。",
+      "everyday": "One trick I sometimes do: after layering my skincare, I go over it again with Glazing Milk mixed with a few drops of a sheer glowy highlighter, then mix it in my hand.",
+      "pronZh": "a couple drops / maybe one more drop——量词全部含糊带过，maybe 语调上扬，是边做边想的真实感。",
+      "practice": [
+        "设计 Design — So one trick that I like to do sometimes is go over the whole page one more time at 50% zoom. So what I do is, I check the spacing, maybe one more pass, and then leave it.",
+        "护肤 Skincare — So what I do is, I take a couple drops of facial oil, maybe one more drop, and mix it into my moisturizer."
+      ],
+      "intonation": [],
+      "flags": []
+    }
+  ]
+}
