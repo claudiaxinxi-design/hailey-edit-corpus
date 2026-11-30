@@ -1,10 +1,10 @@
 {
  "meta": {
   "schemaVersion": 1,
-  "corpusVersion": "1.3.1",
-  "updatedAt": "2026-11-28T09:46:02-06:00",
-  "entryCount": 47,
-  "videoCount": 11,
+  "corpusVersion": "1.3.2",
+  "updatedAt": "2026-11-30T10:11:54-06:00",
+  "entryCount": 51,
+  "videoCount": 12,
   "changelog": [
    {
     "version": "1.0.0",
@@ -109,6 +109,23 @@
      "e47"
     ],
     "note": "Backfill: all remaining entries of the two videos whose caption tracks were already fetched for the v1.3.0 pilot (NYT DealBook N7ItdxGLzao and Vogue 9wdisivSWYU) gain `sentences` with verified caption timing; phrase splits and intonation are rule-generated from caption text/phrasing under the same schema, intonation basis \"inferred\" throughout. Prompted by Claudia opening e47 and finding annotations still pending there."
+   },
+   {
+    "version": "1.3.2",
+    "date": "2026-11-30",
+    "added": [
+     "e48",
+     "e49",
+     "e50",
+     "e51"
+    ],
+    "sentencesAdded": [
+     "e48",
+     "e49",
+     "e50",
+     "e51"
+    ],
+    "note": "Backfill batch 2026-11-30: Vogue 73 Questions (jfhEbHJoZZ8, Feb 2019, auto captions) — 4 new entries e48-e51 with verified caption timing; rapid-fire Q&A, Hailey-only spans, caption errors flagged in place (Sierra/Ciara, operably, isn't a credible person). No new releases qualified since the 2026-11-28 run (only DealBook commentary/re-uploads/shorts). Extra sentences backfill skipped this run: caption fetches for SWN55iIrK54 and d1Cew7ccIbY were IP-blocked by YouTube (3 attempts, spaced retries); entries e6-e31 still lack sentences."
    }
   ]
  },
@@ -200,6 +217,14 @@
    "url": "https://www.youtube.com/watch?v=N7ItdxGLzao",
    "captionType": "auto",
    "type": "DealBook Summit interview"
+  },
+  {
+   "videoId": "jfhEbHJoZZ8",
+   "title": "Hailey Bieber Answers 73 Questions | Vogue",
+   "channel": "Vogue",
+   "url": "https://www.youtube.com/watch?v=jfhEbHJoZZ8",
+   "captionType": "auto",
+   "type": "73 Questions Q&A（快问快答）"
   }
  ],
  "entries": [
@@ -19771,6 +19796,2221 @@
       },
       {
        "wordIndex": 11,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "jfhEbHJoZZ8",
+   "videoTitle": "Hailey Bieber Answers 73 Questions | Vogue",
+   "channel": "Vogue",
+   "sourceUrl": "https://www.youtube.com/watch?v=jfhEbHJoZZ8",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e48",
+   "start": 412.6,
+   "end": 442.4,
+   "timeLabel": "6:53–7:22",
+   "tier": "conversation",
+   "functions": [
+    "storytelling"
+   ],
+   "quote": "ah well short funny story i was at a restaurant in la one time and i thought i spotted a friend of mine at a dinner table so i awkwardly approached got really close to the table and then realized it wasn't my friend and then i ended up realizing it was a dinner between sierra and her husband russell wilson and i kind of bum-rushed it very weirdly and operably oh no so if they're watching this i'm sorry",
+   "chunks": [
+    "short funny story",
+    "I kind of bum-rushed it",
+    "if they're watching this I'm sorry"
+   ],
+   "translationZh": "啊，好吧，讲个短短的趣事：有一次我在洛杉矶一家餐厅，以为看到一个朋友坐在餐桌旁，就别别扭扭地走过去，凑得很近，然后才发现那不是我朋友；后来才意识到，那是 Sierra 和她丈夫 Russell Wilson 的晚餐，我就这么非常奇怪地硬闯了进去。哦不，如果他们在看这个，我很抱歉。",
+   "nuanceZh": "用 short funny story 先给听众打预防针：接下来是个笑话，别当真；kind of 把 bum-rushed（硬闯）这个很重的动词说轻，尴尬就变成了自嘲；结尾直接对着镜头道歉，把糗事收成一个笑点。",
+   "everyday": "I have a funny story. Once at a restaurant in LA, I thought I saw a friend at a table, so I walked right up to them — and then I realized it wasn't my friend at all. It was Ciara and her husband Russell Wilson having dinner, and I had just crashed their table. I'm so sorry if you're watching this.",
+   "pronZh": "bum-rushed 是口语词，意思是硬闯、冒冒失失地冲进去；awkwardly approached 里的 awkwardly 读得轻而快，配合手势就是“别别扭扭”的感觉。",
+   "practice": [
+    "社交 Social — I have a short funny story: I once waved at someone I thought was my friend, and it turned out to be a complete stranger.",
+    "工作 Work — I kind of bum-rushed the meeting by accident — I walked in thinking it was our team standup, and it was the executives' review."
+   ],
+   "flags": [
+    "字幕错误：自动字幕把 Ciara 误听成“Sierra”（Russell Wilson 的妻子是 Ciara）；“very weirdly and operably”疑似误听，按字幕原样引用，请不要学这两个词。",
+    "快问快答节目（采访者为 Joe Sabia），本条是 Hailey 的回答；采访者的提问未收入。"
+   ],
+   "sentences": [
+    {
+     "id": "e48-s1",
+     "text": "ah well short funny story i was at a restaurant in la one time and i thought i spotted a friend of mine at a dinner table so i awkwardly approached got really close to the table and then realized it wasn't my friend and then i ended up realizing it was a dinner between sierra and her husband russell wilson and i kind of bum-rushed it very weirdly and operably oh no so if they're watching this i'm sorry",
+     "start": 412.55,
+     "end": 442.43,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e48-s1-p1",
+       "text": "ah well short funny story i was at a restaurant in",
+       "start": 412.55,
+       "end": 417.59,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e48-s1-p2",
+       "text": "la one time and i thought i spotted a friend of",
+       "start": 417.59,
+       "end": 419.99,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e48-s1-p3",
+       "text": "mine at a dinner table",
+       "start": 419.99,
+       "end": 421.4,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e48-s1-p4",
+       "text": "so i awkwardly approached got really close to the table",
+       "start": 421.4,
+       "end": 424.61,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e48-s1-p5",
+       "text": "and then realized it wasn't my friend",
+       "start": 424.61,
+       "end": 426.74,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e48-s1-p6",
+       "text": "and then i ended up realizing it was a dinner between",
+       "start": 426.74,
+       "end": 431.93,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e48-s1-p7",
+       "text": "sierra and her husband russell wilson",
+       "start": 431.93,
+       "end": 434.33,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e48-s1-p8",
+       "text": "and i kind of bum-rushed it very weirdly",
+       "start": 434.33,
+       "end": 438.77,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e48-s1-p9",
+       "text": "and operably oh no",
+       "start": 438.77,
+       "end": 440.84,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e48-s1-p10",
+       "text": "so if they're watching this i'm sorry",
+       "start": 440.84,
+       "end": 442.43,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "ah",
+       "start": 412.55,
+       "end": 413.62
+      },
+      {
+       "text": "well",
+       "start": 413.62,
+       "end": 414.62
+      },
+      {
+       "text": "short",
+       "start": 414.62,
+       "end": 415.61
+      },
+      {
+       "text": "funny",
+       "start": 415.61,
+       "end": 416.0
+      },
+      {
+       "text": "story",
+       "start": 416.0,
+       "end": 416.36
+      },
+      {
+       "text": "i",
+       "start": 416.36,
+       "end": 416.45
+      },
+      {
+       "text": "was",
+       "start": 416.45,
+       "end": 416.84
+      },
+      {
+       "text": "at",
+       "start": 416.84,
+       "end": 416.89
+      },
+      {
+       "text": "a",
+       "start": 416.87,
+       "end": 417.02
+      },
+      {
+       "text": "restaurant",
+       "start": 417.02,
+       "end": 417.35
+      },
+      {
+       "text": "in",
+       "start": 417.35,
+       "end": 417.59
+      },
+      {
+       "text": "la",
+       "start": 417.59,
+       "end": 417.74
+      },
+      {
+       "text": "one",
+       "start": 417.74,
+       "end": 418.1
+      },
+      {
+       "text": "time",
+       "start": 418.1,
+       "end": 418.31
+      },
+      {
+       "text": "and",
+       "start": 418.31,
+       "end": 418.61
+      },
+      {
+       "text": "i",
+       "start": 418.61,
+       "end": 418.85
+      },
+      {
+       "text": "thought",
+       "start": 418.85,
+       "end": 418.9
+      },
+      {
+       "text": "i",
+       "start": 418.88,
+       "end": 419.09
+      },
+      {
+       "text": "spotted",
+       "start": 419.09,
+       "end": 419.45
+      },
+      {
+       "text": "a",
+       "start": 419.45,
+       "end": 419.63
+      },
+      {
+       "text": "friend",
+       "start": 419.63,
+       "end": 419.87
+      },
+      {
+       "text": "of",
+       "start": 419.87,
+       "end": 419.99
+      },
+      {
+       "text": "mine",
+       "start": 419.99,
+       "end": 420.17
+      },
+      {
+       "text": "at",
+       "start": 420.17,
+       "end": 420.44
+      },
+      {
+       "text": "a",
+       "start": 420.44,
+       "end": 420.86
+      },
+      {
+       "text": "dinner",
+       "start": 420.86,
+       "end": 421.16
+      },
+      {
+       "text": "table",
+       "start": 421.16,
+       "end": 421.4
+      },
+      {
+       "text": "so",
+       "start": 421.4,
+       "end": 422.18
+      },
+      {
+       "text": "i",
+       "start": 422.18,
+       "end": 422.23
+      },
+      {
+       "text": "awkwardly",
+       "start": 422.21,
+       "end": 422.84
+      },
+      {
+       "text": "approached",
+       "start": 422.84,
+       "end": 423.26
+      },
+      {
+       "text": "got",
+       "start": 423.26,
+       "end": 423.62
+      },
+      {
+       "text": "really",
+       "start": 423.62,
+       "end": 423.92
+      },
+      {
+       "text": "close",
+       "start": 423.92,
+       "end": 424.1
+      },
+      {
+       "text": "to",
+       "start": 424.1,
+       "end": 424.22
+      },
+      {
+       "text": "the",
+       "start": 424.22,
+       "end": 424.31
+      },
+      {
+       "text": "table",
+       "start": 424.31,
+       "end": 424.61
+      },
+      {
+       "text": "and",
+       "start": 424.61,
+       "end": 424.73
+      },
+      {
+       "text": "then",
+       "start": 424.73,
+       "end": 424.82
+      },
+      {
+       "text": "realized",
+       "start": 424.82,
+       "end": 425.21
+      },
+      {
+       "text": "it",
+       "start": 425.21,
+       "end": 425.39
+      },
+      {
+       "text": "wasn't",
+       "start": 425.39,
+       "end": 425.66
+      },
+      {
+       "text": "my",
+       "start": 425.66,
+       "end": 426.14
+      },
+      {
+       "text": "friend",
+       "start": 426.14,
+       "end": 426.74
+      },
+      {
+       "text": "and",
+       "start": 426.74,
+       "end": 427.28
+      },
+      {
+       "text": "then",
+       "start": 427.28,
+       "end": 427.79
+      },
+      {
+       "text": "i",
+       "start": 427.79,
+       "end": 427.84
+      },
+      {
+       "text": "ended",
+       "start": 427.82,
+       "end": 428.12
+      },
+      {
+       "text": "up",
+       "start": 428.12,
+       "end": 428.24
+      },
+      {
+       "text": "realizing",
+       "start": 428.24,
+       "end": 428.39
+      },
+      {
+       "text": "it",
+       "start": 428.39,
+       "end": 428.9
+      },
+      {
+       "text": "was",
+       "start": 428.9,
+       "end": 429.37
+      },
+      {
+       "text": "a",
+       "start": 429.37,
+       "end": 430.37
+      },
+      {
+       "text": "dinner",
+       "start": 430.37,
+       "end": 431.36
+      },
+      {
+       "text": "between",
+       "start": 431.36,
+       "end": 431.93
+      },
+      {
+       "text": "sierra",
+       "start": 431.93,
+       "end": 432.65
+      },
+      {
+       "text": "and",
+       "start": 432.65,
+       "end": 433.01
+      },
+      {
+       "text": "her",
+       "start": 433.01,
+       "end": 433.22
+      },
+      {
+       "text": "husband",
+       "start": 433.22,
+       "end": 433.61
+      },
+      {
+       "text": "russell",
+       "start": 433.61,
+       "end": 433.82
+      },
+      {
+       "text": "wilson",
+       "start": 433.82,
+       "end": 434.33
+      },
+      {
+       "text": "and",
+       "start": 434.33,
+       "end": 434.74
+      },
+      {
+       "text": "i",
+       "start": 434.74,
+       "end": 435.74
+      },
+      {
+       "text": "kind",
+       "start": 435.74,
+       "end": 436.16
+      },
+      {
+       "text": "of",
+       "start": 436.16,
+       "end": 436.22
+      },
+      {
+       "text": "bum-rushed",
+       "start": 436.22,
+       "end": 436.97
+      },
+      {
+       "text": "it",
+       "start": 436.97,
+       "end": 437.15
+      },
+      {
+       "text": "very",
+       "start": 437.15,
+       "end": 437.77
+      },
+      {
+       "text": "weirdly",
+       "start": 437.77,
+       "end": 438.77
+      },
+      {
+       "text": "and",
+       "start": 438.77,
+       "end": 439.07
+      },
+      {
+       "text": "operably",
+       "start": 439.07,
+       "end": 439.76
+      },
+      {
+       "text": "oh",
+       "start": 439.76,
+       "end": 439.94
+      },
+      {
+       "text": "no",
+       "start": 439.94,
+       "end": 440.84
+      },
+      {
+       "text": "so",
+       "start": 440.84,
+       "end": 441.05
+      },
+      {
+       "text": "if",
+       "start": 441.05,
+       "end": 441.17
+      },
+      {
+       "text": "they're",
+       "start": 441.17,
+       "end": 441.32
+      },
+      {
+       "text": "watching",
+       "start": 441.32,
+       "end": 441.47
+      },
+      {
+       "text": "this",
+       "start": 441.47,
+       "end": 441.77
+      },
+      {
+       "text": "i'm",
+       "start": 441.77,
+       "end": 442.01
+      },
+      {
+       "text": "sorry",
+       "start": 442.01,
+       "end": 442.43
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 23,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 24,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 25,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 26,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 27,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 28,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 29,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 30,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 31,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 32,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 33,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 34,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 35,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 36,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 37,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 38,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 39,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 40,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 41,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 42,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 43,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 44,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 45,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 46,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 47,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 48,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 49,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 50,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 51,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 52,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 53,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 54,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 55,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 56,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 57,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 58,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 59,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 60,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 61,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 62,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 63,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 64,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 65,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 66,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 67,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 68,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 69,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 70,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 71,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 72,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 73,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 74,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 75,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 76,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 77,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 78,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 79,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "jfhEbHJoZZ8",
+   "videoTitle": "Hailey Bieber Answers 73 Questions | Vogue",
+   "channel": "Vogue",
+   "sourceUrl": "https://www.youtube.com/watch?v=jfhEbHJoZZ8",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e49",
+   "start": 341.6,
+   "end": 354.0,
+   "timeLabel": "5:42–5:54",
+   "tier": "sentence",
+   "functions": [
+    "opinion expression"
+   ],
+   "quote": "i don't think i've ever really been starstruck but i've definitely been taken back by people's beauty one of those people was margot robbie and also giselle i'm she's also really nice she isn't a credible person",
+   "chunks": [
+    "I don't think I've ever really been starstruck",
+    "taken back by people's beauty",
+    "one of those people was Margot Robbie"
+   ],
+   "translationZh": "我觉得我好像从来没有真正追过星，但我确实会被别人的美惊到——其中一个人就是 Margot Robbie，还有 Giselle；她人也特别好，是个特别了不起的人。",
+   "nuanceZh": "先否定再转折：I don't think I've ever really been starstruck 用三层软化（don't think / ever / really）把“不追星”说得很轻，然后 but 一转，用 taken back by people's beauty 把“被惊艳到”说成一种被动的、真诚的反应。",
+   "everyday": "I've never really been starstruck, but some people's beauty does take me by surprise — Margot Robbie is one of them, and so is Gisele. She's also really nice, and such an incredible person.",
+   "pronZh": "starstruck 重读在 struck 上；taken back 里的 taken 轻读，back 稍重，是“被惊到”的口语说法。",
+   "practice": [
+    "日常 Daily life — I don't think I've ever really been starstruck, but I was definitely taken back by how beautiful the sunset was that evening.",
+    "工作 Work — One of those people was my old mentor — she was also really nice, and such an incredible person."
+   ],
+   "flags": [
+    "字幕错误：句尾“she isn't a credible person”是自动字幕的误听（结合语境，她想说的是对方人很好、很了不起），按字幕原样引用，请不要学这个说法。",
+    "快问快答节目（采访者为 Joe Sabia），本条是 Hailey 的回答；采访者的提问未收入。"
+   ],
+   "sentences": [
+    {
+     "id": "e49-s1",
+     "text": "i don't think i've ever really been starstruck but i've definitely been taken back by people's beauty one of those people was margot robbie and also giselle i'm she's also really nice she isn't a credible person",
+     "start": 341.55,
+     "end": 353.97,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e49-s1-p1",
+       "text": "i don't think i've ever really been starstruck",
+       "start": 341.55,
+       "end": 343.89,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e49-s1-p2",
+       "text": "but i've definitely been taken back by people's beauty one of",
+       "start": 343.89,
+       "end": 348.06,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e49-s1-p3",
+       "text": "those people was margot robbie",
+       "start": 348.06,
+       "end": 349.98,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e49-s1-p4",
+       "text": "and also giselle i'm she's also really nice she isn't a",
+       "start": 349.98,
+       "end": 353.6,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e49-s1-p5",
+       "text": "credible person",
+       "start": 353.58,
+       "end": 353.97,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "i",
+       "start": 341.55,
+       "end": 341.88
+      },
+      {
+       "text": "don't",
+       "start": 341.88,
+       "end": 342.36
+      },
+      {
+       "text": "think",
+       "start": 342.36,
+       "end": 342.54
+      },
+      {
+       "text": "i've",
+       "start": 342.54,
+       "end": 342.63
+      },
+      {
+       "text": "ever",
+       "start": 342.63,
+       "end": 342.81
+      },
+      {
+       "text": "really",
+       "start": 342.81,
+       "end": 342.9
+      },
+      {
+       "text": "been",
+       "start": 342.9,
+       "end": 343.17
+      },
+      {
+       "text": "starstruck",
+       "start": 343.17,
+       "end": 343.89
+      },
+      {
+       "text": "but",
+       "start": 343.89,
+       "end": 344.04
+      },
+      {
+       "text": "i've",
+       "start": 344.04,
+       "end": 344.19
+      },
+      {
+       "text": "definitely",
+       "start": 344.19,
+       "end": 344.43
+      },
+      {
+       "text": "been",
+       "start": 344.43,
+       "end": 344.96
+      },
+      {
+       "text": "taken",
+       "start": 344.96,
+       "end": 345.96
+      },
+      {
+       "text": "back",
+       "start": 345.96,
+       "end": 346.2
+      },
+      {
+       "text": "by",
+       "start": 346.2,
+       "end": 346.47
+      },
+      {
+       "text": "people's",
+       "start": 346.47,
+       "end": 346.83
+      },
+      {
+       "text": "beauty",
+       "start": 346.83,
+       "end": 347.25
+      },
+      {
+       "text": "one",
+       "start": 347.25,
+       "end": 347.94
+      },
+      {
+       "text": "of",
+       "start": 347.94,
+       "end": 348.06
+      },
+      {
+       "text": "those",
+       "start": 348.06,
+       "end": 348.21
+      },
+      {
+       "text": "people",
+       "start": 348.21,
+       "end": 348.51
+      },
+      {
+       "text": "was",
+       "start": 348.51,
+       "end": 348.8
+      },
+      {
+       "text": "margot",
+       "start": 348.8,
+       "end": 349.8
+      },
+      {
+       "text": "robbie",
+       "start": 349.8,
+       "end": 349.98
+      },
+      {
+       "text": "and",
+       "start": 349.98,
+       "end": 350.34
+      },
+      {
+       "text": "also",
+       "start": 350.34,
+       "end": 351.24
+      },
+      {
+       "text": "giselle",
+       "start": 351.24,
+       "end": 351.6
+      },
+      {
+       "text": "i'm",
+       "start": 351.6,
+       "end": 351.87
+      },
+      {
+       "text": "she's",
+       "start": 351.87,
+       "end": 352.05
+      },
+      {
+       "text": "also",
+       "start": 352.05,
+       "end": 352.2
+      },
+      {
+       "text": "really",
+       "start": 352.2,
+       "end": 352.44
+      },
+      {
+       "text": "nice",
+       "start": 352.44,
+       "end": 352.74
+      },
+      {
+       "text": "she",
+       "start": 352.74,
+       "end": 353.34
+      },
+      {
+       "text": "isn't",
+       "start": 353.34,
+       "end": 353.55
+      },
+      {
+       "text": "a",
+       "start": 353.55,
+       "end": 353.6
+      },
+      {
+       "text": "credible",
+       "start": 353.58,
+       "end": 353.7
+      },
+      {
+       "text": "person",
+       "start": 353.7,
+       "end": 353.97
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 23,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 24,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 25,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 26,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 27,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 28,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 29,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 30,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 31,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 32,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 33,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 34,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 35,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 36,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "jfhEbHJoZZ8",
+   "videoTitle": "Hailey Bieber Answers 73 Questions | Vogue",
+   "channel": "Vogue",
+   "sourceUrl": "https://www.youtube.com/watch?v=jfhEbHJoZZ8",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e50",
+   "start": 388.1,
+   "end": 392.4,
+   "timeLabel": "6:28–6:32",
+   "tier": "micro",
+   "functions": [
+    "emotional expression"
+   ],
+   "quote": "sometimes i actually really appreciate when people come up and want to just have a conversation",
+   "chunks": [
+    "I actually really appreciate",
+    "just have a conversation"
+   ],
+   "translationZh": "有时候我真的很感激，有人走过来只是想好好聊聊天。",
+   "nuanceZh": "actually + really + appreciate 三层叠加，把“感激”说得很真诚；just have a conversation 把期待放得很低——不要合影，只要聊天，反而显得珍惜。",
+   "everyday": "Sometimes I really appreciate it when people come up just to have a conversation.",
+   "pronZh": "actually really appreciate 三个词连读要快，appreciate 的重音在 -ci- 上，是整句的情绪落点。",
+   "practice": [
+    "社交 Social — I actually really appreciate when people come up and just want to have a conversation instead of asking for a photo.",
+    "工作 Work — I really appreciate when teammates come to me just to talk through an idea, not only when something is broken."
+   ],
+   "flags": [
+    "快问快答节目（采访者为 Joe Sabia），本条是 Hailey 的回答；采访者的提问未收入。"
+   ],
+   "sentences": [
+    {
+     "id": "e50-s1",
+     "text": "sometimes i actually really appreciate when people come up and want to just have a conversation",
+     "start": 388.05,
+     "end": 392.37,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e50-s1-p1",
+       "text": "sometimes i actually really appreciate",
+       "start": 388.05,
+       "end": 390.21,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e50-s1-p2",
+       "text": "when people come up",
+       "start": 390.21,
+       "end": 390.95,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e50-s1-p3",
+       "text": "and want to just have a conversation",
+       "start": 390.93,
+       "end": 392.37,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "sometimes",
+       "start": 388.05,
+       "end": 388.92
+      },
+      {
+       "text": "i",
+       "start": 388.92,
+       "end": 389.19
+      },
+      {
+       "text": "actually",
+       "start": 389.19,
+       "end": 389.37
+      },
+      {
+       "text": "really",
+       "start": 389.37,
+       "end": 389.76
+      },
+      {
+       "text": "appreciate",
+       "start": 389.76,
+       "end": 390.21
+      },
+      {
+       "text": "when",
+       "start": 390.21,
+       "end": 390.36
+      },
+      {
+       "text": "people",
+       "start": 390.36,
+       "end": 390.42
+      },
+      {
+       "text": "come",
+       "start": 390.42,
+       "end": 390.9
+      },
+      {
+       "text": "up",
+       "start": 390.9,
+       "end": 390.95
+      },
+      {
+       "text": "and",
+       "start": 390.93,
+       "end": 391.23
+      },
+      {
+       "text": "want",
+       "start": 391.23,
+       "end": 391.65
+      },
+      {
+       "text": "to",
+       "start": 391.65,
+       "end": 391.74
+      },
+      {
+       "text": "just",
+       "start": 391.74,
+       "end": 391.89
+      },
+      {
+       "text": "have",
+       "start": 391.89,
+       "end": 392.01
+      },
+      {
+       "text": "a",
+       "start": 392.01,
+       "end": 392.06
+      },
+      {
+       "text": "conversation",
+       "start": 392.04,
+       "end": 392.37
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "jfhEbHJoZZ8",
+   "videoTitle": "Hailey Bieber Answers 73 Questions | Vogue",
+   "channel": "Vogue",
+   "sourceUrl": "https://www.youtube.com/watch?v=jfhEbHJoZZ8",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e51",
+   "start": 119.1,
+   "end": 126.1,
+   "timeLabel": "1:59–2:06",
+   "tier": "micro",
+   "functions": [
+    "personal history"
+   ],
+   "quote": "we were on a trip to the bahamas and we were alone in a house just the two of us it's very special",
+   "chunks": [
+    "just the two of us",
+    "it's very special"
+   ],
+   "translationZh": "我们当时在巴哈马旅行，就我们两个人住在一栋房子里，特别特别难忘。",
+   "nuanceZh": "细节很少，但 just the two of us 和 it's very special 两个短语就把私密感说足了；不展开细节也是一种分寸感。",
+   "everyday": "We were on a trip to the Bahamas, just the two of us in a house. It was very special.",
+   "pronZh": "just the two of us 读得轻而快，是整句里最亲密的部分；very special 里的 very 稍重，是情绪的落点。",
+   "practice": [
+    "旅行 Travel — We were on a trip to the coast, just the two of us in a little house. It was very special.",
+    "日常 Daily life — My favorite trips are the ones where it's just the two of us, no big plans, just time together."
+   ],
+   "flags": [
+    "快问快答节目（采访者为 Joe Sabia），本条是 Hailey 回答“他怎么向你求婚的”时的原话；采访者的提问未收入。"
+   ],
+   "sentences": [
+    {
+     "id": "e51-s1",
+     "text": "we were on a trip to the bahamas and we were alone in a house just the two of us it's very special",
+     "start": 119.1,
+     "end": 126.09,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e51-s1-p1",
+       "text": "we were on a trip to the bahamas",
+       "start": 119.1,
+       "end": 121.95,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e51-s1-p2",
+       "text": "and we were alone in a house just the two of",
+       "start": 121.95,
+       "end": 125.13,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e51-s1-p3",
+       "text": "us it's very special",
+       "start": 125.13,
+       "end": 126.09,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "we",
+       "start": 119.1,
+       "end": 120.03
+      },
+      {
+       "text": "were",
+       "start": 120.03,
+       "end": 120.36
+      },
+      {
+       "text": "on",
+       "start": 120.36,
+       "end": 120.78
+      },
+      {
+       "text": "a",
+       "start": 120.78,
+       "end": 120.869
+      },
+      {
+       "text": "trip",
+       "start": 120.869,
+       "end": 121.229
+      },
+      {
+       "text": "to",
+       "start": 121.229,
+       "end": 121.38
+      },
+      {
+       "text": "the",
+       "start": 121.38,
+       "end": 121.43
+      },
+      {
+       "text": "bahamas",
+       "start": 121.409,
+       "end": 121.95
+      },
+      {
+       "text": "and",
+       "start": 121.95,
+       "end": 122.0
+      },
+      {
+       "text": "we",
+       "start": 121.979,
+       "end": 122.549
+      },
+      {
+       "text": "were",
+       "start": 122.549,
+       "end": 122.67
+      },
+      {
+       "text": "alone",
+       "start": 122.67,
+       "end": 122.939
+      },
+      {
+       "text": "in",
+       "start": 122.939,
+       "end": 123.0
+      },
+      {
+       "text": "a",
+       "start": 123.0,
+       "end": 123.84
+      },
+      {
+       "text": "house",
+       "start": 123.84,
+       "end": 124.259
+      },
+      {
+       "text": "just",
+       "start": 124.259,
+       "end": 124.619
+      },
+      {
+       "text": "the",
+       "start": 124.619,
+       "end": 124.829
+      },
+      {
+       "text": "two",
+       "start": 124.829,
+       "end": 125.009
+      },
+      {
+       "text": "of",
+       "start": 125.009,
+       "end": 125.13
+      },
+      {
+       "text": "us",
+       "start": 125.13,
+       "end": 125.31
+      },
+      {
+       "text": "it's",
+       "start": 125.31,
+       "end": 125.7
+      },
+      {
+       "text": "very",
+       "start": 125.7,
+       "end": 125.85
+      },
+      {
+       "text": "special",
+       "start": 125.85,
+       "end": 126.09
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
        "cues": [
         "level"
        ],
