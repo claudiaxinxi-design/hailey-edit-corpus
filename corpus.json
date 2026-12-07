@@ -1,10 +1,10 @@
 {
  "meta": {
   "schemaVersion": 1,
-  "corpusVersion": "1.3.5",
-  "updatedAt": "2026-12-04T10:07:11-06:00",
-  "entryCount": 59,
-  "videoCount": 14,
+  "corpusVersion": "1.3.6",
+  "updatedAt": "2026-12-07T10:01:47-06:00",
+  "entryCount": 63,
+  "videoCount": 15,
   "changelog": [
    {
     "version": "1.0.0",
@@ -213,6 +213,23 @@
      "e25"
     ],
     "note": "Backfill batch 2026-12-04: Owen Thiele, \"I'm moving in with Hailey Bieber | In Your Dreams With Owen Thiele\" (HXkC1NtUcgE, 2025-10-24, auto captions, ~55 min) — 4 new entries e56-e59 with verified word-level caption timing (motherhood, Botox/TMJ, trans-rumour reply, young-mom daunting). Host questions/interjections excluded; one dropped \"Yeah.\" and one dropped \"Wait, totally.\" are flagged on e56/e58. Sentences backfill for e22-e25 (GQ Actually Me): the manual caption track fetched fine this run, so all four gain `sentences` with verified cue boundaries (word tokens null, wordTimingBasis \"unavailable\" — manual track carries no per-word offsets). No new releases qualified (only DealBook commentary/re-uploads/shorts)."
+   },
+   {
+    "version": "1.3.6",
+    "date": "2026-12-07",
+    "added": [
+     "e60",
+     "e61",
+     "e62",
+     "e63"
+    ],
+    "sentencesAdded": [
+     "e60",
+     "e61",
+     "e62",
+     "e63"
+    ],
+    "note": "Backfill batch 2026-12-07: Hailey Rhode Bieber, \"Smoothie Queens Gwyneth Paltrow & Hailey chat skincare & play game of smells | WHO'S IN MY BATHROOM?\" (Y6Snp_DXeHU, 2022-07-27, auto captions, ~19:28) — 4 new entries e60-e63 with verified word-level caption timing (show intro, nepotism question setup, glazed donut concept, goop pioneer praise). All Hailey-only spans; Gwyneth's turns/interjections excluded; the [Music] tag in the intro is dropped. Caption errors flagged in place (Haley for Hailey; \"situation\"; \"this kind\"; \"freshly glazed\" where the caption stream drops the final \"donut\" — quote cut at the caption boundary). No new releases qualified (only DealBook commentary/reaction videos, re-uploads and shorts). No sentences backfill needed: all 59 prior entries already carry `sentences` as of v1.3.5."
    }
   ]
  },
@@ -312,22 +329,6 @@
    "url": "https://www.youtube.com/watch?v=jfhEbHJoZZ8",
    "captionType": "auto",
    "type": "73 Questions Q&A（快问快答）"
-  },
-  {
-   "videoId": "klEOw04Zva0",
-   "title": "Hailey Bieber On The Early Late Night Show | Dixie D’Amelio",
-   "channel": "Dixie D'Amelio",
-   "url": "https://www.youtube.com/watch?v=klEOw04Zva0",
-   "captionType": "auto",
-   "type": "Interview"
-  },
-  {
-   "videoId": "HXkC1NtUcgE",
-   "title": "I'm moving in with Hailey Bieber | In Your Dreams With Owen Thiele",
-   "channel": "In Your Dreams With Owen Thiele",
-   "url": "https://www.youtube.com/watch?v=HXkC1NtUcgE",
-   "captionType": "auto",
-   "type": "Podcast interview"
   }
  ],
  "entries": [
@@ -59457,6 +59458,2831 @@
        "cues": [
         "stress",
         "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "Y6Snp_DXeHU",
+   "videoTitle": "Smoothie Queens Gwyneth Paltrow & Hailey chat skincare & play game of smells | WHO'S IN MY BATHROOM?",
+   "channel": "Hailey Rhode Bieber",
+   "sourceUrl": "https://www.youtube.com/watch?v=Y6Snp_DXeHU",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e60",
+   "start": 0.0,
+   "end": 31.88,
+   "timeLabel": "0:00–0:32",
+   "tier": "extended",
+   "functions": [
+    "process description",
+    "emotional expression"
+   ],
+   "quote": "hello everyone it's Haley and we are back today with another episode of who's in my bathroom in the new beautifully refurnished bathroom thanks to Pottery Barn I am so excited about today's situation in the bathroom I actually can't even believe I'm about to say who this next guest is please help me welcome Gwyneth Paltrow",
+   "chunks": [
+    "we are back today with another episode of who's in my bathroom",
+    "I am so excited",
+    "please help me welcome Gwyneth Paltrow"
+   ],
+   "translationZh": "大家好，我是 Hailey，又回来啦，今天是 who's in my bathroom 的新一期。在 Pottery Barn 重新布置过的漂亮浴室里，我对今天这期节目超级兴奋，我简直不敢相信接下来要介绍的这位嘉宾是谁——请欢迎 Gwyneth Paltrow！",
+   "nuanceZh": "主持人开场的固定结构：先打招呼再报节目名——hello everyone it's Hailey and we are back today with another episode of who's in my bathroom，一句话把身份、回归、节目名全交代了；in the new beautifully refurnished bathroom thanks to Pottery Barn 顺手谢了赞助商，语气很轻；I am so excited about today's situation in the bathroom 用 so excited 先把期待值拉满；I actually can't even believe I'm about to say who this next guest is 里的 actually + can't even believe 是造悬念的说法——不是真的不敢相信，是在给嘉宾抬轿子；please help me welcome 是请嘉宾出场的固定句式。",
+   "everyday": "Hey everyone, it's Hailey — we're back with another episode of Who's in My Bathroom, in my newly redone bathroom, thanks to Pottery Barn. I'm so excited about today's episode — I honestly can't believe I'm about to introduce this next guest. Please welcome Gwyneth Paltrow!",
+   "pronZh": "Pottery Barn 读作 POT-uh-ree Barn；refurnished 重音在第二音节；actually 读得很快，几乎像 ACK-shuh-lee；welcome 里的 -come 轻读，整句 please help me welcome… 是主持人请嘉宾出场的固定说法。",
+   "practice": [
+    "日常 Daily life — I'm so excited about today's episode — I honestly can't believe who's coming over tonight.",
+    "工作 Work — Please help me welcome our next speaker — I am so excited to have her here today."
+   ],
+   "flags": [
+    "YouTube 节目 Who's in My Bathroom?（Hailey 自己的频道），本条是开场白，Hailey 独白。",
+    "字幕说明：自动字幕把她的名字写成 Haley；today's situation in the bathroom 疑似误听，按字幕原样引用；[Music] 为字幕标签，已略去。"
+   ],
+   "sentences": [
+    {
+     "id": "e60-s1",
+     "text": "hello everyone it's Haley and we are back today with another episode of who's in my bathroom in the new beautifully refurnished bathroom thanks to Pottery Barn I am so excited about today's situation in the bathroom I actually can't even believe I'm about to say who this next guest is please help me welcome Gwyneth Paltrow",
+     "start": 0.0,
+     "end": 31.88,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e60-s1-p1",
+       "text": "hello everyone it's Haley",
+       "start": 0.0,
+       "end": 1.92,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e60-s1-p2",
+       "text": "and we are back today with another episode of who's in",
+       "start": 1.92,
+       "end": 5.16,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e60-s1-p3",
+       "text": "my bathroom in the new beautifully refurnished bathroom thanks to Pottery",
+       "start": 5.16,
+       "end": 15.719,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e60-s1-p4",
+       "text": "Barn I am so excited about today's situation in the bathroom",
+       "start": 15.719,
+       "end": 21.619,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e60-s1-p5",
+       "text": "I actually can't even believe I'm about to say",
+       "start": 21.619,
+       "end": 24.42,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e60-s1-p6",
+       "text": "who this next guest is please help me welcome Gwyneth Paltrow",
+       "start": 24.42,
+       "end": 31.88,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "hello",
+       "start": 0.0,
+       "end": 0.539
+      },
+      {
+       "text": "everyone",
+       "start": 0.539,
+       "end": 0.96
+      },
+      {
+       "text": "it's",
+       "start": 0.96,
+       "end": 1.439
+      },
+      {
+       "text": "Haley",
+       "start": 1.439,
+       "end": 1.92
+      },
+      {
+       "text": "and",
+       "start": 1.92,
+       "end": 2.399
+      },
+      {
+       "text": "we",
+       "start": 2.399,
+       "end": 2.639
+      },
+      {
+       "text": "are",
+       "start": 2.639,
+       "end": 2.76
+      },
+      {
+       "text": "back",
+       "start": 2.76,
+       "end": 3.0
+      },
+      {
+       "text": "today",
+       "start": 3.0,
+       "end": 3.24
+      },
+      {
+       "text": "with",
+       "start": 3.24,
+       "end": 3.659
+      },
+      {
+       "text": "another",
+       "start": 3.659,
+       "end": 3.899
+      },
+      {
+       "text": "episode",
+       "start": 3.899,
+       "end": 4.259
+      },
+      {
+       "text": "of",
+       "start": 4.259,
+       "end": 4.68
+      },
+      {
+       "text": "who's",
+       "start": 4.68,
+       "end": 4.92
+      },
+      {
+       "text": "in",
+       "start": 4.92,
+       "end": 5.16
+      },
+      {
+       "text": "my",
+       "start": 5.16,
+       "end": 5.339
+      },
+      {
+       "text": "bathroom",
+       "start": 5.339,
+       "end": 5.77
+      },
+      {
+       "text": "in",
+       "start": 11.16,
+       "end": 11.519
+      },
+      {
+       "text": "the",
+       "start": 11.519,
+       "end": 11.759
+      },
+      {
+       "text": "new",
+       "start": 11.759,
+       "end": 11.94
+      },
+      {
+       "text": "beautifully",
+       "start": 11.94,
+       "end": 12.559
+      },
+      {
+       "text": "refurnished",
+       "start": 12.559,
+       "end": 13.559
+      },
+      {
+       "text": "bathroom",
+       "start": 13.559,
+       "end": 14.16
+      },
+      {
+       "text": "thanks",
+       "start": 14.16,
+       "end": 14.82
+      },
+      {
+       "text": "to",
+       "start": 14.82,
+       "end": 15.179
+      },
+      {
+       "text": "Pottery",
+       "start": 15.179,
+       "end": 15.719
+      },
+      {
+       "text": "Barn",
+       "start": 15.719,
+       "end": 15.839
+      },
+      {
+       "text": "I",
+       "start": 15.839,
+       "end": 16.74
+      },
+      {
+       "text": "am",
+       "start": 16.74,
+       "end": 16.92
+      },
+      {
+       "text": "so",
+       "start": 16.92,
+       "end": 17.16
+      },
+      {
+       "text": "excited",
+       "start": 17.16,
+       "end": 17.46
+      },
+      {
+       "text": "about",
+       "start": 17.46,
+       "end": 17.76
+      },
+      {
+       "text": "today's",
+       "start": 17.76,
+       "end": 18.74
+      },
+      {
+       "text": "situation",
+       "start": 18.74,
+       "end": 19.88
+      },
+      {
+       "text": "in",
+       "start": 19.88,
+       "end": 20.88
+      },
+      {
+       "text": "the",
+       "start": 20.88,
+       "end": 21.0
+      },
+      {
+       "text": "bathroom",
+       "start": 21.0,
+       "end": 21.619
+      },
+      {
+       "text": "I",
+       "start": 21.619,
+       "end": 22.619
+      },
+      {
+       "text": "actually",
+       "start": 22.619,
+       "end": 22.859
+      },
+      {
+       "text": "can't",
+       "start": 22.859,
+       "end": 23.1
+      },
+      {
+       "text": "even",
+       "start": 23.1,
+       "end": 23.279
+      },
+      {
+       "text": "believe",
+       "start": 23.279,
+       "end": 23.519
+      },
+      {
+       "text": "I'm",
+       "start": 23.519,
+       "end": 23.76
+      },
+      {
+       "text": "about",
+       "start": 23.76,
+       "end": 23.939
+      },
+      {
+       "text": "to",
+       "start": 23.939,
+       "end": 24.18
+      },
+      {
+       "text": "say",
+       "start": 24.18,
+       "end": 24.42
+      },
+      {
+       "text": "who",
+       "start": 24.42,
+       "end": 24.779
+      },
+      {
+       "text": "this",
+       "start": 24.779,
+       "end": 24.96
+      },
+      {
+       "text": "next",
+       "start": 24.96,
+       "end": 25.14
+      },
+      {
+       "text": "guest",
+       "start": 25.14,
+       "end": 25.5
+      },
+      {
+       "text": "is",
+       "start": 25.5,
+       "end": 26.46
+      },
+      {
+       "text": "please",
+       "start": 26.46,
+       "end": 27.119
+      },
+      {
+       "text": "help",
+       "start": 27.119,
+       "end": 27.359
+      },
+      {
+       "text": "me",
+       "start": 27.359,
+       "end": 27.539
+      },
+      {
+       "text": "welcome",
+       "start": 27.539,
+       "end": 28.16
+      },
+      {
+       "text": "Gwyneth",
+       "start": 28.16,
+       "end": 29.16
+      },
+      {
+       "text": "Paltrow",
+       "start": 29.16,
+       "end": 31.88
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 23,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 24,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 25,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 26,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 27,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 28,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 29,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 30,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 31,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 32,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 33,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 34,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 35,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 36,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 37,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 38,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 39,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 40,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 41,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 42,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 43,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 44,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 45,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 46,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 47,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 48,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 49,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 50,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 51,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 52,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 53,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 54,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 55,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 56,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "Y6Snp_DXeHU",
+   "videoTitle": "Smoothie Queens Gwyneth Paltrow & Hailey chat skincare & play game of smells | WHO'S IN MY BATHROOM?",
+   "channel": "Hailey Rhode Bieber",
+   "sourceUrl": "https://www.youtube.com/watch?v=Y6Snp_DXeHU",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e61",
+   "start": 169.56,
+   "end": 184.92,
+   "timeLabel": "2:50–3:05",
+   "tier": "conversation",
+   "functions": [
+    "reflection",
+    "opinion expression"
+   ],
+   "quote": "you were saying your mom is also obviously a really talented actress and I was actually having a discussion with someone yesterday about the whole idea of nepotism and I think this is really interesting to ask you because obviously you have this insane career I would love to hear your perspective",
+   "chunks": [
+    "I was actually having a discussion with someone yesterday about the whole idea of nepotism",
+    "I think this is really interesting to ask you",
+    "I would love to hear your perspective"
+   ],
+   "translationZh": "你刚才说你妈妈也是一位非常有才华的演员，我昨天正好在跟人聊“星二代”这个话题，我觉得问你特别合适，因为你的职业生涯这么厉害，我很想听听你的看法。",
+   "nuanceZh": "先接住对方的话再提问：you were saying your mom is also obviously a really talented actress 用 you were saying 把嘉宾刚才的话接回来，显得在认真听；I was actually having a discussion with someone yesterday about the whole idea of nepotism 里的 actually + yesterday 把问题锚定在真实生活里——不是为了节目现编的问题，是昨天刚聊过的事；I think this is really interesting to ask you because obviously you have this insane career 是提问前的铺垫，先肯定对方再问敏感话题；I would love to hear your perspective 是很 Hailey 的收尾——不直接问“你怎么看星二代”，而是说“我想听听你的看法”，把问题打开。",
+   "everyday": "You were saying your mom is also a really talented actress — I was actually talking to someone yesterday about this whole nepotism thing, and I think you're the perfect person to ask, because obviously you've had this incredible career. I'd love to hear your take on it.",
+   "pronZh": "nepotism 读作 NEP-uh-tiz-um，重音在第一音节，是本条关键词；perspective 读作 per-SPEK-tiv，重音在第二音节；actually 在句中读得很轻很快，几乎一带而过。",
+   "practice": [
+    "日常 Daily life — I was actually having a discussion with someone yesterday about the whole idea of working from home — I'd love to hear your perspective.",
+    "工作 Work — I think this is really interesting to ask you because you've been through this before — I would love to hear your perspective."
+   ],
+   "flags": [
+    "Who's in My Bathroom?（Hailey 主持，嘉宾 Gwyneth Paltrow），本条是 Hailey 向嘉宾提问；嘉宾的回答未收入。"
+   ],
+   "sentences": [
+    {
+     "id": "e61-s1",
+     "text": "you were saying your mom is also obviously a really talented actress and I was actually having a discussion with someone yesterday about the whole idea of nepotism and I think this is really interesting to ask you because obviously you have this insane career I would love to hear your perspective",
+     "start": 169.56,
+     "end": 184.92,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e61-s1-p1",
+       "text": "you were saying your mom is also obviously a really talented",
+       "start": 169.56,
+       "end": 173.16,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e61-s1-p2",
+       "text": "actress and I was actually having a discussion with someone yesterday",
+       "start": 173.16,
+       "end": 176.16,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e61-s1-p3",
+       "text": "about the whole idea of nepotism",
+       "start": 176.16,
+       "end": 178.62,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e61-s1-p4",
+       "text": "and I think this is really interesting to ask you",
+       "start": 178.62,
+       "end": 181.08,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e61-s1-p5",
+       "text": "because obviously you have this insane career I would love to",
+       "start": 181.08,
+       "end": 184.26,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e61-s1-p6",
+       "text": "hear your perspective",
+       "start": 184.26,
+       "end": 184.92,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "you",
+       "start": 169.56,
+       "end": 170.28
+      },
+      {
+       "text": "were",
+       "start": 170.28,
+       "end": 170.4
+      },
+      {
+       "text": "saying",
+       "start": 170.4,
+       "end": 170.7
+      },
+      {
+       "text": "your",
+       "start": 170.7,
+       "end": 171.18
+      },
+      {
+       "text": "mom",
+       "start": 171.18,
+       "end": 171.36
+      },
+      {
+       "text": "is",
+       "start": 171.36,
+       "end": 171.599
+      },
+      {
+       "text": "also",
+       "start": 171.599,
+       "end": 171.959
+      },
+      {
+       "text": "obviously",
+       "start": 171.959,
+       "end": 172.319
+      },
+      {
+       "text": "a",
+       "start": 172.319,
+       "end": 172.5
+      },
+      {
+       "text": "really",
+       "start": 172.5,
+       "end": 172.68
+      },
+      {
+       "text": "talented",
+       "start": 172.68,
+       "end": 173.16
+      },
+      {
+       "text": "actress",
+       "start": 173.16,
+       "end": 173.819
+      },
+      {
+       "text": "and",
+       "start": 173.819,
+       "end": 174.18
+      },
+      {
+       "text": "I",
+       "start": 174.18,
+       "end": 174.48
+      },
+      {
+       "text": "was",
+       "start": 174.48,
+       "end": 174.66
+      },
+      {
+       "text": "actually",
+       "start": 174.66,
+       "end": 174.78
+      },
+      {
+       "text": "having",
+       "start": 174.78,
+       "end": 174.959
+      },
+      {
+       "text": "a",
+       "start": 174.959,
+       "end": 175.14
+      },
+      {
+       "text": "discussion",
+       "start": 175.14,
+       "end": 175.44
+      },
+      {
+       "text": "with",
+       "start": 175.44,
+       "end": 175.56
+      },
+      {
+       "text": "someone",
+       "start": 175.56,
+       "end": 175.739
+      },
+      {
+       "text": "yesterday",
+       "start": 175.739,
+       "end": 176.16
+      },
+      {
+       "text": "about",
+       "start": 176.16,
+       "end": 176.7
+      },
+      {
+       "text": "the",
+       "start": 176.7,
+       "end": 177.06
+      },
+      {
+       "text": "whole",
+       "start": 177.06,
+       "end": 177.3
+      },
+      {
+       "text": "idea",
+       "start": 177.3,
+       "end": 177.9
+      },
+      {
+       "text": "of",
+       "start": 177.9,
+       "end": 178.08
+      },
+      {
+       "text": "nepotism",
+       "start": 178.08,
+       "end": 178.62
+      },
+      {
+       "text": "and",
+       "start": 178.62,
+       "end": 179.34
+      },
+      {
+       "text": "I",
+       "start": 179.34,
+       "end": 179.519
+      },
+      {
+       "text": "think",
+       "start": 179.519,
+       "end": 179.64
+      },
+      {
+       "text": "this",
+       "start": 179.64,
+       "end": 179.76
+      },
+      {
+       "text": "is",
+       "start": 179.76,
+       "end": 179.879
+      },
+      {
+       "text": "really",
+       "start": 179.879,
+       "end": 180.06
+      },
+      {
+       "text": "interesting",
+       "start": 180.06,
+       "end": 180.42
+      },
+      {
+       "text": "to",
+       "start": 180.42,
+       "end": 180.659
+      },
+      {
+       "text": "ask",
+       "start": 180.659,
+       "end": 180.84
+      },
+      {
+       "text": "you",
+       "start": 180.84,
+       "end": 181.08
+      },
+      {
+       "text": "because",
+       "start": 181.08,
+       "end": 181.5
+      },
+      {
+       "text": "obviously",
+       "start": 181.5,
+       "end": 182.04
+      },
+      {
+       "text": "you",
+       "start": 182.04,
+       "end": 182.28
+      },
+      {
+       "text": "have",
+       "start": 182.28,
+       "end": 182.4
+      },
+      {
+       "text": "this",
+       "start": 182.4,
+       "end": 182.7
+      },
+      {
+       "text": "insane",
+       "start": 182.7,
+       "end": 183.12
+      },
+      {
+       "text": "career",
+       "start": 183.12,
+       "end": 183.54
+      },
+      {
+       "text": "I",
+       "start": 183.54,
+       "end": 183.9
+      },
+      {
+       "text": "would",
+       "start": 183.9,
+       "end": 184.019
+      },
+      {
+       "text": "love",
+       "start": 184.019,
+       "end": 184.14
+      },
+      {
+       "text": "to",
+       "start": 184.14,
+       "end": 184.26
+      },
+      {
+       "text": "hear",
+       "start": 184.26,
+       "end": 184.319
+      },
+      {
+       "text": "your",
+       "start": 184.319,
+       "end": 184.5
+      },
+      {
+       "text": "perspective",
+       "start": 184.5,
+       "end": 184.92
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 23,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 24,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 25,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 26,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 27,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 28,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 29,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 30,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 31,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 32,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 33,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 34,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 35,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 36,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 37,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 38,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 39,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 40,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 41,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 42,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 43,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 44,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 45,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 46,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 47,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 48,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 49,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 50,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 51,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "Y6Snp_DXeHU",
+   "videoTitle": "Smoothie Queens Gwyneth Paltrow & Hailey chat skincare & play game of smells | WHO'S IN MY BATHROOM?",
+   "channel": "Hailey Rhode Bieber",
+   "sourceUrl": "https://www.youtube.com/watch?v=Y6Snp_DXeHU",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e62",
+   "start": 573.66,
+   "end": 591.9,
+   "timeLabel": "9:34–9:52",
+   "tier": "conversation",
+   "functions": [
+    "product description",
+    "brand philosophy"
+   ],
+   "quote": "I know you're curious about this glazed donut concept I didn't come up with this kind that I feel like has always been in the skincare world for me it's about the look that Sheen that like glowy glazy Sheen I don't want to go to bed at night unless I look like a freshly glazed",
+   "chunks": [
+    "I know you're curious about this glazed donut concept",
+    "for me it's about the look that glowy glazy Sheen",
+    "I don't want to go to bed at night unless I look like a freshly glazed"
+   ],
+   "translationZh": "我知道你对 glazed donut（釉面甜甜圈）这个概念很好奇。这不是我发明的说法，我觉得它在护肤圈里一直都存在。对我来说，它说的是那种亮亮的、像裹了一层釉一样的光泽感。我晚上睡觉前，一定要让自己看起来像刚裹好釉一样才行。",
+   "nuanceZh": "先接住对方的好奇心再解释概念：I know you're curious about this glazed donut concept 一开口就点出对方在想什么；I didn't come up with this 是先否认原创——把概念还给行业，显得不抢功；that I feel like has always been in the skincare world 里的 I feel like 轻轻一转，把“一直存在”说成个人感受而不是定论；for me it's about the look 把抽象概念落到一个视觉标准；that like glowy glazy Sheen 里 glowy 和 glazy 两个自造词并列，是很 Hailey 的说法；I don't want to go to bed at night unless I look like a freshly glazed 用 unless + 夸张画面收尾，把护肤标准说成睡前仪式。",
+   "everyday": "I know you're curious about this whole glazed donut thing. I didn't come up with it — it's always been around in skincare, really. For me it's about the look — that shiny, glowy, glazed finish. I don't want to go to bed at night unless I look like a freshly glazed donut.",
+   "pronZh": "glazed 读作 GLAYZD；donut 在美式口语里常读作 DOH-nut；glowy 和 glazy 是一对很 Hailey 的造词，读的时候 -y 要轻快；freshly 重音在第一音节。",
+   "practice": [
+    "日常 Daily life — I know you're curious about this glazed donut concept — for me it's about the look, that glowy, glazed finish.",
+    "工作 Work — For me it's about the look — I don't want to ship a design unless it feels finished at first glance."
+   ],
+   "flags": [
+    "Who's in My Bathroom?，Hailey 在介绍 Rhode 产品；嘉宾的插话（what are you glazing / oh okay so that's what it is）未收入。",
+    "字幕说明：I didn't come up with this kind 疑似漏词（应为 this kind of thing），按字幕原样引用；句尾 freshly glazed 之后字幕没有 donut 一词，本条按字幕截断，下一词 oh 是嘉宾的插话。"
+   ],
+   "sentences": [
+    {
+     "id": "e62-s1",
+     "text": "I know you're curious about this glazed donut concept I didn't come up with this kind that I feel like has always been in the skincare world for me it's about the look that Sheen that like glowy glazy Sheen I don't want to go to bed at night unless I look like a freshly glazed",
+     "start": 573.66,
+     "end": 591.899,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e62-s1-p1",
+       "text": "I know you're curious about this glazed donut concept I didn't",
+       "start": 573.66,
+       "end": 577.44,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e62-s1-p2",
+       "text": "come up with this kind",
+       "start": 577.44,
+       "end": 579.0,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e62-s1-p3",
+       "text": "that I feel like has always been in the skincare world",
+       "start": 579.0,
+       "end": 581.399,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e62-s1-p4",
+       "text": "for me it's about the look",
+       "start": 581.399,
+       "end": 584.459,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e62-s1-p5",
+       "text": "that Sheen that like glowy glazy Sheen I don't want to",
+       "start": 584.459,
+       "end": 588.779,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e62-s1-p6",
+       "text": "go to bed at night",
+       "start": 588.779,
+       "end": 589.38,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e62-s1-p7",
+       "text": "unless I look like a freshly glazed",
+       "start": 589.38,
+       "end": 591.899,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "start": 573.66,
+       "end": 574.14
+      },
+      {
+       "text": "know",
+       "start": 574.14,
+       "end": 574.26
+      },
+      {
+       "text": "you're",
+       "start": 574.26,
+       "end": 574.38
+      },
+      {
+       "text": "curious",
+       "start": 574.38,
+       "end": 574.68
+      },
+      {
+       "text": "about",
+       "start": 574.68,
+       "end": 574.92
+      },
+      {
+       "text": "this",
+       "start": 574.92,
+       "end": 575.22
+      },
+      {
+       "text": "glazed",
+       "start": 575.22,
+       "end": 575.7
+      },
+      {
+       "text": "donut",
+       "start": 575.7,
+       "end": 575.88
+      },
+      {
+       "text": "concept",
+       "start": 575.88,
+       "end": 576.6
+      },
+      {
+       "text": "I",
+       "start": 576.6,
+       "end": 577.32
+      },
+      {
+       "text": "didn't",
+       "start": 577.32,
+       "end": 577.44
+      },
+      {
+       "text": "come",
+       "start": 577.44,
+       "end": 577.62
+      },
+      {
+       "text": "up",
+       "start": 577.62,
+       "end": 577.74
+      },
+      {
+       "text": "with",
+       "start": 577.74,
+       "end": 577.8
+      },
+      {
+       "text": "this",
+       "start": 577.8,
+       "end": 577.92
+      },
+      {
+       "text": "kind",
+       "start": 577.92,
+       "end": 579.0
+      },
+      {
+       "text": "that",
+       "start": 579.0,
+       "end": 579.54
+      },
+      {
+       "text": "I",
+       "start": 579.54,
+       "end": 579.72
+      },
+      {
+       "text": "feel",
+       "start": 579.72,
+       "end": 579.839
+      },
+      {
+       "text": "like",
+       "start": 579.839,
+       "end": 579.959
+      },
+      {
+       "text": "has",
+       "start": 579.959,
+       "end": 580.14
+      },
+      {
+       "text": "always",
+       "start": 580.14,
+       "end": 580.32
+      },
+      {
+       "text": "been",
+       "start": 580.32,
+       "end": 580.5
+      },
+      {
+       "text": "in",
+       "start": 580.5,
+       "end": 580.74
+      },
+      {
+       "text": "the",
+       "start": 580.74,
+       "end": 580.86
+      },
+      {
+       "text": "skincare",
+       "start": 580.86,
+       "end": 581.1
+      },
+      {
+       "text": "world",
+       "start": 581.1,
+       "end": 581.399
+      },
+      {
+       "text": "for",
+       "start": 581.399,
+       "end": 582.06
+      },
+      {
+       "text": "me",
+       "start": 582.06,
+       "end": 582.3
+      },
+      {
+       "text": "it's",
+       "start": 582.3,
+       "end": 583.14
+      },
+      {
+       "text": "about",
+       "start": 583.14,
+       "end": 583.32
+      },
+      {
+       "text": "the",
+       "start": 583.32,
+       "end": 584.16
+      },
+      {
+       "text": "look",
+       "start": 584.16,
+       "end": 584.459
+      },
+      {
+       "text": "that",
+       "start": 584.459,
+       "end": 584.94
+      },
+      {
+       "text": "Sheen",
+       "start": 584.94,
+       "end": 585.42
+      },
+      {
+       "text": "that",
+       "start": 585.42,
+       "end": 585.72
+      },
+      {
+       "text": "like",
+       "start": 585.72,
+       "end": 585.839
+      },
+      {
+       "text": "glowy",
+       "start": 585.839,
+       "end": 586.5
+      },
+      {
+       "text": "glazy",
+       "start": 586.5,
+       "end": 587.459
+      },
+      {
+       "text": "Sheen",
+       "start": 587.459,
+       "end": 588.0
+      },
+      {
+       "text": "I",
+       "start": 588.0,
+       "end": 588.42
+      },
+      {
+       "text": "don't",
+       "start": 588.42,
+       "end": 588.48
+      },
+      {
+       "text": "want",
+       "start": 588.48,
+       "end": 588.66
+      },
+      {
+       "text": "to",
+       "start": 588.66,
+       "end": 588.779
+      },
+      {
+       "text": "go",
+       "start": 588.779,
+       "end": 588.899
+      },
+      {
+       "text": "to",
+       "start": 588.899,
+       "end": 588.959
+      },
+      {
+       "text": "bed",
+       "start": 588.959,
+       "end": 589.08
+      },
+      {
+       "text": "at",
+       "start": 589.08,
+       "end": 589.26
+      },
+      {
+       "text": "night",
+       "start": 589.26,
+       "end": 589.38
+      },
+      {
+       "text": "unless",
+       "start": 589.38,
+       "end": 589.8
+      },
+      {
+       "text": "I",
+       "start": 589.8,
+       "end": 590.04
+      },
+      {
+       "text": "look",
+       "start": 590.04,
+       "end": 590.22
+      },
+      {
+       "text": "like",
+       "start": 590.22,
+       "end": 590.459
+      },
+      {
+       "text": "a",
+       "start": 590.459,
+       "end": 590.76
+      },
+      {
+       "text": "freshly",
+       "start": 590.76,
+       "end": 591.12
+      },
+      {
+       "text": "glazed",
+       "start": 591.12,
+       "end": 591.899
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 23,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 24,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 25,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 26,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 27,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 28,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 29,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 30,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 31,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 32,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 33,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 34,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 35,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 36,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 37,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 38,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 39,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 40,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 41,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 42,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 43,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 44,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 45,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 46,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 47,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 48,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 49,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 50,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 51,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 52,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 53,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 54,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 55,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "Y6Snp_DXeHU",
+   "videoTitle": "Smoothie Queens Gwyneth Paltrow & Hailey chat skincare & play game of smells | WHO'S IN MY BATHROOM?",
+   "channel": "Hailey Rhode Bieber",
+   "sourceUrl": "https://www.youtube.com/watch?v=Y6Snp_DXeHU",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e63",
+   "start": 384.18,
+   "end": 399.24,
+   "timeLabel": "6:24–6:39",
+   "tier": "conversation",
+   "functions": [
+    "reflection",
+    "observation"
+   ],
+   "quote": "I would say it's because it's exploded essentially and I feel like you were the first person in this industry that really kind of forged ahead with the wellness and the beauty and the health and that's really innovative",
+   "chunks": [
+    "it's exploded essentially",
+    "you were the first person in this industry that really kind of forged ahead",
+    "the wellness and the beauty and the health"
+   ],
+   "translationZh": "我觉得它之所以能做这么大，本质上就是因为它爆发了。而且我觉得，你是这个行业里第一个真正开路的人，在健康、美容和养生这些方面走在前面，这真的很有开创性。",
+   "nuanceZh": "先给判断再给定位：I would say it's because… 里的 I would say 把判断软化——不是断言，是个人看法；it's exploded essentially 是很口语化的判断，exploded 很重，essentially 轻轻收住；and I feel like you were the first person in this industry that really kind of forged ahead with… 用 first person + forged ahead 把对方定位成开路人，really kind of 是很 Hailey 的缓冲——肯定里带一点口语的犹豫；结尾 the wellness and the beauty and the health 三个词并列，把对方的领域一次点齐；that's really innovative 短句收尾，评价点到为止。",
+   "everyday": "I think the reason it blew up is basically that it just exploded. And honestly, I feel like you were the first person in this industry to really forge ahead with wellness and beauty and health — that's genuinely innovative.",
+   "pronZh": "exploded 读作 ex-PLOH-did；forged ahead 里的 forged 读作 FORJD，ahead 重音在第二音节；innovative 读作 IN-uh-vay-tiv，重音在第一音节，是本条的收尾词。",
+   "practice": [
+    "日常 Daily life — I feel like you were the first person in this industry that really kind of forged ahead with the wellness and the beauty and the health.",
+    "工作 Work — She was the first person on the team to really forge ahead with the new workflow — that's really innovative."
+   ],
+   "flags": [
+    "Who's in My Bathroom?，Hailey 在评价嘉宾从演员转型做 goop 的经历；嘉宾的回答未收入。"
+   ],
+   "sentences": [
+    {
+     "id": "e63-s1",
+     "text": "I would say it's because it's exploded essentially and I feel like you were the first person in this industry that really kind of forged ahead with the wellness and the beauty and the health and that's really innovative",
+     "start": 384.18,
+     "end": 399.24,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e63-s1-p1",
+       "text": "I would say it's",
+       "start": 384.18,
+       "end": 385.44,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e63-s1-p2",
+       "text": "because it's exploded essentially",
+       "start": 385.44,
+       "end": 387.3,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e63-s1-p3",
+       "text": "and I feel like you were the first person in this",
+       "start": 387.3,
+       "end": 392.1,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e63-s1-p4",
+       "text": "industry that really kind of forged ahead with the wellness",
+       "start": 392.1,
+       "end": 395.34,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e63-s1-p5",
+       "text": "and the beauty and the health",
+       "start": 395.34,
+       "end": 396.72,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e63-s1-p6",
+       "text": "and that's really innovative",
+       "start": 396.72,
+       "end": 399.24,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "start": 384.18,
+       "end": 384.66
+      },
+      {
+       "text": "would",
+       "start": 384.66,
+       "end": 384.78
+      },
+      {
+       "text": "say",
+       "start": 384.78,
+       "end": 384.9
+      },
+      {
+       "text": "it's",
+       "start": 384.9,
+       "end": 385.44
+      },
+      {
+       "text": "because",
+       "start": 385.44,
+       "end": 385.8
+      },
+      {
+       "text": "it's",
+       "start": 385.8,
+       "end": 386.16
+      },
+      {
+       "text": "exploded",
+       "start": 386.16,
+       "end": 386.699
+      },
+      {
+       "text": "essentially",
+       "start": 386.699,
+       "end": 387.3
+      },
+      {
+       "text": "and",
+       "start": 387.3,
+       "end": 387.84
+      },
+      {
+       "text": "I",
+       "start": 387.84,
+       "end": 388.38
+      },
+      {
+       "text": "feel",
+       "start": 388.38,
+       "end": 388.44
+      },
+      {
+       "text": "like",
+       "start": 388.44,
+       "end": 388.62
+      },
+      {
+       "text": "you",
+       "start": 388.62,
+       "end": 389.22
+      },
+      {
+       "text": "were",
+       "start": 389.22,
+       "end": 389.639
+      },
+      {
+       "text": "the",
+       "start": 389.639,
+       "end": 390.06
+      },
+      {
+       "text": "first",
+       "start": 390.06,
+       "end": 390.36
+      },
+      {
+       "text": "person",
+       "start": 390.36,
+       "end": 390.96
+      },
+      {
+       "text": "in",
+       "start": 390.96,
+       "end": 391.86
+      },
+      {
+       "text": "this",
+       "start": 391.86,
+       "end": 392.1
+      },
+      {
+       "text": "industry",
+       "start": 392.1,
+       "end": 392.52
+      },
+      {
+       "text": "that",
+       "start": 392.52,
+       "end": 393.06
+      },
+      {
+       "text": "really",
+       "start": 393.06,
+       "end": 393.3
+      },
+      {
+       "text": "kind",
+       "start": 393.3,
+       "end": 393.6
+      },
+      {
+       "text": "of",
+       "start": 393.6,
+       "end": 393.72
+      },
+      {
+       "text": "forged",
+       "start": 393.72,
+       "end": 394.319
+      },
+      {
+       "text": "ahead",
+       "start": 394.319,
+       "end": 394.62
+      },
+      {
+       "text": "with",
+       "start": 394.62,
+       "end": 394.86
+      },
+      {
+       "text": "the",
+       "start": 394.86,
+       "end": 395.039
+      },
+      {
+       "text": "wellness",
+       "start": 395.039,
+       "end": 395.34
+      },
+      {
+       "text": "and",
+       "start": 395.34,
+       "end": 395.699
+      },
+      {
+       "text": "the",
+       "start": 395.699,
+       "end": 395.819
+      },
+      {
+       "text": "beauty",
+       "start": 395.819,
+       "end": 396.06
+      },
+      {
+       "text": "and",
+       "start": 396.06,
+       "end": 396.419
+      },
+      {
+       "text": "the",
+       "start": 396.419,
+       "end": 396.539
+      },
+      {
+       "text": "health",
+       "start": 396.539,
+       "end": 396.72
+      },
+      {
+       "text": "and",
+       "start": 396.72,
+       "end": 397.319
+      },
+      {
+       "text": "that's",
+       "start": 397.319,
+       "end": 397.86
+      },
+      {
+       "text": "really",
+       "start": 397.86,
+       "end": 398.1
+      },
+      {
+       "text": "innovative",
+       "start": 398.1,
+       "end": 399.24
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 23,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 24,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 25,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 26,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 27,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 28,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 29,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 30,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 31,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 32,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 33,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 34,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 35,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 36,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 37,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 38,
+       "cues": [
+        "level"
        ],
        "basis": "inferred"
       }
