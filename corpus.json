@@ -1,10 +1,10 @@
 {
  "meta": {
   "schemaVersion": 1,
-  "corpusVersion": "1.3.6",
-  "updatedAt": "2026-12-07T10:01:47-06:00",
-  "entryCount": 63,
-  "videoCount": 15,
+  "corpusVersion": "1.3.7",
+  "updatedAt": "2026-12-09T10:07:58-06:00",
+  "entryCount": 67,
+  "videoCount": 16,
   "changelog": [
    {
     "version": "1.0.0",
@@ -230,6 +230,23 @@
      "e63"
     ],
     "note": "Backfill batch 2026-12-07: Hailey Rhode Bieber, \"Smoothie Queens Gwyneth Paltrow & Hailey chat skincare & play game of smells | WHO'S IN MY BATHROOM?\" (Y6Snp_DXeHU, 2022-07-27, auto captions, ~19:28) — 4 new entries e60-e63 with verified word-level caption timing (show intro, nepotism question setup, glazed donut concept, goop pioneer praise). All Hailey-only spans; Gwyneth's turns/interjections excluded; the [Music] tag in the intro is dropped. Caption errors flagged in place (Haley for Hailey; \"situation\"; \"this kind\"; \"freshly glazed\" where the caption stream drops the final \"donut\" — quote cut at the caption boundary). No new releases qualified (only DealBook commentary/reaction videos, re-uploads and shorts). No sentences backfill needed: all 59 prior entries already carry `sentences` as of v1.3.5."
+   },
+   {
+    "version": "1.3.7",
+    "date": "2026-12-09",
+    "added": [
+     "e64",
+     "e65",
+     "e66",
+     "e67"
+    ],
+    "sentencesAdded": [
+     "e64",
+     "e65",
+     "e66",
+     "e67"
+    ],
+    "note": "Backfill batch 2026-12-09: Demi Lovato, \"4D with Demi Lovato - Guest: Hailey Bieber\" (fLrA6XiiI8o, 2021-09-17, auto captions, ~40:26) — 4 new entries e64-e67 with verified word-level caption timing (web json3 ASR track; ~83-85% of words in the entry windows sit in segs carrying per-word tOffsetMs, the rest fall back to caption cue starts, same treatment as v1.3.6). All Hailey-only spans: the \"big fat narrative\" rumour rebuttal, keeping individuality in marriage (\"I have my own job, I make my own money\"), the Met Gala \"I'm such a feeler\" reply, and the first public confirmation of starting her beauty company (Rhode). Demi's questions and her own Met Gala story excluded. Caption errors flagged in place (\"fine\" for finally; \"don't think this dress look good\" for don't trip / does this dress look good). No new releases qualified (only DealBook commentary/reaction videos, re-uploads and shorts). No sentences backfill needed: all 63 prior entries already carry `sentences` as of v1.3.5."
    }
   ]
  },
@@ -62281,6 +62298,7788 @@
       },
       {
        "wordIndex": 38,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "fLrA6XiiI8o",
+   "videoTitle": "4D with Demi Lovato - Guest: Hailey Bieber",
+   "channel": "Demi Lovato",
+   "sourceUrl": "https://www.youtube.com/watch?v=fLrA6XiiI8o",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e64",
+   "start": 1070.559,
+   "end": 1104.39,
+   "timeLabel": "17:51–18:24",
+   "tier": "extended",
+   "functions": [
+    "boundaries",
+    "self-advocacy"
+   ],
+   "quote": "i think one of the biggest things is you have to know what the truth is behind everything you know there's so many narratives that float around about me about him about us together you know there's one big fat narrative that goes around that's like justin is not nice to her and he mistreats her and i'm just like it's so far from the truth and it's the complete and utter opposite like i i really am lucky to say i'm i'm with someone who is extremely respectful of me who makes me feel special every single day",
+   "chunks": [
+    "there's one big fat narrative",
+    "it's so far from the truth",
+    "the complete and utter opposite",
+    "makes me feel special every single day"
+   ],
+   "translationZh": "我觉得最重要的一点是，你得知道真相到底是什么。你知道，关于我、关于他、关于我们俩，有太多说法在流传。其中有个最大的说法就是，Justin 对她不好、虐待她——我一听就觉得，这离真相也太远了，完全是反的。说真的，我很幸运能说，我身边的人对我特别尊重，每天都让我觉得自己很特别。",
+   "nuanceZh": "先立标准再驳谣言：i think one of the biggest things is you have to know what the truth is behind everything 不是直接反驳，而是先把“知道真相”立为前提；there's so many narratives that float around about me about him about us together 用 narratives + float around 把谣言说成漂浮的东西——不点名、不纠缠具体哪一条；there's one big fat narrative 里的 big fat 是口语加重——不是“一个说法”，是“一个又大又离谱的说法”；it's so far from the truth and it's the complete and utter opposite 用 so far from + complete and utter opposite 两层否定叠加，语气很定；转到正面时用 i really am lucky to say i'm with someone who is extremely respectful of me who makes me feel special every single day——不争论细节，直接亮出自己的真实体验收尾。",
+   "everyday": "I think the biggest thing is knowing what the truth actually is. There are so many stories floating around about me, about him, about us together. There's this one big narrative that Justin isn't nice to me, that he mistreats me — and honestly, it's so far from the truth, it's the complete opposite. I really am lucky to be with someone who respects me so much and makes me feel special every single day.",
+   "pronZh": "narrative 读作 NAR-uh-tiv，重音在第一音节，是本条关键词；mistreats 读作 mis-TREETS；utter 读作 UH-ter，和 opposite 连读时很轻；extremely respectful 里的 extremely 重音在第二音节，respectful 读的时候 -ful 要轻。",
+   "practice": [
+    "日常 Daily life — There's one big narrative that goes around about me, and it's so far from the truth — it's the complete opposite.",
+    "工作 Work — I think one of the biggest things is you have to know what the truth is behind everything before you judge a project."
+   ],
+   "flags": [
+    "4D with Demi Lovato（Demi Lovato 主持，嘉宾 Hailey），本条是 Hailey 回答主持人关于“如何面对攻击和恶评”的提问；主持人的提问未收入。",
+    "字幕说明：自动字幕，全部小写、无标点，按字幕原样引用；句中 i i、i'm i'm 为原话重复，保留。"
+   ],
+   "sentences": [
+    {
+     "id": "e64-s1",
+     "text": "i think one of the biggest things is you have to know what the truth is behind everything you know there's so many narratives that float around about me about him about us together you know there's one big fat narrative that goes around that's like justin is not nice to her and he mistreats her and i'm just like it's so far from the truth and it's the complete and utter opposite like i i really am lucky to say i'm i'm with someone who is extremely respectful of me who makes me feel special every single day",
+     "start": 1070.559,
+     "end": 1104.4,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e64-s1-p1",
+       "text": "i think one of the biggest things is you have to",
+       "start": 1070.559,
+       "end": 1073.52,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e64-s1-p2",
+       "text": "know what the truth is behind everything you know there's",
+       "start": 1073.52,
+       "end": 1076.96,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e64-s1-p3",
+       "text": "so many narratives that float around about me about him about",
+       "start": 1076.96,
+       "end": 1080.64,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e64-s1-p4",
+       "text": "us together you know there's one big fat narrative",
+       "start": 1080.64,
+       "end": 1083.84,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e64-s1-p5",
+       "text": "that goes around that's like justin is not nice to her",
+       "start": 1083.84,
+       "end": 1087.6,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e64-s1-p6",
+       "text": "and he mistreats her",
+       "start": 1087.6,
+       "end": 1088.799,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e64-s1-p7",
+       "text": "and i'm just like it's",
+       "start": 1088.799,
+       "end": 1089.76,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e64-s1-p8",
+       "text": "so far from the truth",
+       "start": 1089.76,
+       "end": 1091.52,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e64-s1-p9",
+       "text": "and it's the complete",
+       "start": 1091.52,
+       "end": 1092.799,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e64-s1-p10",
+       "text": "and utter opposite like i i really am lucky to say",
+       "start": 1092.799,
+       "end": 1096.799,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e64-s1-p11",
+       "text": "i'm i'm with someone",
+       "start": 1096.799,
+       "end": 1097.84,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e64-s1-p12",
+       "text": "who is extremely respectful of me",
+       "start": 1097.84,
+       "end": 1100.96,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e64-s1-p13",
+       "text": "who makes me feel special every single day",
+       "start": 1100.96,
+       "end": 1104.4,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "i",
+       "start": 1070.559,
+       "end": 1070.72
+      },
+      {
+       "text": "think",
+       "start": 1070.72,
+       "end": 1071.039
+      },
+      {
+       "text": "one",
+       "start": 1071.039,
+       "end": 1071.2
+      },
+      {
+       "text": "of",
+       "start": 1071.2,
+       "end": 1071.28
+      },
+      {
+       "text": "the",
+       "start": 1071.28,
+       "end": 1071.36
+      },
+      {
+       "text": "biggest",
+       "start": 1071.36,
+       "end": 1071.76
+      },
+      {
+       "text": "things",
+       "start": 1071.76,
+       "end": 1072.24
+      },
+      {
+       "text": "is",
+       "start": 1072.24,
+       "end": 1072.799
+      },
+      {
+       "text": "you",
+       "start": 1072.799,
+       "end": 1073.039
+      },
+      {
+       "text": "have",
+       "start": 1073.039,
+       "end": 1073.28
+      },
+      {
+       "text": "to",
+       "start": 1073.28,
+       "end": 1073.52
+      },
+      {
+       "text": "know",
+       "start": 1073.52,
+       "end": 1073.76
+      },
+      {
+       "text": "what",
+       "start": 1073.76,
+       "end": 1073.919
+      },
+      {
+       "text": "the",
+       "start": 1073.919,
+       "end": 1074.08
+      },
+      {
+       "text": "truth",
+       "start": 1074.08,
+       "end": 1074.48
+      },
+      {
+       "text": "is",
+       "start": 1074.48,
+       "end": 1074.88
+      },
+      {
+       "text": "behind",
+       "start": 1074.88,
+       "end": 1075.36
+      },
+      {
+       "text": "everything",
+       "start": 1075.36,
+       "end": 1076.32
+      },
+      {
+       "text": "you",
+       "start": 1076.32,
+       "end": 1076.4
+      },
+      {
+       "text": "know",
+       "start": 1076.4,
+       "end": 1076.64
+      },
+      {
+       "text": "there's",
+       "start": 1076.64,
+       "end": 1076.96
+      },
+      {
+       "text": "so",
+       "start": 1076.96,
+       "end": 1077.36
+      },
+      {
+       "text": "many",
+       "start": 1077.36,
+       "end": 1077.679
+      },
+      {
+       "text": "narratives",
+       "start": 1077.679,
+       "end": 1078.16
+      },
+      {
+       "text": "that",
+       "start": 1078.16,
+       "end": 1078.32
+      },
+      {
+       "text": "float",
+       "start": 1078.32,
+       "end": 1078.64
+      },
+      {
+       "text": "around",
+       "start": 1078.64,
+       "end": 1078.88
+      },
+      {
+       "text": "about",
+       "start": 1078.88,
+       "end": 1079.2
+      },
+      {
+       "text": "me",
+       "start": 1079.2,
+       "end": 1079.6
+      },
+      {
+       "text": "about",
+       "start": 1079.6,
+       "end": 1079.919
+      },
+      {
+       "text": "him",
+       "start": 1079.919,
+       "end": 1080.32
+      },
+      {
+       "text": "about",
+       "start": 1080.32,
+       "end": 1080.64
+      },
+      {
+       "text": "us",
+       "start": 1080.64,
+       "end": 1080.799
+      },
+      {
+       "text": "together",
+       "start": 1080.799,
+       "end": 1081.919
+      },
+      {
+       "text": "you",
+       "start": 1081.919,
+       "end": 1082.08
+      },
+      {
+       "text": "know",
+       "start": 1082.08,
+       "end": 1082.24
+      },
+      {
+       "text": "there's",
+       "start": 1082.24,
+       "end": 1082.559
+      },
+      {
+       "text": "one",
+       "start": 1082.559,
+       "end": 1082.88
+      },
+      {
+       "text": "big",
+       "start": 1082.88,
+       "end": 1083.12
+      },
+      {
+       "text": "fat",
+       "start": 1083.12,
+       "end": 1083.44
+      },
+      {
+       "text": "narrative",
+       "start": 1083.44,
+       "end": 1083.84
+      },
+      {
+       "text": "that",
+       "start": 1083.84,
+       "end": 1084.0
+      },
+      {
+       "text": "goes",
+       "start": 1084.0,
+       "end": 1084.24
+      },
+      {
+       "text": "around",
+       "start": 1084.24,
+       "end": 1084.559
+      },
+      {
+       "text": "that's",
+       "start": 1084.559,
+       "end": 1084.799
+      },
+      {
+       "text": "like",
+       "start": 1084.799,
+       "end": 1085.52
+      },
+      {
+       "text": "justin",
+       "start": 1085.52,
+       "end": 1086.16
+      },
+      {
+       "text": "is",
+       "start": 1086.16,
+       "end": 1086.4
+      },
+      {
+       "text": "not",
+       "start": 1086.4,
+       "end": 1086.64
+      },
+      {
+       "text": "nice",
+       "start": 1086.64,
+       "end": 1086.96
+      },
+      {
+       "text": "to",
+       "start": 1086.96,
+       "end": 1087.12
+      },
+      {
+       "text": "her",
+       "start": 1087.12,
+       "end": 1087.6
+      },
+      {
+       "text": "and",
+       "start": 1087.6,
+       "end": 1087.76
+      },
+      {
+       "text": "he",
+       "start": 1087.76,
+       "end": 1087.919
+      },
+      {
+       "text": "mistreats",
+       "start": 1087.919,
+       "end": 1088.559
+      },
+      {
+       "text": "her",
+       "start": 1088.559,
+       "end": 1088.799
+      },
+      {
+       "text": "and",
+       "start": 1088.799,
+       "end": 1088.88
+      },
+      {
+       "text": "i'm",
+       "start": 1088.88,
+       "end": 1089.039
+      },
+      {
+       "text": "just",
+       "start": 1089.039,
+       "end": 1089.2
+      },
+      {
+       "text": "like",
+       "start": 1089.2,
+       "end": 1089.52
+      },
+      {
+       "text": "it's",
+       "start": 1089.52,
+       "end": 1089.76
+      },
+      {
+       "text": "so",
+       "start": 1089.76,
+       "end": 1090.16
+      },
+      {
+       "text": "far",
+       "start": 1090.16,
+       "end": 1090.72
+      },
+      {
+       "text": "from",
+       "start": 1090.72,
+       "end": 1090.96
+      },
+      {
+       "text": "the",
+       "start": 1090.96,
+       "end": 1091.12
+      },
+      {
+       "text": "truth",
+       "start": 1091.12,
+       "end": 1091.52
+      },
+      {
+       "text": "and",
+       "start": 1091.52,
+       "end": 1091.6
+      },
+      {
+       "text": "it's",
+       "start": 1091.6,
+       "end": 1091.84
+      },
+      {
+       "text": "the",
+       "start": 1091.84,
+       "end": 1092.08
+      },
+      {
+       "text": "complete",
+       "start": 1092.08,
+       "end": 1092.799
+      },
+      {
+       "text": "and",
+       "start": 1092.799,
+       "end": 1092.96
+      },
+      {
+       "text": "utter",
+       "start": 1092.96,
+       "end": 1093.36
+      },
+      {
+       "text": "opposite",
+       "start": 1093.36,
+       "end": 1093.919
+      },
+      {
+       "text": "like",
+       "start": 1093.919,
+       "end": 1094.799
+      },
+      {
+       "text": "i",
+       "start": 1094.799,
+       "end": 1095.12
+      },
+      {
+       "text": "i",
+       "start": 1095.12,
+       "end": 1095.44
+      },
+      {
+       "text": "really",
+       "start": 1095.44,
+       "end": 1095.919
+      },
+      {
+       "text": "am",
+       "start": 1095.919,
+       "end": 1096.16
+      },
+      {
+       "text": "lucky",
+       "start": 1096.16,
+       "end": 1096.48
+      },
+      {
+       "text": "to",
+       "start": 1096.48,
+       "end": 1096.64
+      },
+      {
+       "text": "say",
+       "start": 1096.64,
+       "end": 1096.799
+      },
+      {
+       "text": "i'm",
+       "start": 1096.799,
+       "end": 1097.039
+      },
+      {
+       "text": "i'm",
+       "start": 1097.039,
+       "end": 1097.2
+      },
+      {
+       "text": "with",
+       "start": 1097.2,
+       "end": 1097.44
+      },
+      {
+       "text": "someone",
+       "start": 1097.44,
+       "end": 1097.84
+      },
+      {
+       "text": "who",
+       "start": 1097.84,
+       "end": 1098.799
+      },
+      {
+       "text": "is",
+       "start": 1098.799,
+       "end": 1099.039
+      },
+      {
+       "text": "extremely",
+       "start": 1099.039,
+       "end": 1099.679
+      },
+      {
+       "text": "respectful",
+       "start": 1099.679,
+       "end": 1100.32
+      },
+      {
+       "text": "of",
+       "start": 1100.32,
+       "end": 1100.48
+      },
+      {
+       "text": "me",
+       "start": 1100.48,
+       "end": 1100.96
+      },
+      {
+       "text": "who",
+       "start": 1100.96,
+       "end": 1101.76
+      },
+      {
+       "text": "makes",
+       "start": 1101.76,
+       "end": 1102.08
+      },
+      {
+       "text": "me",
+       "start": 1102.08,
+       "end": 1102.24
+      },
+      {
+       "text": "feel",
+       "start": 1102.24,
+       "end": 1102.48
+      },
+      {
+       "text": "special",
+       "start": 1102.48,
+       "end": 1103.039
+      },
+      {
+       "text": "every",
+       "start": 1103.039,
+       "end": 1103.2
+      },
+      {
+       "text": "single",
+       "start": 1103.2,
+       "end": 1103.52
+      },
+      {
+       "text": "day",
+       "start": 1103.52,
+       "end": 1104.4
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 23,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 24,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 25,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 26,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 27,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 28,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 29,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 30,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 31,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 32,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 33,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 34,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 35,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 36,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 37,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 38,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 39,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 40,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 41,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 42,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 43,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 44,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 45,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 46,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 47,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 48,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 49,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 50,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 51,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 52,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 53,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 54,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 55,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 56,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 57,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 58,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 59,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 60,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 61,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 62,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 63,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 64,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 65,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 66,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 67,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 68,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 69,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 70,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 71,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 72,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 73,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 74,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 75,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 76,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 77,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 78,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 79,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 80,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 81,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 82,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 83,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 84,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 85,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 86,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 87,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 88,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 89,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 90,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 91,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 92,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 93,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 94,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 95,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 96,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 97,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 98,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "fLrA6XiiI8o",
+   "videoTitle": "4D with Demi Lovato - Guest: Hailey Bieber",
+   "channel": "Demi Lovato",
+   "sourceUrl": "https://www.youtube.com/watch?v=fLrA6XiiI8o",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e65",
+   "start": 1620.24,
+   "end": 1665.59,
+   "timeLabel": "27:00–27:46",
+   "tier": "extended",
+   "functions": [
+    "identity framing",
+    "boundaries"
+   ],
+   "quote": "well i think obviously when you when you marry someone that is really well known you do also accept that people are a lot of the time only gonna be like oh yeah like that's blah blah's wife it doesn't bother me it bothers me when people try to take it and flip it and be like people wouldn't know who you were if you weren't his wife i hate that i disagree i'm sorry but i disagree here's the thing i have blended my whole life with this person so yeah like obviously we're very deeply associated but at the same time i have all my own work relationships i do my own thing i have my own job i make my own money",
+   "chunks": [
+    "it doesn't bother me",
+    "i hate that",
+    "i disagree i'm sorry but i disagree",
+    "i have my own job i make my own money"
+   ],
+   "translationZh": "嗯，我觉得吧，很显然，当你嫁给一个非常有名的人，你也要接受，很多人大部分时间只会说，哦，那是某某的老婆。这倒不困扰我。让我难受的是，有人拿这个做文章，说如果不是他老婆，根本没人知道你是谁——我讨厌这种说法。我不同意，抱歉，我就是不同意。问题是，我已经把我整个人生都和这个人融在一起了，所以是的，显然我们联系非常紧密，但同时，我有我自己的工作关系，我做我自己的事，我有我自己的工作，我自己赚钱。",
+   "nuanceZh": "先接受再划线：well i think obviously when you marry someone that is really well known you do also accept that people are a lot of the time only gonna be like oh yeah like that's blah blah's wife 先承认现实——被叫“某某的老婆”是嫁给名人的一部分；it doesn't bother me 轻轻一句带过；it bothers me when people try to take it and flip it 才是转折——困扰她的不是标签本身，是有人拿标签来否定她；i hate that + i disagree i'm sorry but i disagree 两次直接表态，sorry 不是道歉，是“我知道这话很直接但我就是要说”的缓冲；here's the thing i have blended my whole life with this person 用 here's the thing 亮出核心——不是撇清关系，而是承认融合；收尾用三个并列的 i have my own… / i do my own thing / i have my own job i make my own money，把独立性落到具体事实而不是口号上。",
+   "everyday": "Well, I think obviously when you marry someone really famous, you accept that a lot of the time people are just going to be like, 'Oh, that's so-and-so's wife.' That doesn't bother me. What bothers me is when people take that and twist it — like, nobody would know who you were if you weren't his wife. I hate that. I disagree — I'm sorry, but I disagree. Here's the thing: I've blended my whole life with this person, so yes, obviously we're deeply connected. But at the same time, I have my own work, I do my own thing, I have my own job, I make my own money.",
+   "pronZh": "blah blah's wife 里的 blah blah 读作 BLAH-blah，是“某某”的口语说法；flip it 里的 flip 读作 FLIP，意思是“翻转、曲解”；blended 读作 BLEN-did，是 blend 的过去式。",
+   "practice": [
+    "日常 Daily life — It doesn't bother me when people call me that — what bothers me is when they use it to say I have nothing of my own.",
+    "工作 Work — I have my own job, I make my own money — I do my own thing, and I'm proud of that."
+   ],
+   "flags": [
+    "4D with Demi Lovato，本条是 Hailey 回答主持人关于“如何在婚姻里保持自我”的提问；主持人的提问未收入。",
+    "字幕说明：自动字幕，全部小写、无标点，按字幕原样引用；blah blah's wife 是她原话里的“某某的老婆”。"
+   ],
+   "sentences": [
+    {
+     "id": "e65-s1",
+     "text": "well i think obviously when you when you marry someone that is really well known you do also accept that people are a lot of the time only gonna be like oh yeah like that's blah blah's wife it doesn't bother me it bothers me when people try to take it and flip it and be like people wouldn't know who you were if you weren't his wife i hate that i disagree i'm sorry but i disagree here's the thing i have blended my whole life with this person so yeah like obviously we're very deeply associated but at the same time i have all my own work relationships i do my own thing i have my own job i make my own money",
+     "start": 1620.24,
+     "end": 1665.6,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e65-s1-p1",
+       "text": "well i think obviously",
+       "start": 1620.24,
+       "end": 1623.52,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p2",
+       "text": "when you when you marry someone",
+       "start": 1623.52,
+       "end": 1626.48,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p3",
+       "text": "that is really well known you do also accept",
+       "start": 1626.48,
+       "end": 1630.96,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p4",
+       "text": "that people are a lot of the time only gonna be",
+       "start": 1630.96,
+       "end": 1634.159,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p5",
+       "text": "like oh yeah like that's blah blah's wife it doesn't bother",
+       "start": 1634.159,
+       "end": 1637.6,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p6",
+       "text": "me it bothers me",
+       "start": 1637.6,
+       "end": 1639.12,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p7",
+       "text": "when people try to take it",
+       "start": 1639.12,
+       "end": 1640.24,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p8",
+       "text": "and flip it and be like people wouldn't know",
+       "start": 1640.24,
+       "end": 1642.48,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p9",
+       "text": "who you were if you weren't his wife i hate",
+       "start": 1642.48,
+       "end": 1644.64,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p10",
+       "text": "that i disagree i'm sorry",
+       "start": 1644.64,
+       "end": 1647.12,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p11",
+       "text": "but i disagree here's the thing i have blended my whole",
+       "start": 1647.12,
+       "end": 1650.88,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p12",
+       "text": "life with this person",
+       "start": 1650.88,
+       "end": 1652.24,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p13",
+       "text": "so yeah like obviously we're very deeply associated",
+       "start": 1652.24,
+       "end": 1656.88,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p14",
+       "text": "but at the same time i have all my own work",
+       "start": 1656.88,
+       "end": 1659.76,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p15",
+       "text": "relationships i do my own thing i have my own job",
+       "start": 1659.76,
+       "end": 1663.6,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e65-s1-p16",
+       "text": "i make my own money",
+       "start": 1663.6,
+       "end": 1665.6,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "well",
+       "start": 1620.24,
+       "end": 1620.48
+      },
+      {
+       "text": "i",
+       "start": 1620.48,
+       "end": 1620.559
+      },
+      {
+       "text": "think",
+       "start": 1620.559,
+       "end": 1621.36
+      },
+      {
+       "text": "obviously",
+       "start": 1621.36,
+       "end": 1623.52
+      },
+      {
+       "text": "when",
+       "start": 1623.52,
+       "end": 1623.84
+      },
+      {
+       "text": "you",
+       "start": 1623.84,
+       "end": 1625.279
+      },
+      {
+       "text": "when",
+       "start": 1625.279,
+       "end": 1625.44
+      },
+      {
+       "text": "you",
+       "start": 1625.44,
+       "end": 1625.6
+      },
+      {
+       "text": "marry",
+       "start": 1625.6,
+       "end": 1626.0
+      },
+      {
+       "text": "someone",
+       "start": 1626.0,
+       "end": 1626.48
+      },
+      {
+       "text": "that",
+       "start": 1626.48,
+       "end": 1626.799
+      },
+      {
+       "text": "is",
+       "start": 1626.799,
+       "end": 1627.12
+      },
+      {
+       "text": "really",
+       "start": 1627.12,
+       "end": 1627.44
+      },
+      {
+       "text": "well",
+       "start": 1627.44,
+       "end": 1627.679
+      },
+      {
+       "text": "known",
+       "start": 1627.679,
+       "end": 1628.88
+      },
+      {
+       "text": "you",
+       "start": 1628.88,
+       "end": 1629.679
+      },
+      {
+       "text": "do",
+       "start": 1629.679,
+       "end": 1629.919
+      },
+      {
+       "text": "also",
+       "start": 1629.919,
+       "end": 1630.32
+      },
+      {
+       "text": "accept",
+       "start": 1630.32,
+       "end": 1630.96
+      },
+      {
+       "text": "that",
+       "start": 1630.96,
+       "end": 1631.2
+      },
+      {
+       "text": "people",
+       "start": 1631.2,
+       "end": 1631.52
+      },
+      {
+       "text": "are",
+       "start": 1631.52,
+       "end": 1632.559
+      },
+      {
+       "text": "a",
+       "start": 1632.559,
+       "end": 1632.72
+      },
+      {
+       "text": "lot",
+       "start": 1632.72,
+       "end": 1632.88
+      },
+      {
+       "text": "of",
+       "start": 1632.88,
+       "end": 1632.96
+      },
+      {
+       "text": "the",
+       "start": 1632.96,
+       "end": 1633.039
+      },
+      {
+       "text": "time",
+       "start": 1633.039,
+       "end": 1633.279
+      },
+      {
+       "text": "only",
+       "start": 1633.279,
+       "end": 1633.919
+      },
+      {
+       "text": "gonna",
+       "start": 1633.919,
+       "end": 1634.08
+      },
+      {
+       "text": "be",
+       "start": 1634.08,
+       "end": 1634.159
+      },
+      {
+       "text": "like",
+       "start": 1634.159,
+       "end": 1634.32
+      },
+      {
+       "text": "oh",
+       "start": 1634.32,
+       "end": 1634.48
+      },
+      {
+       "text": "yeah",
+       "start": 1634.48,
+       "end": 1634.72
+      },
+      {
+       "text": "like",
+       "start": 1634.72,
+       "end": 1634.96
+      },
+      {
+       "text": "that's",
+       "start": 1634.96,
+       "end": 1635.279
+      },
+      {
+       "text": "blah",
+       "start": 1635.279,
+       "end": 1635.52
+      },
+      {
+       "text": "blah's",
+       "start": 1635.52,
+       "end": 1636.0
+      },
+      {
+       "text": "wife",
+       "start": 1636.0,
+       "end": 1636.559
+      },
+      {
+       "text": "it",
+       "start": 1636.559,
+       "end": 1636.799
+      },
+      {
+       "text": "doesn't",
+       "start": 1636.799,
+       "end": 1637.2
+      },
+      {
+       "text": "bother",
+       "start": 1637.2,
+       "end": 1637.6
+      },
+      {
+       "text": "me",
+       "start": 1637.6,
+       "end": 1638.399
+      },
+      {
+       "text": "it",
+       "start": 1638.399,
+       "end": 1638.559
+      },
+      {
+       "text": "bothers",
+       "start": 1638.559,
+       "end": 1638.96
+      },
+      {
+       "text": "me",
+       "start": 1638.96,
+       "end": 1639.12
+      },
+      {
+       "text": "when",
+       "start": 1639.12,
+       "end": 1639.279
+      },
+      {
+       "text": "people",
+       "start": 1639.279,
+       "end": 1639.52
+      },
+      {
+       "text": "try",
+       "start": 1639.52,
+       "end": 1639.679
+      },
+      {
+       "text": "to",
+       "start": 1639.679,
+       "end": 1639.84
+      },
+      {
+       "text": "take",
+       "start": 1639.84,
+       "end": 1640.08
+      },
+      {
+       "text": "it",
+       "start": 1640.08,
+       "end": 1640.24
+      },
+      {
+       "text": "and",
+       "start": 1640.24,
+       "end": 1640.32
+      },
+      {
+       "text": "flip",
+       "start": 1640.32,
+       "end": 1640.559
+      },
+      {
+       "text": "it",
+       "start": 1640.559,
+       "end": 1640.72
+      },
+      {
+       "text": "and",
+       "start": 1640.72,
+       "end": 1640.799
+      },
+      {
+       "text": "be",
+       "start": 1640.799,
+       "end": 1641.039
+      },
+      {
+       "text": "like",
+       "start": 1641.039,
+       "end": 1641.679
+      },
+      {
+       "text": "people",
+       "start": 1641.679,
+       "end": 1642.08
+      },
+      {
+       "text": "wouldn't",
+       "start": 1642.08,
+       "end": 1642.32
+      },
+      {
+       "text": "know",
+       "start": 1642.32,
+       "end": 1642.48
+      },
+      {
+       "text": "who",
+       "start": 1642.48,
+       "end": 1642.64
+      },
+      {
+       "text": "you",
+       "start": 1642.64,
+       "end": 1642.72
+      },
+      {
+       "text": "were",
+       "start": 1642.72,
+       "end": 1642.96
+      },
+      {
+       "text": "if",
+       "start": 1642.96,
+       "end": 1643.039
+      },
+      {
+       "text": "you",
+       "start": 1643.039,
+       "end": 1643.2
+      },
+      {
+       "text": "weren't",
+       "start": 1643.2,
+       "end": 1643.52
+      },
+      {
+       "text": "his",
+       "start": 1643.52,
+       "end": 1643.679
+      },
+      {
+       "text": "wife",
+       "start": 1643.679,
+       "end": 1644.24
+      },
+      {
+       "text": "i",
+       "start": 1644.24,
+       "end": 1644.399
+      },
+      {
+       "text": "hate",
+       "start": 1644.399,
+       "end": 1644.64
+      },
+      {
+       "text": "that",
+       "start": 1644.64,
+       "end": 1645.52
+      },
+      {
+       "text": "i",
+       "start": 1645.52,
+       "end": 1645.679
+      },
+      {
+       "text": "disagree",
+       "start": 1645.679,
+       "end": 1646.64
+      },
+      {
+       "text": "i'm",
+       "start": 1646.64,
+       "end": 1646.88
+      },
+      {
+       "text": "sorry",
+       "start": 1646.88,
+       "end": 1647.12
+      },
+      {
+       "text": "but",
+       "start": 1647.12,
+       "end": 1647.279
+      },
+      {
+       "text": "i",
+       "start": 1647.279,
+       "end": 1647.44
+      },
+      {
+       "text": "disagree",
+       "start": 1647.44,
+       "end": 1648.559
+      },
+      {
+       "text": "here's",
+       "start": 1648.559,
+       "end": 1648.799
+      },
+      {
+       "text": "the",
+       "start": 1648.799,
+       "end": 1648.88
+      },
+      {
+       "text": "thing",
+       "start": 1648.88,
+       "end": 1649.52
+      },
+      {
+       "text": "i",
+       "start": 1649.52,
+       "end": 1649.84
+      },
+      {
+       "text": "have",
+       "start": 1649.84,
+       "end": 1650.0
+      },
+      {
+       "text": "blended",
+       "start": 1650.0,
+       "end": 1650.48
+      },
+      {
+       "text": "my",
+       "start": 1650.48,
+       "end": 1650.64
+      },
+      {
+       "text": "whole",
+       "start": 1650.64,
+       "end": 1650.88
+      },
+      {
+       "text": "life",
+       "start": 1650.88,
+       "end": 1651.12
+      },
+      {
+       "text": "with",
+       "start": 1651.12,
+       "end": 1651.279
+      },
+      {
+       "text": "this",
+       "start": 1651.279,
+       "end": 1651.44
+      },
+      {
+       "text": "person",
+       "start": 1651.44,
+       "end": 1652.24
+      },
+      {
+       "text": "so",
+       "start": 1652.24,
+       "end": 1652.559
+      },
+      {
+       "text": "yeah",
+       "start": 1652.559,
+       "end": 1653.039
+      },
+      {
+       "text": "like",
+       "start": 1653.039,
+       "end": 1653.36
+      },
+      {
+       "text": "obviously",
+       "start": 1653.36,
+       "end": 1654.799
+      },
+      {
+       "text": "we're",
+       "start": 1654.799,
+       "end": 1655.039
+      },
+      {
+       "text": "very",
+       "start": 1655.039,
+       "end": 1655.44
+      },
+      {
+       "text": "deeply",
+       "start": 1655.44,
+       "end": 1655.919
+      },
+      {
+       "text": "associated",
+       "start": 1655.919,
+       "end": 1656.88
+      },
+      {
+       "text": "but",
+       "start": 1656.88,
+       "end": 1657.039
+      },
+      {
+       "text": "at",
+       "start": 1657.039,
+       "end": 1657.12
+      },
+      {
+       "text": "the",
+       "start": 1657.12,
+       "end": 1657.279
+      },
+      {
+       "text": "same",
+       "start": 1657.279,
+       "end": 1657.6
+      },
+      {
+       "text": "time",
+       "start": 1657.6,
+       "end": 1658.399
+      },
+      {
+       "text": "i",
+       "start": 1658.399,
+       "end": 1658.559
+      },
+      {
+       "text": "have",
+       "start": 1658.559,
+       "end": 1658.799
+      },
+      {
+       "text": "all",
+       "start": 1658.799,
+       "end": 1659.039
+      },
+      {
+       "text": "my",
+       "start": 1659.039,
+       "end": 1659.279
+      },
+      {
+       "text": "own",
+       "start": 1659.279,
+       "end": 1659.44
+      },
+      {
+       "text": "work",
+       "start": 1659.44,
+       "end": 1659.76
+      },
+      {
+       "text": "relationships",
+       "start": 1659.76,
+       "end": 1660.88
+      },
+      {
+       "text": "i",
+       "start": 1660.88,
+       "end": 1661.12
+      },
+      {
+       "text": "do",
+       "start": 1661.12,
+       "end": 1661.279
+      },
+      {
+       "text": "my",
+       "start": 1661.279,
+       "end": 1661.52
+      },
+      {
+       "text": "own",
+       "start": 1661.52,
+       "end": 1661.84
+      },
+      {
+       "text": "thing",
+       "start": 1661.84,
+       "end": 1662.32
+      },
+      {
+       "text": "i",
+       "start": 1662.32,
+       "end": 1662.399
+      },
+      {
+       "text": "have",
+       "start": 1662.399,
+       "end": 1662.64
+      },
+      {
+       "text": "my",
+       "start": 1662.64,
+       "end": 1662.799
+      },
+      {
+       "text": "own",
+       "start": 1662.799,
+       "end": 1663.2
+      },
+      {
+       "text": "job",
+       "start": 1663.2,
+       "end": 1663.6
+      },
+      {
+       "text": "i",
+       "start": 1663.6,
+       "end": 1663.76
+      },
+      {
+       "text": "make",
+       "start": 1663.76,
+       "end": 1664.0
+      },
+      {
+       "text": "my",
+       "start": 1664.0,
+       "end": 1664.32
+      },
+      {
+       "text": "own",
+       "start": 1664.32,
+       "end": 1664.559
+      },
+      {
+       "text": "money",
+       "start": 1664.559,
+       "end": 1665.6
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 23,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 24,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 25,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 26,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 27,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 28,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 29,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 30,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 31,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 32,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 33,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 34,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 35,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 36,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 37,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 38,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 39,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 40,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 41,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 42,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 43,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 44,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 45,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 46,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 47,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 48,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 49,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 50,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 51,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 52,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 53,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 54,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 55,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 56,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 57,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 58,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 59,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 60,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 61,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 62,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 63,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 64,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 65,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 66,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 67,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 68,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 69,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 70,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 71,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 72,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 73,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 74,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 75,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 76,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 77,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 78,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 79,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 80,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 81,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 82,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 83,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 84,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 85,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 86,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 87,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 88,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 89,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 90,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 91,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 92,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 93,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 94,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 95,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 96,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 97,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 98,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 99,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 100,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 101,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 102,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 103,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 104,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 105,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 106,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 107,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 108,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 109,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 110,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 111,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 112,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 113,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 114,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 115,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 116,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 117,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 118,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 119,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 120,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 121,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 122,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 123,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 124,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "fLrA6XiiI8o",
+   "videoTitle": "4D with Demi Lovato - Guest: Hailey Bieber",
+   "channel": "Demi Lovato",
+   "sourceUrl": "https://www.youtube.com/watch?v=fLrA6XiiI8o",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e66",
+   "start": 2035.279,
+   "end": 2104.55,
+   "timeLabel": "33:55–35:05",
+   "tier": "extended",
+   "functions": [
+    "storytelling",
+    "emotional expression"
+   ],
+   "quote": "well first of all i just wanted to jump back to the met thing for one second because i do want to say like since this conversation has been so driven by the the concept of public perception and all these different things i think from an outside perspective people look at the met gown they're like oh my goodness like it's the most extravagant crazy thing and it is all those things it's super fun it's super you know you get to get dressed really beautifully um but it's probably the most intimidating situation to walk into um and i i personally don't think it gets any easier you know you're walking into a lot of energies and people shouting at you it's this big red carpet with these stairs and you're like don't fall don't think this dress look good like is my hair wrong like like you're spinning essentially and i just remember fine seeing you and i could tell i'm such a feeler and i was like i just feel like you needed a friend in that moment so i'm happy that i could have been there for you i'll never forget that moment either",
+   "chunks": [
+    "it's probably the most intimidating situation to walk into",
+    "i'm such a feeler",
+    "you needed a friend in that moment",
+    "i'll never forget that moment either"
+   ],
+   "translationZh": "首先，我想先回到 Met Gala 那件事上说一句，因为我们整个对话一直在聊公众眼光这些东西。我觉得从外面看，人们看到 Met Gala 的礼服会想，哇，这也太隆重太夸张了——它确实是这样，很好玩，穿得漂漂亮亮的没错，但它可能是你走进去最让人紧张的场合了。我个人觉得它永远不会变容易。你走进去，周围全是各种能量、人们在对你喊，是一条大红毯、一段楼梯，你脑子里就是：别摔、别想这裙子好不好看、头发是不是乱了——整个人基本上就是在打转。我只记得最后看到你，我能感觉到——我这个人感觉特别敏锐——我就是觉得你那一刻需要一个朋友，所以我很高兴我能在那里，我也永远不会忘记那一刻。",
+   "nuanceZh": "先接话题再讲感受：well first of all i just wanted to jump back to the met thing for one second 是很 Hailey 的插话方式——先说“让我先回来说一句”，把话题拉回自己要讲的点；since this conversation has been so driven by the concept of public perception 用 since 从句把自己的回答锚定在整场对话的主题上；from an outside perspective people look at the met gown they're like oh my goodness 是先替外人说出他们的想象，再用 but 转到真实体验；it's probably the most intimidating situation to walk into 里的 probably + most intimidating 是软化后的重判断；don't fall don't think this dress look good like is my hair wrong like you're spinning essentially 是现场感极强的内心独白——短句并列、没有逻辑连接，复现当时的慌乱；收尾 i could tell i'm such a feeler and i was like i just feel like you needed a friend in that moment 是整条的亮点：i'm such a feeler 把“感觉敏锐”说成身份认同，you needed a friend in that moment 把帮助说得非常具体——不是“我帮了你”，是“你那一刻需要一个朋友”。",
+   "everyday": "Well, first of all, I just want to jump back to the Met Gala for a second — since this whole conversation has been so much about public perception. I think from the outside, people look at the Met gown and think, 'Oh my goodness, it's the most extravagant, crazy thing' — and it is all of that, it's super fun, you get to get dressed really beautifully. But it's probably the most intimidating situation to walk into. I personally don't think it ever gets any easier. You're walking in, there's all this energy, people shouting at you, this big red carpet with these stairs, and you're like, 'Don't fall, does this dress look good, is my hair wrong?' — you're basically spinning. And I just remember finally seeing you, and I could tell — I'm such a feeler — I just felt like you needed a friend in that moment, so I'm happy I could be there for you. I'll never forget that moment either.",
+   "pronZh": "intimidating 读作 in-TIM-ih-day-ting，重音在第二音节，是本条关键词；extravagant 读作 ex-TRAV-uh-gunt；feeler 是很口语的自造说法，意思是“感觉敏锐的人”，读作 FEE-ler。",
+   "practice": [
+    "日常 Daily life — I'm such a feeler — I could just tell you needed a friend in that moment, so I'm happy I could be there.",
+    "工作 Work — It's probably the most intimidating situation to walk into — you're spinning, thinking, don't mess this up, does this look right?"
+   ],
+   "flags": [
+    "4D with Demi Lovato，本条是 Hailey 回应 Demi 讲的 2016 年 Met Gala 往事（Demi 当时在楼梯顶等了 45 分钟，Hailey 陪她聊天）；Demi 的讲述未收入，只取 Hailey 的回应。",
+    "字幕说明：自动字幕，全部小写、无标点，按字幕原样引用；don't think this dress look good 疑似误听（可能是 don't trip / does this dress look good），i just remember fine seeing you 里的 fine 疑似 finally 的误听，均按字幕原样保留。"
+   ],
+   "sentences": [
+    {
+     "id": "e66-s1",
+     "text": "well first of all i just wanted to jump back to the met thing for one second because i do want to say like since this conversation has been so driven by the the concept of public perception and all these different things i think from an outside perspective people look at the met gown they're like oh my goodness like it's the most extravagant crazy thing and it is all those things it's super fun it's super you know you get to get dressed really beautifully um but it's probably the most intimidating situation to walk into um and i i personally don't think it gets any easier you know you're walking into a lot of energies and people shouting at you it's this big red carpet with these stairs and you're like don't fall don't think this dress look good like is my hair wrong like like you're spinning essentially and i just remember fine seeing you and i could tell i'm such a feeler and i was like i just feel like you needed a friend in that moment so i'm happy that i could have been there for you i'll never forget that moment either",
+     "start": 2035.279,
+     "end": 2104.56,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e66-s1-p1",
+       "text": "well first of all i just wanted to jump back to",
+       "start": 2035.279,
+       "end": 2037.2,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p2",
+       "text": "the met thing for one second",
+       "start": 2037.2,
+       "end": 2038.64,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p3",
+       "text": "because i do want to say like",
+       "start": 2038.64,
+       "end": 2041.919,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p4",
+       "text": "since this conversation has been",
+       "start": 2041.919,
+       "end": 2043.84,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p5",
+       "text": "so driven by the the concept of public perception",
+       "start": 2043.84,
+       "end": 2047.84,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p6",
+       "text": "and all these different things i think from an outside perspective",
+       "start": 2047.84,
+       "end": 2050.879,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p7",
+       "text": "people look at the met gown they're like oh my goodness",
+       "start": 2050.879,
+       "end": 2053.359,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p8",
+       "text": "like it's the most extravagant crazy thing",
+       "start": 2053.359,
+       "end": 2056.8,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p9",
+       "text": "and it is all those things it's super fun it's super",
+       "start": 2056.8,
+       "end": 2060.8,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p10",
+       "text": "you know you get to get dressed really beautifully um",
+       "start": 2060.8,
+       "end": 2063.52,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p11",
+       "text": "but it's probably the most intimidating situation to walk into um",
+       "start": 2063.52,
+       "end": 2070.0,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p12",
+       "text": "and i i personally don't think it gets any easier you",
+       "start": 2070.0,
+       "end": 2073.04,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p13",
+       "text": "know you're walking into a lot of energies",
+       "start": 2073.04,
+       "end": 2076.639,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p14",
+       "text": "and people shouting at you it's this big red carpet with",
+       "start": 2076.639,
+       "end": 2079.359,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p15",
+       "text": "these stairs and you're like don't fall don't think this dress",
+       "start": 2079.359,
+       "end": 2082.639,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p16",
+       "text": "look good like is my hair wrong like like you're spinning",
+       "start": 2082.639,
+       "end": 2087.28,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p17",
+       "text": "essentially and i just remember fine seeing you",
+       "start": 2087.28,
+       "end": 2091.44,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p18",
+       "text": "and i could tell i'm such a feeler",
+       "start": 2091.44,
+       "end": 2094.24,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p19",
+       "text": "and i was like i just feel like you needed a",
+       "start": 2094.24,
+       "end": 2098.56,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p20",
+       "text": "friend in that moment",
+       "start": 2098.56,
+       "end": 2099.68,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p21",
+       "text": "so i'm happy that i could have been there for you",
+       "start": 2099.68,
+       "end": 2102.32,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e66-s1-p22",
+       "text": "i'll never forget that moment either",
+       "start": 2102.32,
+       "end": 2104.56,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "well",
+       "start": 2035.279,
+       "end": 2035.519
+      },
+      {
+       "text": "first",
+       "start": 2035.519,
+       "end": 2035.84
+      },
+      {
+       "text": "of",
+       "start": 2035.84,
+       "end": 2036.0
+      },
+      {
+       "text": "all",
+       "start": 2036.0,
+       "end": 2036.08
+      },
+      {
+       "text": "i",
+       "start": 2036.08,
+       "end": 2036.24
+      },
+      {
+       "text": "just",
+       "start": 2036.24,
+       "end": 2036.399
+      },
+      {
+       "text": "wanted",
+       "start": 2036.399,
+       "end": 2036.559
+      },
+      {
+       "text": "to",
+       "start": 2036.559,
+       "end": 2036.72
+      },
+      {
+       "text": "jump",
+       "start": 2036.72,
+       "end": 2036.88
+      },
+      {
+       "text": "back",
+       "start": 2036.88,
+       "end": 2037.12
+      },
+      {
+       "text": "to",
+       "start": 2037.12,
+       "end": 2037.2
+      },
+      {
+       "text": "the",
+       "start": 2037.2,
+       "end": 2037.36
+      },
+      {
+       "text": "met",
+       "start": 2037.36,
+       "end": 2037.6
+      },
+      {
+       "text": "thing",
+       "start": 2037.6,
+       "end": 2037.76
+      },
+      {
+       "text": "for",
+       "start": 2037.76,
+       "end": 2037.919
+      },
+      {
+       "text": "one",
+       "start": 2037.919,
+       "end": 2038.159
+      },
+      {
+       "text": "second",
+       "start": 2038.159,
+       "end": 2038.64
+      },
+      {
+       "text": "because",
+       "start": 2038.64,
+       "end": 2039.679
+      },
+      {
+       "text": "i",
+       "start": 2039.679,
+       "end": 2039.84
+      },
+      {
+       "text": "do",
+       "start": 2039.84,
+       "end": 2040.0
+      },
+      {
+       "text": "want",
+       "start": 2040.0,
+       "end": 2040.159
+      },
+      {
+       "text": "to",
+       "start": 2040.159,
+       "end": 2040.32
+      },
+      {
+       "text": "say",
+       "start": 2040.32,
+       "end": 2040.72
+      },
+      {
+       "text": "like",
+       "start": 2040.72,
+       "end": 2041.919
+      },
+      {
+       "text": "since",
+       "start": 2041.919,
+       "end": 2042.24
+      },
+      {
+       "text": "this",
+       "start": 2042.24,
+       "end": 2042.64
+      },
+      {
+       "text": "conversation",
+       "start": 2042.64,
+       "end": 2043.36
+      },
+      {
+       "text": "has",
+       "start": 2043.36,
+       "end": 2043.519
+      },
+      {
+       "text": "been",
+       "start": 2043.519,
+       "end": 2043.84
+      },
+      {
+       "text": "so",
+       "start": 2043.84,
+       "end": 2044.799
+      },
+      {
+       "text": "driven",
+       "start": 2044.799,
+       "end": 2045.2
+      },
+      {
+       "text": "by",
+       "start": 2045.2,
+       "end": 2045.44
+      },
+      {
+       "text": "the",
+       "start": 2045.44,
+       "end": 2045.919
+      },
+      {
+       "text": "the",
+       "start": 2045.919,
+       "end": 2046.159
+      },
+      {
+       "text": "concept",
+       "start": 2046.159,
+       "end": 2046.64
+      },
+      {
+       "text": "of",
+       "start": 2046.64,
+       "end": 2046.96
+      },
+      {
+       "text": "public",
+       "start": 2046.96,
+       "end": 2047.279
+      },
+      {
+       "text": "perception",
+       "start": 2047.279,
+       "end": 2047.84
+      },
+      {
+       "text": "and",
+       "start": 2047.84,
+       "end": 2048.0
+      },
+      {
+       "text": "all",
+       "start": 2048.0,
+       "end": 2048.079
+      },
+      {
+       "text": "these",
+       "start": 2048.079,
+       "end": 2048.159
+      },
+      {
+       "text": "different",
+       "start": 2048.159,
+       "end": 2048.48
+      },
+      {
+       "text": "things",
+       "start": 2048.48,
+       "end": 2048.72
+      },
+      {
+       "text": "i",
+       "start": 2048.72,
+       "end": 2048.8
+      },
+      {
+       "text": "think",
+       "start": 2048.8,
+       "end": 2049.679
+      },
+      {
+       "text": "from",
+       "start": 2049.679,
+       "end": 2049.839
+      },
+      {
+       "text": "an",
+       "start": 2049.839,
+       "end": 2050.0
+      },
+      {
+       "text": "outside",
+       "start": 2050.0,
+       "end": 2050.32
+      },
+      {
+       "text": "perspective",
+       "start": 2050.32,
+       "end": 2050.879
+      },
+      {
+       "text": "people",
+       "start": 2050.879,
+       "end": 2051.119
+      },
+      {
+       "text": "look",
+       "start": 2051.119,
+       "end": 2051.359
+      },
+      {
+       "text": "at",
+       "start": 2051.359,
+       "end": 2051.44
+      },
+      {
+       "text": "the",
+       "start": 2051.44,
+       "end": 2051.52
+      },
+      {
+       "text": "met",
+       "start": 2051.52,
+       "end": 2051.76
+      },
+      {
+       "text": "gown",
+       "start": 2051.76,
+       "end": 2052.0
+      },
+      {
+       "text": "they're",
+       "start": 2052.0,
+       "end": 2052.159
+      },
+      {
+       "text": "like",
+       "start": 2052.159,
+       "end": 2052.399
+      },
+      {
+       "text": "oh",
+       "start": 2052.399,
+       "end": 2052.56
+      },
+      {
+       "text": "my",
+       "start": 2052.56,
+       "end": 2052.72
+      },
+      {
+       "text": "goodness",
+       "start": 2052.72,
+       "end": 2053.359
+      },
+      {
+       "text": "like",
+       "start": 2053.359,
+       "end": 2054.24
+      },
+      {
+       "text": "it's",
+       "start": 2054.24,
+       "end": 2054.48
+      },
+      {
+       "text": "the",
+       "start": 2054.48,
+       "end": 2054.56
+      },
+      {
+       "text": "most",
+       "start": 2054.56,
+       "end": 2054.96
+      },
+      {
+       "text": "extravagant",
+       "start": 2054.96,
+       "end": 2055.919
+      },
+      {
+       "text": "crazy",
+       "start": 2055.919,
+       "end": 2056.399
+      },
+      {
+       "text": "thing",
+       "start": 2056.399,
+       "end": 2056.8
+      },
+      {
+       "text": "and",
+       "start": 2056.8,
+       "end": 2057.04
+      },
+      {
+       "text": "it",
+       "start": 2057.04,
+       "end": 2057.2
+      },
+      {
+       "text": "is",
+       "start": 2057.2,
+       "end": 2057.52
+      },
+      {
+       "text": "all",
+       "start": 2057.52,
+       "end": 2057.76
+      },
+      {
+       "text": "those",
+       "start": 2057.76,
+       "end": 2058.079
+      },
+      {
+       "text": "things",
+       "start": 2058.079,
+       "end": 2058.48
+      },
+      {
+       "text": "it's",
+       "start": 2058.48,
+       "end": 2058.96
+      },
+      {
+       "text": "super",
+       "start": 2058.96,
+       "end": 2059.44
+      },
+      {
+       "text": "fun",
+       "start": 2059.44,
+       "end": 2059.76
+      },
+      {
+       "text": "it's",
+       "start": 2059.76,
+       "end": 2060.079
+      },
+      {
+       "text": "super",
+       "start": 2060.079,
+       "end": 2060.8
+      },
+      {
+       "text": "you",
+       "start": 2060.8,
+       "end": 2060.879
+      },
+      {
+       "text": "know",
+       "start": 2060.879,
+       "end": 2061.119
+      },
+      {
+       "text": "you",
+       "start": 2061.119,
+       "end": 2061.2
+      },
+      {
+       "text": "get",
+       "start": 2061.2,
+       "end": 2061.359
+      },
+      {
+       "text": "to",
+       "start": 2061.359,
+       "end": 2061.599
+      },
+      {
+       "text": "get",
+       "start": 2061.599,
+       "end": 2061.76
+      },
+      {
+       "text": "dressed",
+       "start": 2061.76,
+       "end": 2062.159
+      },
+      {
+       "text": "really",
+       "start": 2062.159,
+       "end": 2062.399
+      },
+      {
+       "text": "beautifully",
+       "start": 2062.399,
+       "end": 2063.2
+      },
+      {
+       "text": "um",
+       "start": 2063.2,
+       "end": 2063.52
+      },
+      {
+       "text": "but",
+       "start": 2063.52,
+       "end": 2063.76
+      },
+      {
+       "text": "it's",
+       "start": 2063.76,
+       "end": 2064.48
+      },
+      {
+       "text": "probably",
+       "start": 2064.48,
+       "end": 2065.28
+      },
+      {
+       "text": "the",
+       "start": 2065.28,
+       "end": 2065.44
+      },
+      {
+       "text": "most",
+       "start": 2065.44,
+       "end": 2065.76
+      },
+      {
+       "text": "intimidating",
+       "start": 2065.76,
+       "end": 2066.879
+      },
+      {
+       "text": "situation",
+       "start": 2066.879,
+       "end": 2067.52
+      },
+      {
+       "text": "to",
+       "start": 2067.52,
+       "end": 2067.679
+      },
+      {
+       "text": "walk",
+       "start": 2067.679,
+       "end": 2068.0
+      },
+      {
+       "text": "into",
+       "start": 2068.0,
+       "end": 2069.04
+      },
+      {
+       "text": "um",
+       "start": 2069.04,
+       "end": 2070.0
+      },
+      {
+       "text": "and",
+       "start": 2070.0,
+       "end": 2070.159
+      },
+      {
+       "text": "i",
+       "start": 2070.159,
+       "end": 2070.399
+      },
+      {
+       "text": "i",
+       "start": 2070.399,
+       "end": 2070.879
+      },
+      {
+       "text": "personally",
+       "start": 2070.879,
+       "end": 2071.359
+      },
+      {
+       "text": "don't",
+       "start": 2071.359,
+       "end": 2071.599
+      },
+      {
+       "text": "think",
+       "start": 2071.599,
+       "end": 2072.0
+      },
+      {
+       "text": "it",
+       "start": 2072.0,
+       "end": 2072.079
+      },
+      {
+       "text": "gets",
+       "start": 2072.079,
+       "end": 2072.32
+      },
+      {
+       "text": "any",
+       "start": 2072.32,
+       "end": 2072.56
+      },
+      {
+       "text": "easier",
+       "start": 2072.56,
+       "end": 2072.879
+      },
+      {
+       "text": "you",
+       "start": 2072.879,
+       "end": 2073.04
+      },
+      {
+       "text": "know",
+       "start": 2073.04,
+       "end": 2073.2
+      },
+      {
+       "text": "you're",
+       "start": 2073.2,
+       "end": 2073.359
+      },
+      {
+       "text": "walking",
+       "start": 2073.359,
+       "end": 2073.679
+      },
+      {
+       "text": "into",
+       "start": 2073.679,
+       "end": 2074.96
+      },
+      {
+       "text": "a",
+       "start": 2074.96,
+       "end": 2075.28
+      },
+      {
+       "text": "lot",
+       "start": 2075.28,
+       "end": 2075.52
+      },
+      {
+       "text": "of",
+       "start": 2075.52,
+       "end": 2075.76
+      },
+      {
+       "text": "energies",
+       "start": 2075.76,
+       "end": 2076.639
+      },
+      {
+       "text": "and",
+       "start": 2076.639,
+       "end": 2076.8
+      },
+      {
+       "text": "people",
+       "start": 2076.8,
+       "end": 2077.28
+      },
+      {
+       "text": "shouting",
+       "start": 2077.28,
+       "end": 2077.76
+      },
+      {
+       "text": "at",
+       "start": 2077.76,
+       "end": 2077.919
+      },
+      {
+       "text": "you",
+       "start": 2077.919,
+       "end": 2078.079
+      },
+      {
+       "text": "it's",
+       "start": 2078.079,
+       "end": 2078.24
+      },
+      {
+       "text": "this",
+       "start": 2078.24,
+       "end": 2078.48
+      },
+      {
+       "text": "big",
+       "start": 2078.48,
+       "end": 2078.72
+      },
+      {
+       "text": "red",
+       "start": 2078.72,
+       "end": 2078.879
+      },
+      {
+       "text": "carpet",
+       "start": 2078.879,
+       "end": 2079.2
+      },
+      {
+       "text": "with",
+       "start": 2079.2,
+       "end": 2079.359
+      },
+      {
+       "text": "these",
+       "start": 2079.359,
+       "end": 2079.52
+      },
+      {
+       "text": "stairs",
+       "start": 2079.52,
+       "end": 2079.839
+      },
+      {
+       "text": "and",
+       "start": 2079.839,
+       "end": 2079.919
+      },
+      {
+       "text": "you're",
+       "start": 2079.919,
+       "end": 2080.079
+      },
+      {
+       "text": "like",
+       "start": 2080.079,
+       "end": 2080.24
+      },
+      {
+       "text": "don't",
+       "start": 2080.24,
+       "end": 2080.56
+      },
+      {
+       "text": "fall",
+       "start": 2080.56,
+       "end": 2080.96
+      },
+      {
+       "text": "don't",
+       "start": 2080.96,
+       "end": 2081.2
+      },
+      {
+       "text": "think",
+       "start": 2081.2,
+       "end": 2082.0
+      },
+      {
+       "text": "this",
+       "start": 2082.0,
+       "end": 2082.32
+      },
+      {
+       "text": "dress",
+       "start": 2082.32,
+       "end": 2082.639
+      },
+      {
+       "text": "look",
+       "start": 2082.639,
+       "end": 2082.879
+      },
+      {
+       "text": "good",
+       "start": 2082.879,
+       "end": 2083.119
+      },
+      {
+       "text": "like",
+       "start": 2083.119,
+       "end": 2083.359
+      },
+      {
+       "text": "is",
+       "start": 2083.359,
+       "end": 2083.599
+      },
+      {
+       "text": "my",
+       "start": 2083.599,
+       "end": 2083.76
+      },
+      {
+       "text": "hair",
+       "start": 2083.76,
+       "end": 2084.32
+      },
+      {
+       "text": "wrong",
+       "start": 2084.32,
+       "end": 2084.8
+      },
+      {
+       "text": "like",
+       "start": 2084.8,
+       "end": 2085.76
+      },
+      {
+       "text": "like",
+       "start": 2085.76,
+       "end": 2086.0
+      },
+      {
+       "text": "you're",
+       "start": 2086.0,
+       "end": 2086.639
+      },
+      {
+       "text": "spinning",
+       "start": 2086.639,
+       "end": 2087.28
+      },
+      {
+       "text": "essentially",
+       "start": 2087.28,
+       "end": 2088.32
+      },
+      {
+       "text": "and",
+       "start": 2088.32,
+       "end": 2088.96
+      },
+      {
+       "text": "i",
+       "start": 2088.96,
+       "end": 2089.119
+      },
+      {
+       "text": "just",
+       "start": 2089.119,
+       "end": 2089.28
+      },
+      {
+       "text": "remember",
+       "start": 2089.28,
+       "end": 2090.24
+      },
+      {
+       "text": "fine",
+       "start": 2090.24,
+       "end": 2090.639
+      },
+      {
+       "text": "seeing",
+       "start": 2090.639,
+       "end": 2091.04
+      },
+      {
+       "text": "you",
+       "start": 2091.04,
+       "end": 2091.44
+      },
+      {
+       "text": "and",
+       "start": 2091.44,
+       "end": 2091.599
+      },
+      {
+       "text": "i",
+       "start": 2091.599,
+       "end": 2091.679
+      },
+      {
+       "text": "could",
+       "start": 2091.679,
+       "end": 2092.0
+      },
+      {
+       "text": "tell",
+       "start": 2092.0,
+       "end": 2092.8
+      },
+      {
+       "text": "i'm",
+       "start": 2092.8,
+       "end": 2093.04
+      },
+      {
+       "text": "such",
+       "start": 2093.04,
+       "end": 2093.28
+      },
+      {
+       "text": "a",
+       "start": 2093.28,
+       "end": 2093.359
+      },
+      {
+       "text": "feeler",
+       "start": 2093.359,
+       "end": 2094.24
+      },
+      {
+       "text": "and",
+       "start": 2094.24,
+       "end": 2094.48
+      },
+      {
+       "text": "i",
+       "start": 2094.48,
+       "end": 2094.56
+      },
+      {
+       "text": "was",
+       "start": 2094.56,
+       "end": 2094.639
+      },
+      {
+       "text": "like",
+       "start": 2094.639,
+       "end": 2095.2
+      },
+      {
+       "text": "i",
+       "start": 2095.2,
+       "end": 2095.359
+      },
+      {
+       "text": "just",
+       "start": 2095.359,
+       "end": 2095.599
+      },
+      {
+       "text": "feel",
+       "start": 2095.599,
+       "end": 2095.839
+      },
+      {
+       "text": "like",
+       "start": 2095.839,
+       "end": 2097.76
+      },
+      {
+       "text": "you",
+       "start": 2097.76,
+       "end": 2098.16
+      },
+      {
+       "text": "needed",
+       "start": 2098.16,
+       "end": 2098.48
+      },
+      {
+       "text": "a",
+       "start": 2098.48,
+       "end": 2098.56
+      },
+      {
+       "text": "friend",
+       "start": 2098.56,
+       "end": 2098.88
+      },
+      {
+       "text": "in",
+       "start": 2098.88,
+       "end": 2098.96
+      },
+      {
+       "text": "that",
+       "start": 2098.96,
+       "end": 2099.2
+      },
+      {
+       "text": "moment",
+       "start": 2099.2,
+       "end": 2099.68
+      },
+      {
+       "text": "so",
+       "start": 2099.68,
+       "end": 2099.92
+      },
+      {
+       "text": "i'm",
+       "start": 2099.92,
+       "end": 2100.48
+      },
+      {
+       "text": "happy",
+       "start": 2100.48,
+       "end": 2100.8
+      },
+      {
+       "text": "that",
+       "start": 2100.8,
+       "end": 2100.96
+      },
+      {
+       "text": "i",
+       "start": 2100.96,
+       "end": 2101.04
+      },
+      {
+       "text": "could",
+       "start": 2101.04,
+       "end": 2101.2
+      },
+      {
+       "text": "have",
+       "start": 2101.2,
+       "end": 2101.359
+      },
+      {
+       "text": "been",
+       "start": 2101.359,
+       "end": 2101.599
+      },
+      {
+       "text": "there",
+       "start": 2101.599,
+       "end": 2101.76
+      },
+      {
+       "text": "for",
+       "start": 2101.76,
+       "end": 2102.0
+      },
+      {
+       "text": "you",
+       "start": 2102.0,
+       "end": 2102.32
+      },
+      {
+       "text": "i'll",
+       "start": 2102.32,
+       "end": 2102.56
+      },
+      {
+       "text": "never",
+       "start": 2102.56,
+       "end": 2102.8
+      },
+      {
+       "text": "forget",
+       "start": 2102.8,
+       "end": 2103.04
+      },
+      {
+       "text": "that",
+       "start": 2103.04,
+       "end": 2103.2
+      },
+      {
+       "text": "moment",
+       "start": 2103.2,
+       "end": 2103.599
+      },
+      {
+       "text": "either",
+       "start": 2103.599,
+       "end": 2104.56
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 23,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 24,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 25,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 26,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 27,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 28,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 29,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 30,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 31,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 32,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 33,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 34,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 35,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 36,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 37,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 38,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 39,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 40,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 41,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 42,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 43,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 44,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 45,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 46,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 47,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 48,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 49,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 50,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 51,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 52,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 53,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 54,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 55,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 56,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 57,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 58,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 59,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 60,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 61,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 62,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 63,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 64,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 65,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 66,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 67,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 68,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 69,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 70,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 71,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 72,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 73,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 74,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 75,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 76,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 77,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 78,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 79,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 80,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 81,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 82,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 83,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 84,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 85,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 86,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 87,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 88,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 89,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 90,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 91,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 92,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 93,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 94,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 95,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 96,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 97,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 98,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 99,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 100,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 101,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 102,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 103,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 104,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 105,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 106,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 107,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 108,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 109,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 110,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 111,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 112,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 113,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 114,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 115,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 116,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 117,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 118,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 119,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 120,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 121,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 122,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 123,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 124,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 125,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 126,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 127,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 128,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 129,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 130,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 131,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 132,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 133,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 134,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 135,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 136,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 137,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 138,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 139,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 140,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 141,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 142,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 143,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 144,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 145,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 146,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 147,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 148,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 149,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 150,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 151,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 152,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 153,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 154,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 155,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 156,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 157,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 158,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 159,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 160,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 161,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 162,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 163,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 164,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 165,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 166,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 167,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 168,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 169,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 170,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 171,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 172,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 173,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 174,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 175,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 176,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 177,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 178,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 179,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 180,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 181,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 182,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 183,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 184,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 185,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 186,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 187,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 188,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 189,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 190,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 191,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 192,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 193,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 194,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 195,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 196,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 197,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 198,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "fLrA6XiiI8o",
+   "videoTitle": "4D with Demi Lovato - Guest: Hailey Bieber",
+   "channel": "Demi Lovato",
+   "sourceUrl": "https://www.youtube.com/watch?v=fLrA6XiiI8o",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e67",
+   "start": 2206.72,
+   "end": 2260.31,
+   "timeLabel": "36:47–37:40",
+   "tier": "extended",
+   "functions": [
+    "future plans",
+    "business decision"
+   ],
+   "quote": "i think the biggest next thing for me is i'm going to step into the beauty world and i'm starting a company um which has been really exciting and we've been working on it now since the very beginning of the pandemic so now we're almost two years into it and you know i've i i'm the founder of the company so i feel like for the first time ever i feel the most like i know that this is where i'm supposed to be and this is what i'm supposed to be doing from all sides of it i love the creative i love the whole process of everything it brings me so much joy and i feel so passionate about it so that's the next space that i haven't individually tackled yet that i'm going to stay really focused on and i want to make products that people can get their hands on that are affordable that they can enjoy that really work",
+   "chunks": [
+    "i'm going to step into the beauty world and i'm starting a company",
+    "i'm the founder of the company",
+    "i know that this is where i'm supposed to be",
+    "i want to make products that people can get their hands on that are affordable that they can enjoy that really work"
+   ],
+   "translationZh": "我觉得对我来说最大的下一步是，我要进入美妆行业了，我要创办一家公司。这真的很让人兴奋，我们从疫情一开始就在做这件事，到现在快两年了。我是这家公司的创始人，所以我觉得这是我第一次真正觉得，我知道这就是我该待的地方，这就是我该做的事。从各个方面来说都是这样，我喜欢创意的部分，我喜欢整个过程，它带给我很多快乐，我对它充满热情。所以这是我还没单独挑战过的新领域，我会一直专注在上面，我想做出大家能买到、买得起、喜欢用、而且真的有效的产品。",
+   "nuanceZh": "先报大事再讲底气：i think the biggest next thing for me is i'm going to step into the beauty world and i'm starting a company 一句话报出两件大事——进美妆行业 + 创办公司，语气却很轻，像在说一件顺理成章的事；we've been working on it now since the very beginning of the pandemic so now we're almost two years into it 用时间长度背书——不是心血来潮，已经做了快两年；i'm the founder of the company 里的 i'm the founder 是身份宣告，短促有力；so i feel like for the first time ever i feel the most like i know that this is where i'm supposed to be and this is what i'm supposed to be doing 是整条的高点——for the first time ever + where i'm supposed to be 把创业说成“找到了自己的位置”；收尾 i want to make products that people can get their hands on that are affordable that they can enjoy that really work 用四个 that 从句并列，把产品标准一次说清：买得到、买得起、喜欢用、真有效。",
+   "everyday": "I think the biggest next thing for me is I'm going to step into the beauty world — I'm starting a company. It's been really exciting. We've been working on it since the very beginning of the pandemic, so we're almost two years in now. I'm the founder of the company, so I feel like, for the first time ever, I really know this is where I'm supposed to be, and this is what I'm supposed to be doing. I love the creative side, I love the whole process — it brings me so much joy, and I feel so passionate about it. So this is the next thing I haven't tackled on my own yet, and I'm going to stay really focused on it. I want to make products people can actually get their hands on — affordable, enjoyable, and that really work.",
+   "pronZh": "founder 读作 FOUN-der，重音在第一音节，是本条关键词；supposed to be 读得很快，几乎像 spohstuh-bee；affordable 读作 uh-FOR-duh-bul，重音在第二音节。",
+   "practice": [
+    "日常 Daily life — I feel like for the first time ever, I really know this is where I'm supposed to be and this is what I'm supposed to be doing.",
+    "工作 Work — I want to make products that people can get their hands on — affordable, that they can enjoy, that really work."
+   ],
+   "flags": [
+    "4D with Demi Lovato，本条是 Hailey 回答“接下来有什么计划”时首次公开确认创办美妆公司（Rhode，2022 年 6 月推出）；主持人的提问未收入。",
+    "字幕说明：自动字幕，全部小写、无标点，按字幕原样引用；句中 i've i、i'm i'm 为原话重复，保留。"
+   ],
+   "sentences": [
+    {
+     "id": "e67-s1",
+     "text": "i think the biggest next thing for me is i'm going to step into the beauty world and i'm starting a company um which has been really exciting and we've been working on it now since the very beginning of the pandemic so now we're almost two years into it and you know i've i i'm the founder of the company so i feel like for the first time ever i feel the most like i know that this is where i'm supposed to be and this is what i'm supposed to be doing from all sides of it i love the creative i love the whole process of everything it brings me so much joy and i feel so passionate about it so that's the next space that i haven't individually tackled yet that i'm going to stay really focused on and i want to make products that people can get their hands on that are affordable that they can enjoy that really work",
+     "start": 2206.72,
+     "end": 2260.32,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e67-s1-p1",
+       "text": "i think the biggest next thing for me is i'm going",
+       "start": 2206.72,
+       "end": 2210.48,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p2",
+       "text": "to step into the beauty world",
+       "start": 2210.48,
+       "end": 2212.079,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p3",
+       "text": "and i'm starting a company um",
+       "start": 2212.079,
+       "end": 2214.96,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p4",
+       "text": "which has been really exciting",
+       "start": 2214.96,
+       "end": 2216.8,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p5",
+       "text": "and we've been working on it now",
+       "start": 2216.8,
+       "end": 2218.4,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p6",
+       "text": "since the very beginning of the pandemic",
+       "start": 2218.4,
+       "end": 2220.16,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p7",
+       "text": "so now we're almost two years into it",
+       "start": 2220.16,
+       "end": 2222.64,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p8",
+       "text": "and you know i've i i'm the founder of the company",
+       "start": 2222.64,
+       "end": 2227.28,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p9",
+       "text": "so i feel like for the first time ever i feel",
+       "start": 2227.28,
+       "end": 2232.24,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p10",
+       "text": "the most like i know",
+       "start": 2232.24,
+       "end": 2234.32,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p11",
+       "text": "that this is where i'm supposed to be",
+       "start": 2234.32,
+       "end": 2235.92,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p12",
+       "text": "and this is what i'm supposed to be doing from all",
+       "start": 2235.92,
+       "end": 2238.8,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p13",
+       "text": "sides of it i love the creative i love the whole",
+       "start": 2238.8,
+       "end": 2241.92,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p14",
+       "text": "process of everything it brings me",
+       "start": 2241.92,
+       "end": 2243.599,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p15",
+       "text": "so much joy and i feel",
+       "start": 2243.599,
+       "end": 2244.64,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p16",
+       "text": "so passionate about it",
+       "start": 2244.64,
+       "end": 2246.56,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p17",
+       "text": "so that's the next space",
+       "start": 2246.56,
+       "end": 2248.72,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p18",
+       "text": "that i haven't individually tackled yet",
+       "start": 2248.72,
+       "end": 2251.2,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p19",
+       "text": "that i'm going to stay really focused on",
+       "start": 2251.2,
+       "end": 2253.119,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p20",
+       "text": "and i want to make products",
+       "start": 2253.119,
+       "end": 2254.8,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p21",
+       "text": "that people can get their hands on",
+       "start": 2254.8,
+       "end": 2256.8,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p22",
+       "text": "that are affordable that they can enjoy",
+       "start": 2256.8,
+       "end": 2258.8,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e67-s1-p23",
+       "text": "that really work",
+       "start": 2258.8,
+       "end": 2260.32,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "i",
+       "start": 2206.72,
+       "end": 2206.96
+      },
+      {
+       "text": "think",
+       "start": 2206.96,
+       "end": 2207.2
+      },
+      {
+       "text": "the",
+       "start": 2207.2,
+       "end": 2207.359
+      },
+      {
+       "text": "biggest",
+       "start": 2207.359,
+       "end": 2207.76
+      },
+      {
+       "text": "next",
+       "start": 2207.76,
+       "end": 2208.0
+      },
+      {
+       "text": "thing",
+       "start": 2208.0,
+       "end": 2208.32
+      },
+      {
+       "text": "for",
+       "start": 2208.32,
+       "end": 2208.48
+      },
+      {
+       "text": "me",
+       "start": 2208.48,
+       "end": 2208.88
+      },
+      {
+       "text": "is",
+       "start": 2208.88,
+       "end": 2209.68
+      },
+      {
+       "text": "i'm",
+       "start": 2209.68,
+       "end": 2210.24
+      },
+      {
+       "text": "going",
+       "start": 2210.24,
+       "end": 2210.48
+      },
+      {
+       "text": "to",
+       "start": 2210.48,
+       "end": 2210.64
+      },
+      {
+       "text": "step",
+       "start": 2210.64,
+       "end": 2210.8
+      },
+      {
+       "text": "into",
+       "start": 2210.8,
+       "end": 2211.119
+      },
+      {
+       "text": "the",
+       "start": 2211.119,
+       "end": 2211.2
+      },
+      {
+       "text": "beauty",
+       "start": 2211.2,
+       "end": 2211.599
+      },
+      {
+       "text": "world",
+       "start": 2211.599,
+       "end": 2212.079
+      },
+      {
+       "text": "and",
+       "start": 2212.079,
+       "end": 2212.24
+      },
+      {
+       "text": "i'm",
+       "start": 2212.24,
+       "end": 2212.48
+      },
+      {
+       "text": "starting",
+       "start": 2212.48,
+       "end": 2212.8
+      },
+      {
+       "text": "a",
+       "start": 2212.8,
+       "end": 2212.88
+      },
+      {
+       "text": "company",
+       "start": 2212.88,
+       "end": 2214.16
+      },
+      {
+       "text": "um",
+       "start": 2214.16,
+       "end": 2214.96
+      },
+      {
+       "text": "which",
+       "start": 2214.96,
+       "end": 2215.28
+      },
+      {
+       "text": "has",
+       "start": 2215.28,
+       "end": 2215.52
+      },
+      {
+       "text": "been",
+       "start": 2215.52,
+       "end": 2215.92
+      },
+      {
+       "text": "really",
+       "start": 2215.92,
+       "end": 2216.24
+      },
+      {
+       "text": "exciting",
+       "start": 2216.24,
+       "end": 2216.8
+      },
+      {
+       "text": "and",
+       "start": 2216.8,
+       "end": 2216.88
+      },
+      {
+       "text": "we've",
+       "start": 2216.88,
+       "end": 2217.119
+      },
+      {
+       "text": "been",
+       "start": 2217.119,
+       "end": 2217.28
+      },
+      {
+       "text": "working",
+       "start": 2217.28,
+       "end": 2217.599
+      },
+      {
+       "text": "on",
+       "start": 2217.599,
+       "end": 2217.839
+      },
+      {
+       "text": "it",
+       "start": 2217.839,
+       "end": 2218.079
+      },
+      {
+       "text": "now",
+       "start": 2218.079,
+       "end": 2218.4
+      },
+      {
+       "text": "since",
+       "start": 2218.4,
+       "end": 2218.64
+      },
+      {
+       "text": "the",
+       "start": 2218.64,
+       "end": 2218.8
+      },
+      {
+       "text": "very",
+       "start": 2218.8,
+       "end": 2219.04
+      },
+      {
+       "text": "beginning",
+       "start": 2219.04,
+       "end": 2219.44
+      },
+      {
+       "text": "of",
+       "start": 2219.44,
+       "end": 2219.52
+      },
+      {
+       "text": "the",
+       "start": 2219.52,
+       "end": 2219.68
+      },
+      {
+       "text": "pandemic",
+       "start": 2219.68,
+       "end": 2220.16
+      },
+      {
+       "text": "so",
+       "start": 2220.16,
+       "end": 2220.32
+      },
+      {
+       "text": "now",
+       "start": 2220.32,
+       "end": 2220.48
+      },
+      {
+       "text": "we're",
+       "start": 2220.48,
+       "end": 2220.64
+      },
+      {
+       "text": "almost",
+       "start": 2220.64,
+       "end": 2220.96
+      },
+      {
+       "text": "two",
+       "start": 2220.96,
+       "end": 2221.2
+      },
+      {
+       "text": "years",
+       "start": 2221.2,
+       "end": 2221.92
+      },
+      {
+       "text": "into",
+       "start": 2221.92,
+       "end": 2222.32
+      },
+      {
+       "text": "it",
+       "start": 2222.32,
+       "end": 2222.64
+      },
+      {
+       "text": "and",
+       "start": 2222.64,
+       "end": 2223.92
+      },
+      {
+       "text": "you",
+       "start": 2223.92,
+       "end": 2224.079
+      },
+      {
+       "text": "know",
+       "start": 2224.079,
+       "end": 2224.24
+      },
+      {
+       "text": "i've",
+       "start": 2224.24,
+       "end": 2224.72
+      },
+      {
+       "text": "i",
+       "start": 2224.72,
+       "end": 2225.599
+      },
+      {
+       "text": "i'm",
+       "start": 2225.599,
+       "end": 2225.92
+      },
+      {
+       "text": "the",
+       "start": 2225.92,
+       "end": 2226.079
+      },
+      {
+       "text": "founder",
+       "start": 2226.079,
+       "end": 2226.48
+      },
+      {
+       "text": "of",
+       "start": 2226.48,
+       "end": 2226.64
+      },
+      {
+       "text": "the",
+       "start": 2226.64,
+       "end": 2226.72
+      },
+      {
+       "text": "company",
+       "start": 2226.72,
+       "end": 2227.28
+      },
+      {
+       "text": "so",
+       "start": 2227.28,
+       "end": 2228.0
+      },
+      {
+       "text": "i",
+       "start": 2228.0,
+       "end": 2228.32
+      },
+      {
+       "text": "feel",
+       "start": 2228.32,
+       "end": 2228.48
+      },
+      {
+       "text": "like",
+       "start": 2228.48,
+       "end": 2229.119
+      },
+      {
+       "text": "for",
+       "start": 2229.119,
+       "end": 2229.359
+      },
+      {
+       "text": "the",
+       "start": 2229.359,
+       "end": 2229.599
+      },
+      {
+       "text": "first",
+       "start": 2229.599,
+       "end": 2230.0
+      },
+      {
+       "text": "time",
+       "start": 2230.0,
+       "end": 2230.56
+      },
+      {
+       "text": "ever",
+       "start": 2230.56,
+       "end": 2231.76
+      },
+      {
+       "text": "i",
+       "start": 2231.76,
+       "end": 2232.0
+      },
+      {
+       "text": "feel",
+       "start": 2232.0,
+       "end": 2232.24
+      },
+      {
+       "text": "the",
+       "start": 2232.24,
+       "end": 2232.4
+      },
+      {
+       "text": "most",
+       "start": 2232.4,
+       "end": 2233.119
+      },
+      {
+       "text": "like",
+       "start": 2233.119,
+       "end": 2233.599
+      },
+      {
+       "text": "i",
+       "start": 2233.599,
+       "end": 2233.92
+      },
+      {
+       "text": "know",
+       "start": 2233.92,
+       "end": 2234.32
+      },
+      {
+       "text": "that",
+       "start": 2234.32,
+       "end": 2234.56
+      },
+      {
+       "text": "this",
+       "start": 2234.56,
+       "end": 2234.8
+      },
+      {
+       "text": "is",
+       "start": 2234.8,
+       "end": 2234.88
+      },
+      {
+       "text": "where",
+       "start": 2234.88,
+       "end": 2235.04
+      },
+      {
+       "text": "i'm",
+       "start": 2235.04,
+       "end": 2235.2
+      },
+      {
+       "text": "supposed",
+       "start": 2235.2,
+       "end": 2235.52
+      },
+      {
+       "text": "to",
+       "start": 2235.52,
+       "end": 2235.68
+      },
+      {
+       "text": "be",
+       "start": 2235.68,
+       "end": 2235.92
+      },
+      {
+       "text": "and",
+       "start": 2235.92,
+       "end": 2236.079
+      },
+      {
+       "text": "this",
+       "start": 2236.079,
+       "end": 2236.24
+      },
+      {
+       "text": "is",
+       "start": 2236.24,
+       "end": 2236.32
+      },
+      {
+       "text": "what",
+       "start": 2236.32,
+       "end": 2236.48
+      },
+      {
+       "text": "i'm",
+       "start": 2236.48,
+       "end": 2236.64
+      },
+      {
+       "text": "supposed",
+       "start": 2236.64,
+       "end": 2236.88
+      },
+      {
+       "text": "to",
+       "start": 2236.88,
+       "end": 2236.96
+      },
+      {
+       "text": "be",
+       "start": 2236.96,
+       "end": 2237.119
+      },
+      {
+       "text": "doing",
+       "start": 2237.119,
+       "end": 2237.92
+      },
+      {
+       "text": "from",
+       "start": 2237.92,
+       "end": 2238.56
+      },
+      {
+       "text": "all",
+       "start": 2238.56,
+       "end": 2238.8
+      },
+      {
+       "text": "sides",
+       "start": 2238.8,
+       "end": 2239.04
+      },
+      {
+       "text": "of",
+       "start": 2239.04,
+       "end": 2239.2
+      },
+      {
+       "text": "it",
+       "start": 2239.2,
+       "end": 2239.359
+      },
+      {
+       "text": "i",
+       "start": 2239.359,
+       "end": 2239.44
+      },
+      {
+       "text": "love",
+       "start": 2239.44,
+       "end": 2239.599
+      },
+      {
+       "text": "the",
+       "start": 2239.599,
+       "end": 2239.76
+      },
+      {
+       "text": "creative",
+       "start": 2239.76,
+       "end": 2240.56
+      },
+      {
+       "text": "i",
+       "start": 2240.56,
+       "end": 2240.72
+      },
+      {
+       "text": "love",
+       "start": 2240.72,
+       "end": 2241.44
+      },
+      {
+       "text": "the",
+       "start": 2241.44,
+       "end": 2241.599
+      },
+      {
+       "text": "whole",
+       "start": 2241.599,
+       "end": 2241.92
+      },
+      {
+       "text": "process",
+       "start": 2241.92,
+       "end": 2242.32
+      },
+      {
+       "text": "of",
+       "start": 2242.32,
+       "end": 2242.56
+      },
+      {
+       "text": "everything",
+       "start": 2242.56,
+       "end": 2243.04
+      },
+      {
+       "text": "it",
+       "start": 2243.04,
+       "end": 2243.119
+      },
+      {
+       "text": "brings",
+       "start": 2243.119,
+       "end": 2243.44
+      },
+      {
+       "text": "me",
+       "start": 2243.44,
+       "end": 2243.599
+      },
+      {
+       "text": "so",
+       "start": 2243.599,
+       "end": 2243.76
+      },
+      {
+       "text": "much",
+       "start": 2243.76,
+       "end": 2244.0
+      },
+      {
+       "text": "joy",
+       "start": 2244.0,
+       "end": 2244.24
+      },
+      {
+       "text": "and",
+       "start": 2244.24,
+       "end": 2244.32
+      },
+      {
+       "text": "i",
+       "start": 2244.32,
+       "end": 2244.4
+      },
+      {
+       "text": "feel",
+       "start": 2244.4,
+       "end": 2244.64
+      },
+      {
+       "text": "so",
+       "start": 2244.64,
+       "end": 2244.88
+      },
+      {
+       "text": "passionate",
+       "start": 2244.88,
+       "end": 2245.359
+      },
+      {
+       "text": "about",
+       "start": 2245.359,
+       "end": 2245.68
+      },
+      {
+       "text": "it",
+       "start": 2245.68,
+       "end": 2246.56
+      },
+      {
+       "text": "so",
+       "start": 2246.56,
+       "end": 2246.8
+      },
+      {
+       "text": "that's",
+       "start": 2246.8,
+       "end": 2247.68
+      },
+      {
+       "text": "the",
+       "start": 2247.68,
+       "end": 2247.839
+      },
+      {
+       "text": "next",
+       "start": 2247.839,
+       "end": 2248.24
+      },
+      {
+       "text": "space",
+       "start": 2248.24,
+       "end": 2248.72
+      },
+      {
+       "text": "that",
+       "start": 2248.72,
+       "end": 2248.88
+      },
+      {
+       "text": "i",
+       "start": 2248.88,
+       "end": 2249.04
+      },
+      {
+       "text": "haven't",
+       "start": 2249.04,
+       "end": 2249.68
+      },
+      {
+       "text": "individually",
+       "start": 2249.68,
+       "end": 2250.48
+      },
+      {
+       "text": "tackled",
+       "start": 2250.48,
+       "end": 2250.96
+      },
+      {
+       "text": "yet",
+       "start": 2250.96,
+       "end": 2251.2
+      },
+      {
+       "text": "that",
+       "start": 2251.2,
+       "end": 2251.359
+      },
+      {
+       "text": "i'm",
+       "start": 2251.359,
+       "end": 2251.52
+      },
+      {
+       "text": "going",
+       "start": 2251.52,
+       "end": 2251.68
+      },
+      {
+       "text": "to",
+       "start": 2251.68,
+       "end": 2251.76
+      },
+      {
+       "text": "stay",
+       "start": 2251.76,
+       "end": 2252.0
+      },
+      {
+       "text": "really",
+       "start": 2252.0,
+       "end": 2252.32
+      },
+      {
+       "text": "focused",
+       "start": 2252.32,
+       "end": 2252.88
+      },
+      {
+       "text": "on",
+       "start": 2252.88,
+       "end": 2253.119
+      },
+      {
+       "text": "and",
+       "start": 2253.119,
+       "end": 2253.76
+      },
+      {
+       "text": "i",
+       "start": 2253.76,
+       "end": 2253.92
+      },
+      {
+       "text": "want",
+       "start": 2253.92,
+       "end": 2254.0
+      },
+      {
+       "text": "to",
+       "start": 2254.0,
+       "end": 2254.079
+      },
+      {
+       "text": "make",
+       "start": 2254.079,
+       "end": 2254.4
+      },
+      {
+       "text": "products",
+       "start": 2254.4,
+       "end": 2254.8
+      },
+      {
+       "text": "that",
+       "start": 2254.8,
+       "end": 2255.359
+      },
+      {
+       "text": "people",
+       "start": 2255.359,
+       "end": 2255.68
+      },
+      {
+       "text": "can",
+       "start": 2255.68,
+       "end": 2255.92
+      },
+      {
+       "text": "get",
+       "start": 2255.92,
+       "end": 2256.079
+      },
+      {
+       "text": "their",
+       "start": 2256.079,
+       "end": 2256.32
+      },
+      {
+       "text": "hands",
+       "start": 2256.32,
+       "end": 2256.64
+      },
+      {
+       "text": "on",
+       "start": 2256.64,
+       "end": 2256.8
+      },
+      {
+       "text": "that",
+       "start": 2256.8,
+       "end": 2256.96
+      },
+      {
+       "text": "are",
+       "start": 2256.96,
+       "end": 2257.119
+      },
+      {
+       "text": "affordable",
+       "start": 2257.119,
+       "end": 2257.68
+      },
+      {
+       "text": "that",
+       "start": 2257.68,
+       "end": 2257.839
+      },
+      {
+       "text": "they",
+       "start": 2257.839,
+       "end": 2258.0
+      },
+      {
+       "text": "can",
+       "start": 2258.0,
+       "end": 2258.24
+      },
+      {
+       "text": "enjoy",
+       "start": 2258.24,
+       "end": 2258.8
+      },
+      {
+       "text": "that",
+       "start": 2258.8,
+       "end": 2259.04
+      },
+      {
+       "text": "really",
+       "start": 2259.04,
+       "end": 2259.28
+      },
+      {
+       "text": "work",
+       "start": 2259.28,
+       "end": 2260.32
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 23,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 24,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 25,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 26,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 27,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 28,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 29,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 30,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 31,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 32,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 33,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 34,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 35,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 36,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 37,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 38,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 39,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 40,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 41,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 42,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 43,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 44,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 45,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 46,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 47,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 48,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 49,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 50,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 51,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 52,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 53,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 54,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 55,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 56,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 57,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 58,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 59,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 60,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 61,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 62,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 63,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 64,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 65,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 66,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 67,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 68,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 69,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 70,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 71,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 72,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 73,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 74,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 75,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 76,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 77,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 78,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 79,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 80,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 81,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 82,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 83,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 84,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 85,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 86,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 87,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 88,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 89,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 90,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 91,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 92,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 93,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 94,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 95,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 96,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 97,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 98,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 99,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 100,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 101,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 102,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 103,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 104,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 105,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 106,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 107,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 108,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 109,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 110,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 111,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 112,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 113,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 114,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 115,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 116,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 117,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 118,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 119,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 120,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 121,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 122,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 123,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 124,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 125,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 126,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 127,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 128,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 129,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 130,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 131,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 132,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 133,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 134,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 135,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 136,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 137,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 138,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 139,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 140,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 141,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 142,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 143,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 144,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 145,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 146,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 147,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 148,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 149,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 150,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 151,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 152,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 153,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 154,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 155,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 156,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 157,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 158,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 159,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 160,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 161,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 162,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 163,
+       "cues": [
+        "level"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 164,
        "cues": [
         "level"
        ],
