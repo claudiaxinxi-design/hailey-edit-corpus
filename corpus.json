@@ -1,10 +1,10 @@
 {
  "meta": {
   "schemaVersion": 1,
-  "corpusVersion": "1.3.11",
-  "updatedAt": "2026-12-18T09:57:54-06:00",
-  "entryCount": 87,
-  "videoCount": 21,
+  "corpusVersion": "1.3.12",
+  "updatedAt": "2026-12-21T09:57:54-06:00",
+  "entryCount": 91,
+  "videoCount": 22,
   "changelog": [
    {
     "version": "1.0.0",
@@ -323,6 +323,23 @@
      "e87"
     ],
     "note": "Backfill batch 2026-12-18: The Business of Fashion, \"Hailey Bieber's Rhode to Breaking Beauty's Barriers | The Business of Beauty Global Forum 2025\" (LLpetRYV1iI, auto captions, ~20:21) — 4 new entries e84-e87 with verified word-level caption timing (json3 ASR track via youtube-transcript-api; every quote word matched a caption token; cue-first words carry the cue start, offset 0) — be a sponge / skincare junkie to the core, follow my gut / weird little world I'm building in my brain, I only know what I know / surrounding myself with brilliant minds, and legacy brand / go down as one of the greats / I don't plan on going anywhere. All Hailey-only spans; moderator questions excluded; caption mis-hearing of Rhode as \"road\"/\"Road's\" and restarts flagged in place. No new releases qualified since the 2026-12-16 run (only DealBook commentary/reaction videos, re-uploads, shorts, paparazzi and Jingle Ball event coverage). No sentences backfill needed: all 83 prior entries already carry `sentences`."
+   },
+   {
+    "version": "1.3.12",
+    "date": "2026-12-21",
+    "added": [
+     "e88",
+     "e89",
+     "e90",
+     "e91"
+    ],
+    "sentencesAdded": [
+     "e88",
+     "e89",
+     "e90",
+     "e91"
+    ],
+    "note": "Backfill batch 2026-12-21: WSJ. Style, \"Hailey Bieber on Rhode’s $1B Sale, Her Motherhood Journey and More | The Job Interview\" (TCHiC2c6ZHM, auto captions, ~9:41) — 4 new entries e88-e91 with verified word-level caption timing (json3 ASR track via yt-dlp; every quote word matched a caption token; speaker attribution cross-checked against the manual caption track's [Interviewer] markers) — selling Rhode as the right home / not seeking it out, grainy lip-treatment feedback / hit bumps in the road / take criticism and have it become constructive, motherhood as no going back / only going forward, and success defined by strangers waving lip treatments. All Hailey-only spans; interviewer questions excluded; caption artifacts flagged in place (that that, any thing, you you, Hey for Hailey). No new releases qualified since the 2026-12-18 run (only DealBook commentary/reaction videos, re-uploads, shorts and paparazzi coverage). No sentences backfill needed: all 87 prior entries already carry `sentences`."
    }
   ]
  },
@@ -494,6 +511,14 @@
    "url": "https://www.youtube.com/watch?v=LLpetRYV1iI",
    "captionType": "auto",
    "type": "Conference/business interview"
+  },
+  {
+   "videoId": "TCHiC2c6ZHM",
+   "title": "Hailey Bieber on Rhode’s $1B Sale, Her Motherhood Journey and More | The Job Interview",
+   "channel": "WSJ. Style",
+   "url": "https://www.youtube.com/watch?v=TCHiC2c6ZHM",
+   "captionType": "auto",
+   "type": "Magazine video interview"
   }
  ],
  "entries": [
@@ -106350,6 +106375,5819 @@
        "cues": [
         "fall",
         "stress"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "TCHiC2c6ZHM",
+   "videoTitle": "Hailey Bieber on Rhode’s $1B Sale, Her Motherhood Journey and More | The Job Interview",
+   "channel": "WSJ. Style",
+   "sourceUrl": "https://www.youtube.com/watch?v=TCHiC2c6ZHM",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e88",
+   "start": 37.28,
+   "end": 52.8,
+   "timeLabel": "0:37–0:52",
+   "tier": "conversation",
+   "functions": [
+    "business decision",
+    "feeling expression"
+   ],
+   "quote": "I don't think you do know, but I did know that it felt like the right place for it and it felt like the right home. Wasn't something I was even necessarily looking for. I wasn't seeking it out in that way. I just they made me know that that it was the time and they were the right people.",
+   "chunks": [
+    "I don't think you do know",
+    "it felt like the right place for it",
+    "it felt like the right home",
+    "Wasn't something I was even necessarily looking for",
+    "I wasn't seeking it out in that way",
+    "they were the right people"
+   ],
+   "translationZh": "我觉得你其实并不知道（时机到了），但我确实知道，它感觉像是它该去的对的地方，感觉像是一个对的归宿。这甚至不是我必然在寻找的东西。我并没有以那种方式去主动寻求它。只是他们让我知道，时机到了，他们是对的人。",
+   "nuanceZh": "先否定“知道时机”再讲感觉：I don't think you do know 里 do 强调；but I did know that it felt like the right place / the right home——felt like 是她的感受先行句式，right home 把收购讲成给品牌找归宿；Wasn't something I was even necessarily looking for 省略主语 It，even necessarily 把“主动找买家”轻轻推开；seeking it out（主动去寻求）比 looking for 更主动；收尾 they made me know that it was the time and they were the right people，把判断交给对方的行动来证明。",
+   "everyday": "I don't think you ever really know, but I did know it felt like the right place for it and the right home. It wasn't something I was necessarily looking for, and I wasn't seeking it out that way. They just made me know it was the time and they were the right people.",
+   "pronZh": "necessarily 读作 nes-uh-SAIR-uh-lee，重音在第二音节；seeking 读作 SEEK-ing；right home 里 right 的 t 与 home 连读时轻轻带过。",
+   "practice": [
+    "日常 Daily life — I wasn't seeking it out in that way, but it felt like the right place for it.",
+    "工作 Work — I don't think you do know, but it felt like the right home for the brand."
+   ],
+   "flags": [
+    "WSJ. Style《The Job Interview》访谈，本条是 Hailey 回答怎么知道是卖 Rhode 的对的时机；采访者的提问未收入。说话人归属由人工字幕轨的 [Interviewer] 标记核对，引用与词级时间取自动字幕（ASR）轨。",
+    "字幕说明：自动字幕，按字幕原样引用；\"I just they made me know that that it was\" 中 that 重复、句首省略与重启为原话/字幕原样，保留。"
+   ],
+   "sentences": [
+    {
+     "id": "e88-s1",
+     "text": "I don't think you do know, but I did know that it felt like the right place for it and it felt like the right home.",
+     "start": 37.28,
+     "end": 42.559,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e88-s1-p1",
+       "text": "I don't think you do know,",
+       "start": 37.28,
+       "end": 38.64,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e88-s1-p2",
+       "text": "but I did know that it felt like the",
+       "start": 38.64,
+       "end": 40.239,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e88-s1-p3",
+       "text": "right place for it and it felt like the",
+       "start": 40.239,
+       "end": 41.92,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e88-s1-p4",
+       "text": "right home.",
+       "start": 41.92,
+       "end": 42.559,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "start": 37.28,
+       "end": 37.44
+      },
+      {
+       "text": "don't",
+       "start": 37.44,
+       "end": 37.6
+      },
+      {
+       "text": "think",
+       "start": 37.6,
+       "end": 37.76
+      },
+      {
+       "text": "you",
+       "start": 37.76,
+       "end": 37.92
+      },
+      {
+       "text": "do",
+       "start": 37.92,
+       "end": 38.16
+      },
+      {
+       "text": "know,",
+       "start": 38.16,
+       "end": 38.64
+      },
+      {
+       "text": "but",
+       "start": 38.64,
+       "end": 38.879
+      },
+      {
+       "text": "I",
+       "start": 38.879,
+       "end": 39.04
+      },
+      {
+       "text": "did",
+       "start": 39.04,
+       "end": 39.28
+      },
+      {
+       "text": "know",
+       "start": 39.28,
+       "end": 39.44
+      },
+      {
+       "text": "that",
+       "start": 39.44,
+       "end": 39.6
+      },
+      {
+       "text": "it",
+       "start": 39.6,
+       "end": 39.76
+      },
+      {
+       "text": "felt",
+       "start": 39.76,
+       "end": 39.92
+      },
+      {
+       "text": "like",
+       "start": 39.92,
+       "end": 40.079
+      },
+      {
+       "text": "the",
+       "start": 40.079,
+       "end": 40.239
+      },
+      {
+       "text": "right",
+       "start": 40.239,
+       "end": 40.48
+      },
+      {
+       "text": "place",
+       "start": 40.48,
+       "end": 40.64
+      },
+      {
+       "text": "for",
+       "start": 40.64,
+       "end": 40.879
+      },
+      {
+       "text": "it",
+       "start": 40.879,
+       "end": 41.04
+      },
+      {
+       "text": "and",
+       "start": 41.04,
+       "end": 41.28
+      },
+      {
+       "text": "it",
+       "start": 41.28,
+       "end": 41.44
+      },
+      {
+       "text": "felt",
+       "start": 41.44,
+       "end": 41.6
+      },
+      {
+       "text": "like",
+       "start": 41.6,
+       "end": 41.68
+      },
+      {
+       "text": "the",
+       "start": 41.68,
+       "end": 41.92
+      },
+      {
+       "text": "right",
+       "start": 41.92,
+       "end": 42.079
+      },
+      {
+       "text": "home.",
+       "start": 42.079,
+       "end": 42.559
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "stress",
+        "pause"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 23,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 24,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 25,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e88-s2",
+     "text": "Wasn't something I was even necessarily looking for.",
+     "start": 42.559,
+     "end": 45.44,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e88-s2-p1",
+       "text": "Wasn't something I was even necessarily looking for.",
+       "start": 42.559,
+       "end": 45.44,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "Wasn't",
+       "start": 42.559,
+       "end": 42.96
+      },
+      {
+       "text": "something",
+       "start": 42.96,
+       "end": 43.2
+      },
+      {
+       "text": "I",
+       "start": 43.2,
+       "end": 43.44
+      },
+      {
+       "text": "was",
+       "start": 43.44,
+       "end": 43.6
+      },
+      {
+       "text": "even",
+       "start": 43.6,
+       "end": 44.0
+      },
+      {
+       "text": "necessarily",
+       "start": 44.0,
+       "end": 44.719
+      },
+      {
+       "text": "looking",
+       "start": 44.719,
+       "end": 45.04
+      },
+      {
+       "text": "for.",
+       "start": 45.04,
+       "end": 45.44
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "light",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e88-s3",
+     "text": "I wasn't seeking it out in that way.",
+     "start": 45.44,
+     "end": 48.16,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e88-s3-p1",
+       "text": "I wasn't seeking it out in that way.",
+       "start": 45.44,
+       "end": 48.16,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "start": 45.44,
+       "end": 45.76
+      },
+      {
+       "text": "wasn't",
+       "start": 45.76,
+       "end": 46.879
+      },
+      {
+       "text": "seeking",
+       "start": 46.879,
+       "end": 47.2
+      },
+      {
+       "text": "it",
+       "start": 47.2,
+       "end": 47.36
+      },
+      {
+       "text": "out",
+       "start": 47.36,
+       "end": 47.52
+      },
+      {
+       "text": "in",
+       "start": 47.52,
+       "end": 47.76
+      },
+      {
+       "text": "that",
+       "start": 47.76,
+       "end": 47.92
+      },
+      {
+       "text": "way.",
+       "start": 47.92,
+       "end": 48.16
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e88-s4",
+     "text": "I just they made me know that that it was the time and they were the right people.",
+     "start": 48.16,
+     "end": 52.8,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e88-s4-p1",
+       "text": "I just they made me know that that it",
+       "start": 48.16,
+       "end": 51.2,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e88-s4-p2",
+       "text": "was the time and they were the right people.",
+       "start": 51.2,
+       "end": 52.8,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "start": 48.16,
+       "end": 48.399
+      },
+      {
+       "text": "just",
+       "start": 48.399,
+       "end": 49.039
+      },
+      {
+       "text": "they",
+       "start": 49.039,
+       "end": 49.36
+      },
+      {
+       "text": "made",
+       "start": 49.36,
+       "end": 49.6
+      },
+      {
+       "text": "me",
+       "start": 49.6,
+       "end": 49.84
+      },
+      {
+       "text": "know",
+       "start": 49.84,
+       "end": 50.16
+      },
+      {
+       "text": "that",
+       "start": 50.16,
+       "end": 50.8
+      },
+      {
+       "text": "that",
+       "start": 50.8,
+       "end": 51.12
+      },
+      {
+       "text": "it",
+       "start": 51.12,
+       "end": 51.2
+      },
+      {
+       "text": "was",
+       "start": 51.2,
+       "end": 51.28
+      },
+      {
+       "text": "the",
+       "start": 51.28,
+       "end": 51.44
+      },
+      {
+       "text": "time",
+       "start": 51.44,
+       "end": 51.6
+      },
+      {
+       "text": "and",
+       "start": 51.6,
+       "end": 51.76
+      },
+      {
+       "text": "they",
+       "start": 51.76,
+       "end": 51.92
+      },
+      {
+       "text": "were",
+       "start": 51.92,
+       "end": 52.079
+      },
+      {
+       "text": "the",
+       "start": 52.079,
+       "end": 52.239
+      },
+      {
+       "text": "right",
+       "start": 52.239,
+       "end": 52.399
+      },
+      {
+       "text": "people.",
+       "start": 52.399,
+       "end": 52.8
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "TCHiC2c6ZHM",
+   "videoTitle": "Hailey Bieber on Rhode’s $1B Sale, Her Motherhood Journey and More | The Job Interview",
+   "channel": "WSJ. Style",
+   "sourceUrl": "https://www.youtube.com/watch?v=TCHiC2c6ZHM",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e89",
+   "start": 204.319,
+   "end": 228.72,
+   "timeLabel": "3:24–3:48",
+   "tier": "conversation",
+   "functions": [
+    "handling criticism",
+    "business reflection"
+   ],
+   "quote": "Nobody was more upset about them being grainy than me, the founder. Like it broke my heart more than anything to have any thing be wrong. But that's something that you also learn when you're building a company. And as a founder, you you hit bumps in the road. we were able to fix the problem and correct it and make the product even better for the customer experience now moving forward. So, you should be able to take criticism and have it become constructive to make your brand a better brand.",
+   "chunks": [
+    "Nobody was more upset about them being grainy than me",
+    "it broke my heart more than anything",
+    "you hit bumps in the road",
+    "make the product even better",
+    "now moving forward",
+    "take criticism and have it become constructive"
+   ],
+   "translationZh": "没有人比我这个创始人更因为它们（唇部护理）有颗粒感而难过。让任何东西出问题，比任何事都更让我心碎。但这也是你在创办一家公司时会学到的东西。作为创始人，你会遇到路上的颠簸。我们能够修复这个问题、纠正它，并让产品为了今后的客户体验变得更好。所以，你应该能够接受批评，并让它变成建设性的东西，让你的品牌成为更好的品牌。",
+   "nuanceZh": "先把情绪放到最前：Nobody was more upset about them being grainy than me, the founder——Nobody was more…than me（没有人比我更……）+ 句末补 the founder 自我定位；it broke my heart more than anything 是感受强度句；But that's something that you also learn when you're building a company 把个案升成创业课；hit bumps in the road（遇到颠簸/挫折）是固定习语；fix the problem and correct it and make the product even better 三个动词排比；now moving forward（从今往后）收尾行动；take criticism and have it become constructive——have it become（让它变成）是使役结构。",
+   "everyday": "Nobody was more upset about them being grainy than me, the founder. It broke my heart more than anything to have anything be wrong. But that's something you learn when you're building a company — as a founder, you hit bumps in the road. We were able to fix the problem and make the product even better moving forward. You should be able to take criticism and have it become constructive.",
+   "pronZh": "grainy 读作 GRAY-nee；criticism 读作 KRIT-uh-siz-um，重音在第一音节；constructive 读作 kun-STRUK-tiv，重音在第二音节。",
+   "practice": [
+    "日常 Daily life — Nobody was more upset about it than me; it broke my heart more than anything.",
+    "工作 Work — You hit bumps in the road, but you take criticism and have it become constructive."
+   ],
+   "flags": [
+    "WSJ. Style《The Job Interview》访谈，本条是 Hailey 回答如何面对唇部护理颗粒感的反馈；采访者的提问未收入。说话人归属由人工字幕轨核对，引用与词级时间取自动字幕（ASR）轨。",
+    "字幕说明：自动字幕，按字幕原样引用；\"any thing\" 为字幕把 anything 拆开、\"you you\" 为原话重复、句首 \"we\" 小写为字幕原样，均保留。"
+   ],
+   "sentences": [
+    {
+     "id": "e89-s1",
+     "text": "Nobody was more upset about them being grainy than me, the founder.",
+     "start": 204.319,
+     "end": 207.44,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e89-s1-p1",
+       "text": "Nobody was more upset about them being grainy than",
+       "start": 204.319,
+       "end": 206.48,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e89-s1-p2",
+       "text": "me,",
+       "start": 206.48,
+       "end": 206.72,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e89-s1-p3",
+       "text": "the founder.",
+       "start": 206.72,
+       "end": 207.44,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "Nobody",
+       "start": 204.319,
+       "end": 204.64
+      },
+      {
+       "text": "was",
+       "start": 204.64,
+       "end": 204.879
+      },
+      {
+       "text": "more",
+       "start": 204.879,
+       "end": 205.04
+      },
+      {
+       "text": "upset",
+       "start": 205.04,
+       "end": 205.36
+      },
+      {
+       "text": "about",
+       "start": 205.36,
+       "end": 205.519
+      },
+      {
+       "text": "them",
+       "start": 205.519,
+       "end": 205.76
+      },
+      {
+       "text": "being",
+       "start": 205.76,
+       "end": 205.92
+      },
+      {
+       "text": "grainy",
+       "start": 205.92,
+       "end": 206.239
+      },
+      {
+       "text": "than",
+       "start": 206.239,
+       "end": 206.48
+      },
+      {
+       "text": "me,",
+       "start": 206.48,
+       "end": 206.72
+      },
+      {
+       "text": "the",
+       "start": 206.72,
+       "end": 206.959
+      },
+      {
+       "text": "founder.",
+       "start": 206.959,
+       "end": 207.44
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light",
+        "pause"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e89-s2",
+     "text": "Like it broke my heart more than anything to have any thing be wrong.",
+     "start": 207.44,
+     "end": 211.599,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e89-s2-p1",
+       "text": "Like it broke my heart more than anything to",
+       "start": 207.44,
+       "end": 210.0,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e89-s2-p2",
+       "text": "have any thing be wrong.",
+       "start": 210.0,
+       "end": 211.599,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "Like",
+       "start": 207.44,
+       "end": 207.68
+      },
+      {
+       "text": "it",
+       "start": 207.68,
+       "end": 207.92
+      },
+      {
+       "text": "broke",
+       "start": 207.92,
+       "end": 208.239
+      },
+      {
+       "text": "my",
+       "start": 208.239,
+       "end": 208.48
+      },
+      {
+       "text": "heart",
+       "start": 208.48,
+       "end": 208.959
+      },
+      {
+       "text": "more",
+       "start": 208.959,
+       "end": 209.2
+      },
+      {
+       "text": "than",
+       "start": 209.2,
+       "end": 209.36
+      },
+      {
+       "text": "anything",
+       "start": 209.36,
+       "end": 209.76
+      },
+      {
+       "text": "to",
+       "start": 209.76,
+       "end": 210.0
+      },
+      {
+       "text": "have",
+       "start": 210.0,
+       "end": 210.239
+      },
+      {
+       "text": "any",
+       "start": 210.239,
+       "end": 210.959
+      },
+      {
+       "text": "thing",
+       "start": 210.959,
+       "end": 211.12
+      },
+      {
+       "text": "be",
+       "start": 211.12,
+       "end": 211.28
+      },
+      {
+       "text": "wrong.",
+       "start": 211.28,
+       "end": 211.599
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e89-s3",
+     "text": "But that's something that you also learn when you're building a company.",
+     "start": 211.599,
+     "end": 214.239,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e89-s3-p1",
+       "text": "But that's something that you also learn when you're",
+       "start": 211.599,
+       "end": 213.519,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e89-s3-p2",
+       "text": "building a company.",
+       "start": 213.519,
+       "end": 214.239,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "But",
+       "start": 211.599,
+       "end": 211.68
+      },
+      {
+       "text": "that's",
+       "start": 211.68,
+       "end": 211.92
+      },
+      {
+       "text": "something",
+       "start": 211.92,
+       "end": 212.08
+      },
+      {
+       "text": "that",
+       "start": 212.08,
+       "end": 212.319
+      },
+      {
+       "text": "you",
+       "start": 212.319,
+       "end": 212.56
+      },
+      {
+       "text": "also",
+       "start": 212.56,
+       "end": 212.879
+      },
+      {
+       "text": "learn",
+       "start": 212.879,
+       "end": 213.12
+      },
+      {
+       "text": "when",
+       "start": 213.12,
+       "end": 213.36
+      },
+      {
+       "text": "you're",
+       "start": 213.36,
+       "end": 213.519
+      },
+      {
+       "text": "building",
+       "start": 213.519,
+       "end": 213.76
+      },
+      {
+       "text": "a",
+       "start": 213.76,
+       "end": 214.0
+      },
+      {
+       "text": "company.",
+       "start": 214.0,
+       "end": 214.239
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e89-s4",
+     "text": "And as a founder, you you hit bumps in the road.",
+     "start": 214.239,
+     "end": 216.48,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e89-s4-p1",
+       "text": "And as a founder,",
+       "start": 214.239,
+       "end": 215.12,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e89-s4-p2",
+       "text": "you you hit bumps in the road.",
+       "start": 215.12,
+       "end": 216.48,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "And",
+       "start": 214.239,
+       "end": 214.4
+      },
+      {
+       "text": "as",
+       "start": 214.4,
+       "end": 214.56
+      },
+      {
+       "text": "a",
+       "start": 214.56,
+       "end": 214.72
+      },
+      {
+       "text": "founder,",
+       "start": 214.72,
+       "end": 215.12
+      },
+      {
+       "text": "you",
+       "start": 215.12,
+       "end": 215.28
+      },
+      {
+       "text": "you",
+       "start": 215.28,
+       "end": 215.519
+      },
+      {
+       "text": "hit",
+       "start": 215.519,
+       "end": 215.76
+      },
+      {
+       "text": "bumps",
+       "start": 215.76,
+       "end": 216.0
+      },
+      {
+       "text": "in",
+       "start": 216.0,
+       "end": 216.08
+      },
+      {
+       "text": "the",
+       "start": 216.08,
+       "end": 216.239
+      },
+      {
+       "text": "road.",
+       "start": 216.239,
+       "end": 216.48
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress",
+        "pause"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e89-s5",
+     "text": "we were able to fix the problem and correct it and make the product even better for the customer experience now moving forward.",
+     "start": 216.48,
+     "end": 222.319,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e89-s5-p1",
+       "text": "we were able to fix the problem and correct",
+       "start": 216.48,
+       "end": 218.56,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e89-s5-p2",
+       "text": "it and make the product even better for the",
+       "start": 218.56,
+       "end": 220.4,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e89-s5-p3",
+       "text": "customer experience now moving forward.",
+       "start": 220.4,
+       "end": 222.319,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "we",
+       "start": 216.48,
+       "end": 216.72
+      },
+      {
+       "text": "were",
+       "start": 216.72,
+       "end": 216.879
+      },
+      {
+       "text": "able",
+       "start": 216.879,
+       "end": 217.04
+      },
+      {
+       "text": "to",
+       "start": 217.04,
+       "end": 217.36
+      },
+      {
+       "text": "fix",
+       "start": 217.36,
+       "end": 217.599
+      },
+      {
+       "text": "the",
+       "start": 217.599,
+       "end": 217.84
+      },
+      {
+       "text": "problem",
+       "start": 217.84,
+       "end": 218.08
+      },
+      {
+       "text": "and",
+       "start": 218.08,
+       "end": 218.319
+      },
+      {
+       "text": "correct",
+       "start": 218.319,
+       "end": 218.56
+      },
+      {
+       "text": "it",
+       "start": 218.56,
+       "end": 218.72
+      },
+      {
+       "text": "and",
+       "start": 218.72,
+       "end": 218.879
+      },
+      {
+       "text": "make",
+       "start": 218.879,
+       "end": 219.04
+      },
+      {
+       "text": "the",
+       "start": 219.04,
+       "end": 219.2
+      },
+      {
+       "text": "product",
+       "start": 219.2,
+       "end": 219.44
+      },
+      {
+       "text": "even",
+       "start": 219.44,
+       "end": 219.76
+      },
+      {
+       "text": "better",
+       "start": 219.76,
+       "end": 220.0
+      },
+      {
+       "text": "for",
+       "start": 220.0,
+       "end": 220.239
+      },
+      {
+       "text": "the",
+       "start": 220.239,
+       "end": 220.4
+      },
+      {
+       "text": "customer",
+       "start": 220.4,
+       "end": 220.72
+      },
+      {
+       "text": "experience",
+       "start": 220.72,
+       "end": 221.28
+      },
+      {
+       "text": "now",
+       "start": 221.28,
+       "end": 221.519
+      },
+      {
+       "text": "moving",
+       "start": 221.519,
+       "end": 221.84
+      },
+      {
+       "text": "forward.",
+       "start": 221.84,
+       "end": 222.319
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e89-s6",
+     "text": "So, you should be able to take criticism and have it become constructive to make your brand a better brand.",
+     "start": 222.319,
+     "end": 228.72,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e89-s6-p1",
+       "text": "So,",
+       "start": 222.319,
+       "end": 222.72,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e89-s6-p2",
+       "text": "you should be able to take criticism and have",
+       "start": 222.72,
+       "end": 225.76,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e89-s6-p3",
+       "text": "it become constructive to make your brand a better",
+       "start": 225.76,
+       "end": 228.08,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e89-s6-p4",
+       "text": "brand.",
+       "start": 228.08,
+       "end": 228.72,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "So,",
+       "start": 222.319,
+       "end": 222.72
+      },
+      {
+       "text": "you",
+       "start": 222.72,
+       "end": 223.04
+      },
+      {
+       "text": "should",
+       "start": 223.04,
+       "end": 223.2
+      },
+      {
+       "text": "be",
+       "start": 223.2,
+       "end": 223.36
+      },
+      {
+       "text": "able",
+       "start": 223.36,
+       "end": 223.599
+      },
+      {
+       "text": "to",
+       "start": 223.599,
+       "end": 224.08
+      },
+      {
+       "text": "take",
+       "start": 224.08,
+       "end": 224.799
+      },
+      {
+       "text": "criticism",
+       "start": 224.799,
+       "end": 225.36
+      },
+      {
+       "text": "and",
+       "start": 225.36,
+       "end": 225.599
+      },
+      {
+       "text": "have",
+       "start": 225.599,
+       "end": 225.76
+      },
+      {
+       "text": "it",
+       "start": 225.76,
+       "end": 225.92
+      },
+      {
+       "text": "become",
+       "start": 225.92,
+       "end": 226.239
+      },
+      {
+       "text": "constructive",
+       "start": 226.239,
+       "end": 226.799
+      },
+      {
+       "text": "to",
+       "start": 226.799,
+       "end": 227.04
+      },
+      {
+       "text": "make",
+       "start": 227.04,
+       "end": 227.12
+      },
+      {
+       "text": "your",
+       "start": 227.12,
+       "end": 227.36
+      },
+      {
+       "text": "brand",
+       "start": 227.36,
+       "end": 227.599
+      },
+      {
+       "text": "a",
+       "start": 227.599,
+       "end": 227.84
+      },
+      {
+       "text": "better",
+       "start": 227.84,
+       "end": 228.08
+      },
+      {
+       "text": "brand.",
+       "start": 228.08,
+       "end": 228.72
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light",
+        "pause"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "TCHiC2c6ZHM",
+   "videoTitle": "Hailey Bieber on Rhode’s $1B Sale, Her Motherhood Journey and More | The Job Interview",
+   "channel": "WSJ. Style",
+   "sourceUrl": "https://www.youtube.com/watch?v=TCHiC2c6ZHM",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e90",
+   "start": 412.08,
+   "end": 453.44,
+   "timeLabel": "6:52–7:33",
+   "tier": "extended",
+   "functions": [
+    "motherhood",
+    "identity reflection"
+   ],
+   "quote": "When you become a mom you change a lot and I think you don't know what to expect and I think that's very hard before it happens. You're like I can't wait to go back to blank or like I can't wait until I feel like blank again. And I think a lot of the time there isn't a going back of sorts. It's like you become a mom and then you move forward from there. And that's a whole other journey in itself. You know, I like who I am so much more now than I ever did before. I love who I am as a mom. And I like the person that I am becoming and that I've become through the journey of becoming a mom. So I think that I had some expectation in my mind like there was a go back and there was no going back for me. It's like there's only kind of going forward from there.",
+   "chunks": [
+    "When you become a mom you change a lot",
+    "you don't know what to expect",
+    "there isn't a going back of sorts",
+    "you move forward from there",
+    "a whole other journey in itself",
+    "I like who I am so much more now",
+    "the person that I am becoming",
+    "there's only kind of going forward from there"
+   ],
+   "translationZh": "当你成为妈妈，你会改变很多，而且我觉得你不知道该期待什么，我觉得在它发生之前这非常难。你会想，我等不及要回到某某状态了，或者我等不及要再次感觉像某某了。而我觉得很多时候，根本不存在某种“回去”。就像你成为了妈妈，然后你从那里向前走。而那本身就是一整段全新的旅程。你知道吗，我现在比以往任何时候都更喜欢我自己。我爱作为妈妈的我。我喜欢我正在成为的那个人，以及我通过成为妈妈这段旅程已经成为的那个人。所以我觉得我心里曾经有某种期待，好像存在一个“回去”，但对我来说没有回去。就像只有某种从那里向前走。",
+   "nuanceZh": "整段是“没有回去，只有向前”的对照结构：When you become a mom you change a lot 开门见山；you don't know what to expect（不知道该期待什么）；I can't wait to go back to blank 里 blank 是她口头留的空位（回到某个状态）；there isn't a going back of sorts——of sorts（某种意义上的）软化断言；you become a mom and then you move forward from there 与 going back 对照；a whole other journey in itself（本身就是一整段全新的旅程）；I like who I am so much more now than I ever did before 是比较级 + ever 的强度句；the person that I am becoming and that I've become 把进行时与完成时并置；收尾 there's only kind of going forward from there，kind of 保持口语柔软。",
+   "everyday": "When you become a mom, you change a lot, and I think you don't know what to expect. Before it happens, you're like, I can't wait to go back to normal, or I can't wait until I feel like myself again. But a lot of the time there isn't a going back — you become a mom and you move forward from there. I like who I am so much more now than I ever did before, and I love who I am as a mom. There's only going forward from there.",
+   "pronZh": "expectation 读作 ex-pek-TAY-shun，重音在第三音节；journey 读作 JUR-nee；becoming 读作 bih-KUM-ing，重音在第二音节。",
+   "practice": [
+    "日常 Daily life — I like who I am so much more now than I ever did before.",
+    "日常 Daily life — There isn't a going back; there's only kind of going forward from there."
+   ],
+   "flags": [
+    "WSJ. Style《The Job Interview》访谈，本条是 Hailey 回答当妈妈最难/最意外的部分；采访者的提问未收入。说话人归属由人工字幕轨核对，引用与词级时间取自动字幕（ASR）轨。",
+    "字幕说明：自动字幕，按字幕原样引用；\"go back to blank / feel like blank\" 中 blank 是她口头留的空位词，按字幕原样保留。"
+   ],
+   "sentences": [
+    {
+     "id": "e90-s1",
+     "text": "When you become a mom you change a lot and I think you don't know what to expect and I think that's very hard before it happens.",
+     "start": 412.08,
+     "end": 418.08,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e90-s1-p1",
+       "text": "When you become a mom you change a lot",
+       "start": 412.08,
+       "end": 413.6,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e90-s1-p2",
+       "text": "and I think you don't know what to expect",
+       "start": 413.6,
+       "end": 415.36,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e90-s1-p3",
+       "text": "and I think that's very hard before it happens.",
+       "start": 415.36,
+       "end": 418.08,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "When",
+       "start": 412.08,
+       "end": 412.319
+      },
+      {
+       "text": "you",
+       "start": 412.319,
+       "end": 412.4
+      },
+      {
+       "text": "become",
+       "start": 412.4,
+       "end": 412.639
+      },
+      {
+       "text": "a",
+       "start": 412.639,
+       "end": 412.72
+      },
+      {
+       "text": "mom",
+       "start": 412.72,
+       "end": 412.96
+      },
+      {
+       "text": "you",
+       "start": 412.96,
+       "end": 413.12
+      },
+      {
+       "text": "change",
+       "start": 413.12,
+       "end": 413.28
+      },
+      {
+       "text": "a",
+       "start": 413.28,
+       "end": 413.44
+      },
+      {
+       "text": "lot",
+       "start": 413.44,
+       "end": 413.6
+      },
+      {
+       "text": "and",
+       "start": 413.6,
+       "end": 413.759
+      },
+      {
+       "text": "I",
+       "start": 413.759,
+       "end": 414.0
+      },
+      {
+       "text": "think",
+       "start": 414.0,
+       "end": 414.08
+      },
+      {
+       "text": "you",
+       "start": 414.08,
+       "end": 414.24
+      },
+      {
+       "text": "don't",
+       "start": 414.24,
+       "end": 414.4
+      },
+      {
+       "text": "know",
+       "start": 414.4,
+       "end": 414.56
+      },
+      {
+       "text": "what",
+       "start": 414.56,
+       "end": 414.72
+      },
+      {
+       "text": "to",
+       "start": 414.72,
+       "end": 414.96
+      },
+      {
+       "text": "expect",
+       "start": 414.96,
+       "end": 415.36
+      },
+      {
+       "text": "and",
+       "start": 415.36,
+       "end": 415.52
+      },
+      {
+       "text": "I",
+       "start": 415.52,
+       "end": 415.759
+      },
+      {
+       "text": "think",
+       "start": 415.759,
+       "end": 415.84
+      },
+      {
+       "text": "that's",
+       "start": 415.84,
+       "end": 416.08
+      },
+      {
+       "text": "very",
+       "start": 416.08,
+       "end": 416.4
+      },
+      {
+       "text": "hard",
+       "start": 416.4,
+       "end": 416.8
+      },
+      {
+       "text": "before",
+       "start": 416.8,
+       "end": 417.28
+      },
+      {
+       "text": "it",
+       "start": 417.28,
+       "end": 417.52
+      },
+      {
+       "text": "happens.",
+       "start": 417.52,
+       "end": 418.08
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 23,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 24,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 25,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 26,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e90-s2",
+     "text": "You're like I can't wait to go back to blank or like I can't wait until I feel like blank again.",
+     "start": 418.08,
+     "end": 425.52,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e90-s2-p1",
+       "text": "You're like I can't wait to go back to",
+       "start": 418.08,
+       "end": 421.199,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e90-s2-p2",
+       "text": "blank or like I can't wait until I feel",
+       "start": 421.199,
+       "end": 423.36,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e90-s2-p3",
+       "text": "like blank again.",
+       "start": 423.36,
+       "end": 425.52,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "You're",
+       "start": 418.08,
+       "end": 418.24
+      },
+      {
+       "text": "like",
+       "start": 418.24,
+       "end": 419.199
+      },
+      {
+       "text": "I",
+       "start": 419.199,
+       "end": 419.36
+      },
+      {
+       "text": "can't",
+       "start": 419.36,
+       "end": 419.52
+      },
+      {
+       "text": "wait",
+       "start": 419.52,
+       "end": 419.68
+      },
+      {
+       "text": "to",
+       "start": 419.68,
+       "end": 419.84
+      },
+      {
+       "text": "go",
+       "start": 419.84,
+       "end": 420.0
+      },
+      {
+       "text": "back",
+       "start": 420.0,
+       "end": 420.319
+      },
+      {
+       "text": "to",
+       "start": 420.319,
+       "end": 421.199
+      },
+      {
+       "text": "blank",
+       "start": 421.199,
+       "end": 421.68
+      },
+      {
+       "text": "or",
+       "start": 421.68,
+       "end": 421.919
+      },
+      {
+       "text": "like",
+       "start": 421.919,
+       "end": 422.16
+      },
+      {
+       "text": "I",
+       "start": 422.16,
+       "end": 422.319
+      },
+      {
+       "text": "can't",
+       "start": 422.319,
+       "end": 422.479
+      },
+      {
+       "text": "wait",
+       "start": 422.479,
+       "end": 422.639
+      },
+      {
+       "text": "until",
+       "start": 422.639,
+       "end": 422.88
+      },
+      {
+       "text": "I",
+       "start": 422.88,
+       "end": 423.12
+      },
+      {
+       "text": "feel",
+       "start": 423.12,
+       "end": 423.36
+      },
+      {
+       "text": "like",
+       "start": 423.36,
+       "end": 423.84
+      },
+      {
+       "text": "blank",
+       "start": 423.84,
+       "end": 424.319
+      },
+      {
+       "text": "again.",
+       "start": 424.319,
+       "end": 425.52
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e90-s3",
+     "text": "And I think a lot of the time there isn't a going back of sorts.",
+     "start": 425.52,
+     "end": 429.759,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e90-s3-p1",
+       "text": "And I think a lot of the time there",
+       "start": 425.52,
+       "end": 428.0,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e90-s3-p2",
+       "text": "isn't a going back of sorts.",
+       "start": 428.0,
+       "end": 429.759,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "And",
+       "start": 425.52,
+       "end": 426.96
+      },
+      {
+       "text": "I",
+       "start": 426.96,
+       "end": 427.199
+      },
+      {
+       "text": "think",
+       "start": 427.199,
+       "end": 427.28
+      },
+      {
+       "text": "a",
+       "start": 427.28,
+       "end": 427.44
+      },
+      {
+       "text": "lot",
+       "start": 427.44,
+       "end": 427.52
+      },
+      {
+       "text": "of",
+       "start": 427.52,
+       "end": 427.52
+      },
+      {
+       "text": "the",
+       "start": 427.52,
+       "end": 427.68
+      },
+      {
+       "text": "time",
+       "start": 427.68,
+       "end": 427.84
+      },
+      {
+       "text": "there",
+       "start": 427.84,
+       "end": 428.0
+      },
+      {
+       "text": "isn't",
+       "start": 428.0,
+       "end": 428.24
+      },
+      {
+       "text": "a",
+       "start": 428.24,
+       "end": 428.4
+      },
+      {
+       "text": "going",
+       "start": 428.4,
+       "end": 428.72
+      },
+      {
+       "text": "back",
+       "start": 428.72,
+       "end": 428.96
+      },
+      {
+       "text": "of",
+       "start": 428.96,
+       "end": 429.28
+      },
+      {
+       "text": "sorts.",
+       "start": 429.28,
+       "end": 429.759
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e90-s4",
+     "text": "It's like you become a mom and then you move forward from there.",
+     "start": 429.759,
+     "end": 432.639,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e90-s4-p1",
+       "text": "It's like you become a mom and then you",
+       "start": 429.759,
+       "end": 431.36,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e90-s4-p2",
+       "text": "move forward from there.",
+       "start": 431.36,
+       "end": 432.639,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "It's",
+       "start": 429.759,
+       "end": 430.0
+      },
+      {
+       "text": "like",
+       "start": 430.0,
+       "end": 430.16
+      },
+      {
+       "text": "you",
+       "start": 430.16,
+       "end": 430.4
+      },
+      {
+       "text": "become",
+       "start": 430.4,
+       "end": 430.639
+      },
+      {
+       "text": "a",
+       "start": 430.639,
+       "end": 430.8
+      },
+      {
+       "text": "mom",
+       "start": 430.8,
+       "end": 430.88
+      },
+      {
+       "text": "and",
+       "start": 430.88,
+       "end": 431.039
+      },
+      {
+       "text": "then",
+       "start": 431.039,
+       "end": 431.199
+      },
+      {
+       "text": "you",
+       "start": 431.199,
+       "end": 431.36
+      },
+      {
+       "text": "move",
+       "start": 431.36,
+       "end": 431.52
+      },
+      {
+       "text": "forward",
+       "start": 431.52,
+       "end": 431.759
+      },
+      {
+       "text": "from",
+       "start": 431.759,
+       "end": 432.08
+      },
+      {
+       "text": "there.",
+       "start": 432.08,
+       "end": 432.639
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e90-s5",
+     "text": "And that's a whole other journey in itself.",
+     "start": 432.639,
+     "end": 434.479,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e90-s5-p1",
+       "text": "And that's a whole other journey in itself.",
+       "start": 432.639,
+       "end": 434.479,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "And",
+       "start": 432.639,
+       "end": 432.8
+      },
+      {
+       "text": "that's",
+       "start": 432.8,
+       "end": 432.96
+      },
+      {
+       "text": "a",
+       "start": 432.96,
+       "end": 433.199
+      },
+      {
+       "text": "whole",
+       "start": 433.199,
+       "end": 433.28
+      },
+      {
+       "text": "other",
+       "start": 433.28,
+       "end": 433.52
+      },
+      {
+       "text": "journey",
+       "start": 433.52,
+       "end": 433.759
+      },
+      {
+       "text": "in",
+       "start": 433.759,
+       "end": 433.919
+      },
+      {
+       "text": "itself.",
+       "start": 433.919,
+       "end": 434.479
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e90-s6",
+     "text": "You know, I like who I am so much more now than I ever did before.",
+     "start": 434.479,
+     "end": 437.68,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e90-s6-p1",
+       "text": "You know,",
+       "start": 434.479,
+       "end": 434.8,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e90-s6-p2",
+       "text": "I like who I am so much more now",
+       "start": 434.8,
+       "end": 436.479,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e90-s6-p3",
+       "text": "than I ever did before.",
+       "start": 436.479,
+       "end": 437.68,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "You",
+       "start": 434.479,
+       "end": 434.639
+      },
+      {
+       "text": "know,",
+       "start": 434.639,
+       "end": 434.8
+      },
+      {
+       "text": "I",
+       "start": 434.8,
+       "end": 435.039
+      },
+      {
+       "text": "like",
+       "start": 435.039,
+       "end": 435.199
+      },
+      {
+       "text": "who",
+       "start": 435.199,
+       "end": 435.44
+      },
+      {
+       "text": "I",
+       "start": 435.44,
+       "end": 435.599
+      },
+      {
+       "text": "am",
+       "start": 435.599,
+       "end": 435.759
+      },
+      {
+       "text": "so",
+       "start": 435.759,
+       "end": 435.919
+      },
+      {
+       "text": "much",
+       "start": 435.919,
+       "end": 436.08
+      },
+      {
+       "text": "more",
+       "start": 436.08,
+       "end": 436.24
+      },
+      {
+       "text": "now",
+       "start": 436.24,
+       "end": 436.479
+      },
+      {
+       "text": "than",
+       "start": 436.479,
+       "end": 436.72
+      },
+      {
+       "text": "I",
+       "start": 436.72,
+       "end": 436.88
+      },
+      {
+       "text": "ever",
+       "start": 436.88,
+       "end": 437.039
+      },
+      {
+       "text": "did",
+       "start": 437.039,
+       "end": 437.36
+      },
+      {
+       "text": "before.",
+       "start": 437.36,
+       "end": 437.68
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress",
+        "pause"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e90-s7",
+     "text": "I love who I am as a mom.",
+     "start": 437.68,
+     "end": 439.039,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e90-s7-p1",
+       "text": "I love who I am as a mom.",
+       "start": 437.68,
+       "end": 439.039,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "I",
+       "start": 437.68,
+       "end": 437.84
+      },
+      {
+       "text": "love",
+       "start": 437.84,
+       "end": 438.08
+      },
+      {
+       "text": "who",
+       "start": 438.08,
+       "end": 438.24
+      },
+      {
+       "text": "I",
+       "start": 438.24,
+       "end": 438.319
+      },
+      {
+       "text": "am",
+       "start": 438.319,
+       "end": 438.479
+      },
+      {
+       "text": "as",
+       "start": 438.479,
+       "end": 438.639
+      },
+      {
+       "text": "a",
+       "start": 438.639,
+       "end": 438.8
+      },
+      {
+       "text": "mom.",
+       "start": 438.8,
+       "end": 439.039
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e90-s8",
+     "text": "And I like the person that I am becoming and that I've become through the journey of becoming a mom.",
+     "start": 439.039,
+     "end": 444.0,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e90-s8-p1",
+       "text": "And I like the person that I am becoming",
+       "start": 439.039,
+       "end": 441.36,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e90-s8-p2",
+       "text": "and that I've become through the journey of becoming",
+       "start": 441.36,
+       "end": 443.52,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e90-s8-p3",
+       "text": "a mom.",
+       "start": 443.52,
+       "end": 444.0,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "And",
+       "start": 439.039,
+       "end": 439.36
+      },
+      {
+       "text": "I",
+       "start": 439.36,
+       "end": 439.599
+      },
+      {
+       "text": "like",
+       "start": 439.599,
+       "end": 439.759
+      },
+      {
+       "text": "the",
+       "start": 439.759,
+       "end": 440.0
+      },
+      {
+       "text": "person",
+       "start": 440.0,
+       "end": 440.16
+      },
+      {
+       "text": "that",
+       "start": 440.16,
+       "end": 440.4
+      },
+      {
+       "text": "I",
+       "start": 440.4,
+       "end": 440.639
+      },
+      {
+       "text": "am",
+       "start": 440.639,
+       "end": 440.8
+      },
+      {
+       "text": "becoming",
+       "start": 440.8,
+       "end": 441.36
+      },
+      {
+       "text": "and",
+       "start": 441.36,
+       "end": 441.599
+      },
+      {
+       "text": "that",
+       "start": 441.599,
+       "end": 441.84
+      },
+      {
+       "text": "I've",
+       "start": 441.84,
+       "end": 442.08
+      },
+      {
+       "text": "become",
+       "start": 442.08,
+       "end": 442.319
+      },
+      {
+       "text": "through",
+       "start": 442.319,
+       "end": 442.56
+      },
+      {
+       "text": "the",
+       "start": 442.56,
+       "end": 442.8
+      },
+      {
+       "text": "journey",
+       "start": 442.8,
+       "end": 443.039
+      },
+      {
+       "text": "of",
+       "start": 443.039,
+       "end": 443.199
+      },
+      {
+       "text": "becoming",
+       "start": 443.199,
+       "end": 443.52
+      },
+      {
+       "text": "a",
+       "start": 443.52,
+       "end": 443.68
+      },
+      {
+       "text": "mom.",
+       "start": 443.68,
+       "end": 444.0
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e90-s9",
+     "text": "So I think that I had some expectation in my mind like there was a go back and there was no going back for me.",
+     "start": 444.0,
+     "end": 450.479,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e90-s9-p1",
+       "text": "So I think that I had some expectation in",
+       "start": 444.0,
+       "end": 446.0,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e90-s9-p2",
+       "text": "my mind like there was a go back and",
+       "start": 446.0,
+       "end": 448.639,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e90-s9-p3",
+       "text": "there was no going back for me.",
+       "start": 448.639,
+       "end": 450.479,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "So",
+       "start": 444.0,
+       "end": 444.24
+      },
+      {
+       "text": "I",
+       "start": 444.24,
+       "end": 444.4
+      },
+      {
+       "text": "think",
+       "start": 444.4,
+       "end": 444.479
+      },
+      {
+       "text": "that",
+       "start": 444.479,
+       "end": 444.72
+      },
+      {
+       "text": "I",
+       "start": 444.72,
+       "end": 444.88
+      },
+      {
+       "text": "had",
+       "start": 444.88,
+       "end": 445.039
+      },
+      {
+       "text": "some",
+       "start": 445.039,
+       "end": 445.36
+      },
+      {
+       "text": "expectation",
+       "start": 445.36,
+       "end": 445.84
+      },
+      {
+       "text": "in",
+       "start": 445.84,
+       "end": 446.0
+      },
+      {
+       "text": "my",
+       "start": 446.0,
+       "end": 446.16
+      },
+      {
+       "text": "mind",
+       "start": 446.16,
+       "end": 446.319
+      },
+      {
+       "text": "like",
+       "start": 446.319,
+       "end": 446.56
+      },
+      {
+       "text": "there",
+       "start": 446.56,
+       "end": 446.72
+      },
+      {
+       "text": "was",
+       "start": 446.72,
+       "end": 446.88
+      },
+      {
+       "text": "a",
+       "start": 446.88,
+       "end": 447.039
+      },
+      {
+       "text": "go",
+       "start": 447.039,
+       "end": 447.28
+      },
+      {
+       "text": "back",
+       "start": 447.28,
+       "end": 447.68
+      },
+      {
+       "text": "and",
+       "start": 447.68,
+       "end": 448.639
+      },
+      {
+       "text": "there",
+       "start": 448.639,
+       "end": 448.96
+      },
+      {
+       "text": "was",
+       "start": 448.96,
+       "end": 449.12
+      },
+      {
+       "text": "no",
+       "start": 449.12,
+       "end": 449.28
+      },
+      {
+       "text": "going",
+       "start": 449.28,
+       "end": 449.599
+      },
+      {
+       "text": "back",
+       "start": 449.599,
+       "end": 449.919
+      },
+      {
+       "text": "for",
+       "start": 449.919,
+       "end": 450.16
+      },
+      {
+       "text": "me.",
+       "start": 450.16,
+       "end": 450.479
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 23,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 24,
+       "cues": [
+        "light",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e90-s10",
+     "text": "It's like there's only kind of going forward from there.",
+     "start": 450.479,
+     "end": 453.44,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e90-s10-p1",
+       "text": "It's like there's only kind of going forward from",
+       "start": 450.479,
+       "end": 453.12,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e90-s10-p2",
+       "text": "there.",
+       "start": 453.12,
+       "end": 453.44,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "It's",
+       "start": 450.479,
+       "end": 450.72
+      },
+      {
+       "text": "like",
+       "start": 450.72,
+       "end": 451.599
+      },
+      {
+       "text": "there's",
+       "start": 451.599,
+       "end": 451.919
+      },
+      {
+       "text": "only",
+       "start": 451.919,
+       "end": 452.08
+      },
+      {
+       "text": "kind",
+       "start": 452.08,
+       "end": 452.24
+      },
+      {
+       "text": "of",
+       "start": 452.24,
+       "end": 452.4
+      },
+      {
+       "text": "going",
+       "start": 452.4,
+       "end": 452.639
+      },
+      {
+       "text": "forward",
+       "start": 452.639,
+       "end": 452.96
+      },
+      {
+       "text": "from",
+       "start": 452.96,
+       "end": 453.12
+      },
+      {
+       "text": "there.",
+       "start": 453.12,
+       "end": 453.44
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "videoId": "TCHiC2c6ZHM",
+   "videoTitle": "Hailey Bieber on Rhode’s $1B Sale, Her Motherhood Journey and More | The Job Interview",
+   "channel": "WSJ. Style",
+   "sourceUrl": "https://www.youtube.com/watch?v=TCHiC2c6ZHM",
+   "captionType": "auto",
+   "intonation": [],
+   "id": "e91",
+   "start": 552.32,
+   "end": 580.82,
+   "timeLabel": "9:12–9:40",
+   "tier": "conversation",
+   "functions": [
+    "success definition",
+    "feeling expression"
+   ],
+   "quote": "My biggest definition of like how I see success is like when I'm out somewhere and I see someone like even just like at a restaurant, they'll they'll be like, \"Hey,\" and they'll like wave their lip treatment or like flash their phone case at me. Like that is to me my definition of it is just that it's reached people. It's impacted them and they enjoy it. And I'm super proud of what I've done and there's still a lot more that I want to do. So stay tuned.",
+   "chunks": [
+    "My biggest definition of how I see success",
+    "when I'm out somewhere",
+    "wave their lip treatment",
+    "flash their phone case at me",
+    "it's reached people",
+    "I'm super proud of what I've done",
+    "there's still a lot more that I want to do",
+    "So stay tuned"
+   ],
+   "translationZh": "我对成功的最大定义，就是当我在外面某个地方，看到某个人，哪怕只是在餐厅里，他们会说“嘿”，然后向我挥他们的唇部护理，或者向我亮一下他们的手机壳。对我来说那就是我的定义，就是它触达了人们。它影响了他们，他们喜欢它。而我为我所做的一切感到超级自豪，而且还有很多我想做的事。所以敬请期待。",
+   "nuanceZh": "不用数字定义成功，用场景定义：My biggest definition of like how I see success is like when I'm out somewhere——definition of how I see…（我如何看待……的定义）+ when 场景句；even just like at a restaurant 把场景缩到日常；wave their lip treatment / flash their phone case at me 两个动词画面感很强，flash something at me 是“向我亮一下”；that is to me my definition of it 里 to me 是个人立场标记；it's reached people. It's impacted them and they enjoy it 三个短句递进；I'm super proud of what I've done 收感受；there's still a lot more that I want to do + So stay tuned（敬请期待）收尾。",
+   "everyday": "My biggest definition of success is when I'm out somewhere and someone waves their lip treatment or flashes their phone case at me. To me, that means it's reached people, it's impacted them, and they enjoy it. I'm super proud of what I've done, and there's still a lot more I want to do. So stay tuned.",
+   "pronZh": "definition 读作 def-uh-NISH-un，重音在第三音节；impacted 读作 im-PAK-tid，重音在第二音节；tuned 读作 toond。",
+   "practice": [
+    "日常 Daily life — I'm super proud of what I've done, and there's still a lot more that I want to do.",
+    "工作 Work — My biggest definition of success is that it's reached people."
+   ],
+   "flags": [
+    "WSJ. Style《The Job Interview》访谈，本条是 Hailey 回答这是否她想象中成功的样子；采访者的提问未收入。说话人归属由人工字幕轨核对，引用与词级时间取自动字幕（ASR）轨。",
+    "字幕说明：自动字幕，按字幕原样引用；人工字幕轨此处为路人喊 \"Hailey,\"，自动字幕误听为 \"Hey,\"，按自动字幕原样保留并在此标注；\"they'll they'll\" 为原话重复，保留。"
+   ],
+   "sentences": [
+    {
+     "id": "e91-s1",
+     "text": "My biggest definition of like how I see success is like when I'm out somewhere and I see someone like even just like at a restaurant, they'll they'll be like, \"Hey,\" and they'll like wave their lip treatment or like flash their phone case at me.",
+     "start": 552.32,
+     "end": 567.12,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e91-s1-p1",
+       "text": "My biggest definition of like how I see success",
+       "start": 552.32,
+       "end": 556.399,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e91-s1-p2",
+       "text": "is like when I'm out somewhere and I see",
+       "start": 556.399,
+       "end": 558.64,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e91-s1-p3",
+       "text": "someone like even just like at a restaurant,",
+       "start": 558.64,
+       "end": 561.279,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e91-s1-p4",
+       "text": "they'll they'll be like,",
+       "start": 561.279,
+       "end": 562.56,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e91-s1-p5",
+       "text": "\"Hey,\"",
+       "start": 562.56,
+       "end": 563.2,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e91-s1-p6",
+       "text": "and they'll like wave their lip treatment or like",
+       "start": 563.2,
+       "end": 565.6,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e91-s1-p7",
+       "text": "flash their phone case at me.",
+       "start": 565.6,
+       "end": 567.12,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "My",
+       "start": 552.32,
+       "end": 552.64
+      },
+      {
+       "text": "biggest",
+       "start": 552.64,
+       "end": 552.959
+      },
+      {
+       "text": "definition",
+       "start": 552.959,
+       "end": 553.36
+      },
+      {
+       "text": "of",
+       "start": 553.36,
+       "end": 553.68
+      },
+      {
+       "text": "like",
+       "start": 553.68,
+       "end": 554.24
+      },
+      {
+       "text": "how",
+       "start": 554.24,
+       "end": 554.48
+      },
+      {
+       "text": "I",
+       "start": 554.48,
+       "end": 554.72
+      },
+      {
+       "text": "see",
+       "start": 554.72,
+       "end": 555.92
+      },
+      {
+       "text": "success",
+       "start": 555.92,
+       "end": 556.399
+      },
+      {
+       "text": "is",
+       "start": 556.399,
+       "end": 556.64
+      },
+      {
+       "text": "like",
+       "start": 556.64,
+       "end": 556.8
+      },
+      {
+       "text": "when",
+       "start": 556.8,
+       "end": 556.959
+      },
+      {
+       "text": "I'm",
+       "start": 556.959,
+       "end": 557.2
+      },
+      {
+       "text": "out",
+       "start": 557.2,
+       "end": 557.36
+      },
+      {
+       "text": "somewhere",
+       "start": 557.36,
+       "end": 557.92
+      },
+      {
+       "text": "and",
+       "start": 557.92,
+       "end": 558.16
+      },
+      {
+       "text": "I",
+       "start": 558.16,
+       "end": 558.399
+      },
+      {
+       "text": "see",
+       "start": 558.399,
+       "end": 558.64
+      },
+      {
+       "text": "someone",
+       "start": 558.64,
+       "end": 559.12
+      },
+      {
+       "text": "like",
+       "start": 559.12,
+       "end": 559.92
+      },
+      {
+       "text": "even",
+       "start": 559.92,
+       "end": 560.24
+      },
+      {
+       "text": "just",
+       "start": 560.24,
+       "end": 560.399
+      },
+      {
+       "text": "like",
+       "start": 560.399,
+       "end": 560.56
+      },
+      {
+       "text": "at",
+       "start": 560.56,
+       "end": 560.8
+      },
+      {
+       "text": "a",
+       "start": 560.8,
+       "end": 560.959
+      },
+      {
+       "text": "restaurant,",
+       "start": 560.959,
+       "end": 561.279
+      },
+      {
+       "text": "they'll",
+       "start": 561.279,
+       "end": 561.519
+      },
+      {
+       "text": "they'll",
+       "start": 561.519,
+       "end": 561.839
+      },
+      {
+       "text": "be",
+       "start": 561.839,
+       "end": 562.0
+      },
+      {
+       "text": "like,",
+       "start": 562.0,
+       "end": 562.56
+      },
+      {
+       "text": "\"Hey,\"",
+       "start": 562.56,
+       "end": 563.2
+      },
+      {
+       "text": "and",
+       "start": 563.2,
+       "end": 563.36
+      },
+      {
+       "text": "they'll",
+       "start": 563.36,
+       "end": 563.68
+      },
+      {
+       "text": "like",
+       "start": 563.68,
+       "end": 563.839
+      },
+      {
+       "text": "wave",
+       "start": 563.839,
+       "end": 564.16
+      },
+      {
+       "text": "their",
+       "start": 564.16,
+       "end": 564.32
+      },
+      {
+       "text": "lip",
+       "start": 564.32,
+       "end": 564.56
+      },
+      {
+       "text": "treatment",
+       "start": 564.56,
+       "end": 564.959
+      },
+      {
+       "text": "or",
+       "start": 564.959,
+       "end": 565.2
+      },
+      {
+       "text": "like",
+       "start": 565.2,
+       "end": 565.6
+      },
+      {
+       "text": "flash",
+       "start": 565.6,
+       "end": 565.92
+      },
+      {
+       "text": "their",
+       "start": 565.92,
+       "end": 566.16
+      },
+      {
+       "text": "phone",
+       "start": 566.16,
+       "end": 566.399
+      },
+      {
+       "text": "case",
+       "start": 566.399,
+       "end": 566.64
+      },
+      {
+       "text": "at",
+       "start": 566.64,
+       "end": 566.8
+      },
+      {
+       "text": "me.",
+       "start": 566.8,
+       "end": 567.12
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 19,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 20,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 21,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 22,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 23,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 24,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 25,
+       "cues": [
+        "stress",
+        "pause"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 26,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 27,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 28,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 29,
+       "cues": [
+        "light",
+        "pause"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 30,
+       "cues": [
+        "stress",
+        "pause"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 31,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 32,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 33,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 34,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 35,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 36,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 37,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 38,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 39,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 40,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 41,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 42,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 43,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 44,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 45,
+       "cues": [
+        "light",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e91-s2",
+     "text": "Like that is to me my definition of it is just that it's reached people.",
+     "start": 567.12,
+     "end": 572.88,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e91-s2-p1",
+       "text": "Like that is to me my definition of it",
+       "start": 567.12,
+       "end": 570.959,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e91-s2-p2",
+       "text": "is just that it's reached people.",
+       "start": 570.959,
+       "end": 572.88,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "Like",
+       "start": 567.12,
+       "end": 567.279
+      },
+      {
+       "text": "that",
+       "start": 567.279,
+       "end": 567.519
+      },
+      {
+       "text": "is",
+       "start": 567.519,
+       "end": 567.76
+      },
+      {
+       "text": "to",
+       "start": 567.76,
+       "end": 568.0
+      },
+      {
+       "text": "me",
+       "start": 568.0,
+       "end": 569.279
+      },
+      {
+       "text": "my",
+       "start": 569.279,
+       "end": 569.68
+      },
+      {
+       "text": "definition",
+       "start": 569.68,
+       "end": 570.399
+      },
+      {
+       "text": "of",
+       "start": 570.399,
+       "end": 570.64
+      },
+      {
+       "text": "it",
+       "start": 570.64,
+       "end": 570.959
+      },
+      {
+       "text": "is",
+       "start": 570.959,
+       "end": 571.2
+      },
+      {
+       "text": "just",
+       "start": 571.2,
+       "end": 571.36
+      },
+      {
+       "text": "that",
+       "start": 571.36,
+       "end": 571.519
+      },
+      {
+       "text": "it's",
+       "start": 571.519,
+       "end": 572.08
+      },
+      {
+       "text": "reached",
+       "start": 572.08,
+       "end": 572.48
+      },
+      {
+       "text": "people.",
+       "start": 572.48,
+       "end": 572.88
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "stress",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e91-s3",
+     "text": "It's impacted them and they enjoy it.",
+     "start": 572.88,
+     "end": 574.88,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e91-s3-p1",
+       "text": "It's impacted them and they enjoy it.",
+       "start": 572.88,
+       "end": 574.88,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "It's",
+       "start": 572.88,
+       "end": 573.12
+      },
+      {
+       "text": "impacted",
+       "start": 573.12,
+       "end": 573.519
+      },
+      {
+       "text": "them",
+       "start": 573.519,
+       "end": 573.68
+      },
+      {
+       "text": "and",
+       "start": 573.68,
+       "end": 573.92
+      },
+      {
+       "text": "they",
+       "start": 573.92,
+       "end": 574.16
+      },
+      {
+       "text": "enjoy",
+       "start": 574.16,
+       "end": 574.48
+      },
+      {
+       "text": "it.",
+       "start": 574.48,
+       "end": 574.88
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "light",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e91-s4",
+     "text": "And I'm super proud of what I've done and there's still a lot more that I want to do.",
+     "start": 574.88,
+     "end": 578.88,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e91-s4-p1",
+       "text": "And I'm super proud of what I've done and",
+       "start": 574.88,
+       "end": 576.64,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e91-s4-p2",
+       "text": "there's still a lot more that I want to",
+       "start": 576.64,
+       "end": 578.48,
+       "timingBasis": "verified"
+      },
+      {
+       "id": "e91-s4-p3",
+       "text": "do.",
+       "start": 578.48,
+       "end": 578.88,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "And",
+       "start": 574.88,
+       "end": 575.04
+      },
+      {
+       "text": "I'm",
+       "start": 575.04,
+       "end": 575.279
+      },
+      {
+       "text": "super",
+       "start": 575.279,
+       "end": 575.6
+      },
+      {
+       "text": "proud",
+       "start": 575.6,
+       "end": 575.76
+      },
+      {
+       "text": "of",
+       "start": 575.76,
+       "end": 575.839
+      },
+      {
+       "text": "what",
+       "start": 575.839,
+       "end": 576.0
+      },
+      {
+       "text": "I've",
+       "start": 576.0,
+       "end": 576.24
+      },
+      {
+       "text": "done",
+       "start": 576.24,
+       "end": 576.399
+      },
+      {
+       "text": "and",
+       "start": 576.399,
+       "end": 576.64
+      },
+      {
+       "text": "there's",
+       "start": 576.64,
+       "end": 577.2
+      },
+      {
+       "text": "still",
+       "start": 577.2,
+       "end": 577.44
+      },
+      {
+       "text": "a",
+       "start": 577.44,
+       "end": 577.6
+      },
+      {
+       "text": "lot",
+       "start": 577.6,
+       "end": 577.68
+      },
+      {
+       "text": "more",
+       "start": 577.68,
+       "end": 577.839
+      },
+      {
+       "text": "that",
+       "start": 577.839,
+       "end": 578.08
+      },
+      {
+       "text": "I",
+       "start": 578.08,
+       "end": 578.24
+      },
+      {
+       "text": "want",
+       "start": 578.24,
+       "end": 578.32
+      },
+      {
+       "text": "to",
+       "start": 578.32,
+       "end": 578.48
+      },
+      {
+       "text": "do.",
+       "start": 578.48,
+       "end": 578.88
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 3,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 4,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 5,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 6,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 7,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 8,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 9,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 10,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 11,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 12,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 13,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 14,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 15,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 16,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 17,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 18,
+       "cues": [
+        "light",
+        "fall"
+       ],
+       "basis": "inferred"
+      }
+     ]
+    },
+    {
+     "id": "e91-s5",
+     "text": "So stay tuned.",
+     "start": 578.88,
+     "end": 580.82,
+     "timingBasis": "verified",
+     "phrases": [
+      {
+       "id": "e91-s5-p1",
+       "text": "So stay tuned.",
+       "start": 578.88,
+       "end": 580.82,
+       "timingBasis": "verified"
+      }
+     ],
+     "words": [
+      {
+       "text": "So",
+       "start": 578.88,
+       "end": 580.0
+      },
+      {
+       "text": "stay",
+       "start": 580.0,
+       "end": 580.32
+      },
+      {
+       "text": "tuned.",
+       "start": 580.32,
+       "end": 580.82
+      }
+     ],
+     "wordTimingBasis": "verified",
+     "intonation": [
+      {
+       "wordIndex": 0,
+       "cues": [
+        "light"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 1,
+       "cues": [
+        "stress"
+       ],
+       "basis": "inferred"
+      },
+      {
+       "wordIndex": 2,
+       "cues": [
+        "stress",
+        "fall"
        ],
        "basis": "inferred"
       }
